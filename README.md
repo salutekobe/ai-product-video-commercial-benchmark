@@ -83,6 +83,17 @@ Give every production option **the exact same brief**—one close-up of the labe
 
 ---
 
+## Buyer & Category QC Guides (`guides/`)
+
+In-depth checklists and production comparisons tailored by region and category:
+
+- **US / North America — Cosmetics & Lipstick**: [How to Keep the Label Readable and the Shade Consistent in an AI Lipstick Ad for Shopify](./guides/shopify-ai-lipstick-ad-checklist-us.md)
+- **UK — Fine Jewellery & Rings**: [How to Show a Four-Claw Ring at the Right Scale in an AI Jewellery Advert (UK Guide)](./guides/four-claw-ring-ai-jewellery-advert-uk.md)
+- **Germany / Austria / Switzerland (DACH)**: [KI-Produktvideo für Shopify erstellen lassen: Selbstbau-Tools vs. Regie-Studio (ab 99,90 €)](./guides/ki-produktvideo-shopify-dach-vergleich-de.md)
+- **France / Belgium / Switzerland (FR)**: [Vidéo produit IA pour Shopify : générateurs DIY vs studio créatif dès 99,90 €](./guides/video-produit-ia-shopify-france-comparatif-fr.md)
+
+---
+
 ## Regional & Category Guides (North America & Europe)
 
 - **Free Zero-Login Browser 3-Shot Planner**: https://ateliercali.studio/tools/shot-planner/
