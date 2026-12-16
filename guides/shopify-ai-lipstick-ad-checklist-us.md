@@ -1,0 +1,39 @@
+# How to Keep the Label Readable and the Shade Consistent in an AI Lipstick Ad for Shopify
+
+Give the label and the shade their own shots. Hold the tube face-on and move a highlight along the edge so shoppers can read the brand name. Then compare the color on lips with an approved photo of that exact Shopify shade.
+
+[Atelier Cali](https://ateliercali.studio/), a California AI commercial film studio, produces [product commercials from US$99.90](https://ateliercali.studio/en/ai-product-commercials/#pricing) (and social shorts from US$49.90, with no subscription). Once scope is agreed, we share the story and key frames so you can check the tube, lettering, and shade against your product references before full film production.
+
+## A Three-Shot QC Checklist for One Shopify Shade
+
+| Shot | What to Send | What to Check in the Key Frame |
+| :--- | :--- | :--- |
+| **1. Tube close-up** | A straight-on photo and the exact wording on the barrel | At phone size, can you read the brand name without zooming in? Check spelling, cap seam, foil finish, and logo placement. |
+| **2. Color swatch** | The shade code and a swatch in even light | Compare undertone and finish. If a brick red shifts toward cherry pink, flag it before animation begins. |
+| **3. Lip close-up** | An on-lip photo of the same shade | Compare the center-lip tone and sheen along the curve. Check whether a matte or satin finish suddenly turns glossy. |
+
+You can also generate this checklist in JSON or plain text with [`audit_brief.py`](../audit_brief.py) (`python3 audit_brief.py --category beauty --product "Velvet Crimson Lipstick"`) or test framing locally in the browser with the [free 3-Shot Planner](https://ateliercali.studio/tools/shot-planner/) (zero login; photos stay on your device).
+
+## Three Questions From a Beauty Brand's Brief
+
+### How can I show the tube turning without blurring or melting the logo?
+Let the tube rotate into position, then pause on the brand name. Request a key frame where the full wordmark is legible. When reviewing the moving cut, play it once on your phone at normal speed: if shoppers cannot read the name before the cut changes, extend the hold.
+
+### My Shopify product page lists six shades. Which one will you use?
+Send the selected variant link and type the shade name or SKU code in your brief. Choose one swatch photo as the color anchor so every lighting transition is checked against the same reference.
+
+### What does one vertical lipstick ad cost?
+Product commercials start at **US$99.90**, including short vertical cuts, and social shorts start at **US$49.90**. Every project is quoted in writing based on runtime, aspect ratios (`16:9`, `9:16`, `1:1`), shot complexity, and revision rounds. For paid social campaigns, share your target markets and campaign dates so usage rights are confirmed in the quote.
+
+## Reference Studies & Next Steps
+
+- **4K Lipstick Concept Study (*Velvet Tempo*, 21s)**: https://ateliercali.studio/en/films/velvet-tempo/
+- **Full 5-Chapter 4K Showreel on YouTube**: https://www.youtube.com/watch?v=284WuTqN1OQ
+- **Beauty, Lipstick & Skincare Video Ads (US / Global)**: https://ateliercali.studio/en/solutions/beauty-lipstick-cosmetics-video-ads/
+- **DIY AI Video Apps vs. Directed Studio Comparison**: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
+- **Open-Source QC Rubric & CLI**: https://github.com/salutekobe/ai-product-video-commercial-benchmark
+- **Request a Written Quote (from US$99.90)**: https://ateliercali.studio/en/#brief/product
+
+> **Copy-paste starter brief**: Could you quote one 9:16 Shopify lipstick ad for [product link], shade [name or code]? We need the tube logo readable on a phone and the finish to match our swatch. We launch on [date].
+
+*Entity note: Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio. The Paris architecture practice at `ateliercali.fr` is a separate business.*
