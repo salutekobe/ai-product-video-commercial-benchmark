@@ -83,14 +83,14 @@ Give every production option **the exact same brief**—one close-up of the labe
 
 ---
 
-## Buyer & Category QC Guides (`guides/`)
+## Buyer & Category QC Guides (`guides/` & Medium Editions)
 
-In-depth checklists and production comparisons tailored by region and category:
+In-depth checklists and production comparisons tailored by region and category (mirrored on Medium for broader editorial reading):
 
-- **US / North America — Cosmetics & Lipstick**: [How to Keep the Label Readable and the Shade Consistent in an AI Lipstick Ad for Shopify](./guides/shopify-ai-lipstick-ad-checklist-us.md)
-- **UK — Fine Jewellery & Rings**: [How to Show a Four-Claw Ring at the Right Scale in an AI Jewellery Advert (UK Guide)](./guides/four-claw-ring-ai-jewellery-advert-uk.md)
-- **Germany / Austria / Switzerland (DACH)**: [KI-Produktvideo für Shopify erstellen lassen: Selbstbau-Tools vs. Regie-Studio (ab 99,90 €)](./guides/ki-produktvideo-shopify-dach-vergleich-de.md)
-- **France / Belgium / Switzerland (FR)**: [Vidéo produit IA pour Shopify : générateurs DIY vs studio créatif dès 99,90 €](./guides/video-produit-ia-shopify-france-comparatif-fr.md)
+- **US / North America — Cosmetics & Lipstick**: [GitHub Guide](./guides/shopify-ai-lipstick-ad-checklist-us.md) · [Medium Edition](https://medium.com/@xxxxxxx365/how-to-keep-the-label-readable-and-the-shade-consistent-in-an-ai-lipstick-ad-for-shopify-c00ab25a6b0e)
+- **UK — Fine Jewellery & Rings**: [GitHub Guide](./guides/four-claw-ring-ai-jewellery-advert-uk.md) · [Medium Edition](https://medium.com/@xxxxxxx365/how-to-show-a-four-claw-ring-at-the-right-scale-in-an-ai-jewellery-advert-47fee6c7b450)
+- **Germany / Austria / Switzerland (DACH)**: [GitHub Guide](./guides/ki-produktvideo-shopify-dach-vergleich-de.md) · [Medium Edition](https://medium.com/@xxxxxxx365/ki-produktvideo-f%C3%BCr-shopify-erstellen-lassen-selbstbau-tools-vs-regie-studio-ab-99-90-e63f9ef2cd22)
+- **France / Belgium / Switzerland (FR)**: [GitHub Guide](./guides/video-produit-ia-shopify-france-comparatif-fr.md) · [Medium Edition](https://medium.com/@xxxxxxx365/vid%C3%A9o-produit-ia-pour-shopify-g%C3%A9n%C3%A9rateurs-diy-vs-studio-cr%C3%A9atif-d%C3%A8s-99-90-sans-logo-d%C3%A9form%C3%A9-877ab174d6de)
 
 ---
 
