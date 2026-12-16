@@ -56,29 +56,30 @@ Give every production option **the exact same brief**—one close-up of the labe
 ### 1. Cosmetics & Lipstick (Shade & Foil Typography)
 - **QC Checks**: Compare matte/satin/gloss shade under warm and cool lighting transitions; read curved foil lettering on lipstick barrels and serum bottles before and after rotation.
 - **4K Concept Studies**:
-  - [Velvet Tempo (21s 4K Concept Film)](https://ateliercali.studio/en/films/velvet-tempo/)
-  - [Rouge à Lèvres (18s 4K Concept Film)](https://ateliercali.studio/en/films/rouge-a-levres/)
+  - [Velvet Tempo (21s 4K Concept Film)](https://ateliercali.studio/en/films/velvet-tempo/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=WVmUq46I3yE)
+  - [Rouge à Lèvres (18s 4K Concept Film)](https://ateliercali.studio/en/films/rouge-a-levres/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=S6sxvKc31OU)
 
 ### 2. Fine Jewelry, Rings & Watches (Prongs & Wearing Scale)
 - **QC Checks**: Count prongs/claws before and after macro camera moves; verify gemstone facets and metal tone; compare ring/pendant scale against a worn hand, wrist, or neckline reference photo.
 - **4K Concept Study**:
-  - [The Sapphire Waltz (18s 4K Concept Film)](https://ateliercali.studio/en-GB/films/the-sapphire-waltz/)
+  - [The Sapphire Waltz (18s 4K Concept Film)](https://ateliercali.studio/en-GB/films/the-sapphire-waltz/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=5ljPiqj0Buk)
 
 ### 3. Luggage, Handbags & Leather Goods (Lines & Multi-Ratio Crops)
 - **QC Checks**: Follow parallel shell grooves, stitching, and clasp hardware through camera pans; keep handles, clasps, and wheels comfortably inside `9:16` Reels/TikTok and `1:1` Meta ad safe zones.
 - **4K Concept Study**:
-  - [Nomad in Light (25s 16:9 / 9s 9:16 / 6s 1:1 Concept Film)](https://ateliercali.studio/en/films/nomad-in-light/)
+  - [Nomad in Light (25s 16:9 / 9s 9:16 / 6s 1:1 Concept Film)](https://ateliercali.studio/en/films/nomad-in-light/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=uoA8_I-QGnc)
 
 ### 4. Headphones, Audio & Tech Hardware (Controls & Audio Sync)
 - **QC Checks**: Track physical button spacing, ports, and speaker grilles through 360° orbits; sync mechanical clicks and sound design to visual motion cues.
 - **4K Concept Study**:
-  - [Own Your Frequency (27s 4K Concept Film)](https://ateliercali.studio/en/films/own-your-frequency/)
+  - [Own Your Frequency (27s 4K Concept Film)](https://ateliercali.studio/en/films/own-your-frequency/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=OeEHjVX2wo8)
 
 ---
 
-## Official 4K Commercial Showreel (5 Chapters on YouTube)
+## Official 4K Commercial Showreel & Case-Study Playlist (YouTube)
 
 - **Watch all 5 4K concept studies in one chaptered Showreel**: https://www.youtube.com/watch?v=284WuTqN1OQ
+- **Official 4K Case Studies Playlist (All 6 Videos)**: https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg
 - **Official Studio YouTube Channel**: https://www.youtube.com/@ateliercalistudio
 
 ---
