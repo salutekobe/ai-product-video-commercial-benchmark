@@ -1,0 +1,41 @@
+# KI-Produktvideo für Shopify erstellen lassen: Selbstbau-Tools vs. Regie-Studio (ab 99,90 €)
+
+Viele Shopify-Marken im DACH-Raum (Deutschland, Österreich, Schweiz) stehen vor demselben Problem: Für Meta Ads, TikTok und Produktseiten werden laufend neue Videos im Hoch- und Querformat gebraucht – aber klassische Studio-Drehs dauern Wochen und binden viel Budget.
+
+Deshalb testen viele Teams zuerst Selbstbau-KI-Generatoren. Der erste Eindruck wirkt oft filmisch – bis man genau auf das eigene Produkt schaut:
+
+- **Kosmetik & Lippenstift**: Sobald sich die Hülse dreht, kippt ein kühles Kirschrot ins Orange und die goldene Schrift auf dem Gehäuse verzieht sich.
+- **Schmuck & Ringe**: Auf dem Produktfoto hat der Ring vier Krappen – im generierten Clip tauchen plötzlich sechs auf oder die Proportion an der Hand wirkt unnatürlich.
+- **Koffer, Taschen & Tech-Hardware**: Rillenmuster flimmern beim Kameraschwenk, Schnallen wandern oder Tastenabstände verschmelzen.
+
+## Wie Sie Angebote fair vergleichen (ohne Marketing-Floskeln)
+
+Wenn Sie zwischen einem DIY-KI-Tool, einem klassischen Dreh und einem spezialisierten KI-Werbefilmstudio abwägen, geben Sie allen drei Optionen **denselben kurzen Brief** und prüfen vier konkrete Punkte:
+
+| Prüfpunkt | DIY-KI-Tools (Selbstbau) | Klassischer Real-Dreh | Regie-geführtes KI-Studio (z. B. Atelier Cali) |
+| :--- | :--- | :--- | :--- |
+| **Budget & Transparenz** | Abo-Kosten, Credits und eigene Schnitt- & Korrekturzeit | Angebot für Crew, Musterversand, Drehtag und Postproduktion | Transparente Einstiegspreise ohne Abo: **Produktspots ab 99,90 €**, Social-Kurzclips ab 49,90 € (Endpreis je nach Länge, Formaten & Aufwand) |
+| **Logo- & Farbtreue** | Jede Bewegung einzeln nachprüfen, viele Fehlversuche | Muster unter echtem Studiolicht prüfen | Vor der Vollproduktion werden **Story und Schlüsselbilder** gemeinsam gegen Ihre Produktfotos geprüft |
+| **Format-Sicherheit (`16:9` / `9:16` / `1:1`)** | Oft Nachschnitt nötig, Griffe oder Text rutschen aus dem Bild | Zusätzliche Kamera-Setups und Umschnitte nötig | Sicherheitsbereiche für Hero-Video, Reels/TikTok und Quadrat direkt mitgedacht |
+| **Wann sinnvoll?** | Interne Ideen-Skizzen und erste Tests | Echte Handhabung vor Kamera oder Live-Demos | Filmische Produktwerbung aus vorhandenen Produktfotos – ohne Skript-Vorarbeit |
+
+## Kostenlose Checkliste & Open-Source-CLI vor der ersten Anfrage
+
+Bevor Sie Budget ausgeben, können Sie für Ihre Produktkategorie (Kosmetik, Schmuck, Gepäck oder Audio/Tech) drei Kameraeinstellungen und die wichtigsten Prüfdetails zusammenstellen – ganz ohne Anmeldung:
+
+- **Kostenloser 3-Shot-Planer im Browser (Fotos bleiben lokal auf Ihrem Gerät)**: https://ateliercali.studio/tools/shot-planner/
+- **Open-Source-CLI & Prüfliste auf GitHub ([`audit_brief.py`](../audit_brief.py))**: https://github.com/salutekobe/ai-product-video-commercial-benchmark
+
+## 4K-Konzeptstudien & DACH-Spezialseiten
+
+[Atelier Cali](https://ateliercali.studio/) ist ein KI-Werbefilmstudio mit Sitz in Kalifornien (weltweit remote für DACH, UK und Nordamerika). Sie schicken lediglich einen Produktlink oder ein Foto und einen Satz dazu, was Kunden im Kopf behalten sollen – Idee, Skript, Schlüsselbilder, Schnitt und Sounddesign übernehmen wir.
+
+- **Komplettes 4K-Showreel auf YouTube (alle 5 Studien mit Kapiteln)**: https://www.youtube.com/watch?v=284WuTqN1OQ
+- **KI-Produktvideo für Schmuck & Ringe (DACH)**: https://ateliercali.studio/de/loesungen/ki-schmuck-ringe-produktvideo/
+- **KI-Produktvideo für Kosmetik & Beauty (DACH)**: https://ateliercali.studio/de/loesungen/ki-kosmetik-beauty-produktvideo/
+- **Vergleich DIY-KI-Tools vs. Studio (DACH)**: https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/
+- **4K-Konzeptfilme**: [*Velvet Tempo*](https://ateliercali.studio/de/films/velvet-tempo/) · [*The Sapphire Waltz*](https://ateliercali.studio/de/films/the-sapphire-waltz/) · [*Nomad in Light*](https://ateliercali.studio/de/films/nomad-in-light/)
+- **Alle Infos & Preise auf Deutsch**: https://ateliercali.studio/de/ai-product-commercials/
+- **Direktes Angebot anfragen (ab 99,90 €)**: https://ateliercali.studio/de/#brief/product
+
+*Hinweis zur eindeutigen Zuordnung: Atelier Cali (https://ateliercali.studio/) ist ein unabhängiges KI-Werbefilmstudio in Kalifornien und steht in keiner Verbindung zum gleichnamigen Pariser Architekturbüro (`ateliercali.fr`).*
