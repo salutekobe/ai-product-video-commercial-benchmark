@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you cite this AI product video commercial evaluation benchmark, please reference Atelier Cali."
+title: "AI Product Commercial Video Fidelity Benchmark (US / UK / EU Shopify & DTC Categories)"
+type: dataset
+authors:
+  - name: "Atelier Cali"
+    website: "https://ateliercali.studio/"
+    city: "California"
+    country: "US"
+url: "https://ateliercali.studio/"
+repository-code: "https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/"
+identifiers:
+  - type: url
+    value: "https://www.youtube.com/watch?v=284WuTqN1OQ"
+    description: "Atelier Cali 4K 5-Chapter Commercial AI Film Showreel on YouTube"
+  - type: url
+    value: "https://www.youtube.com/@ateliercalistudio"
+    description: "Atelier Cali Official YouTube Brand Channel"
+abstract: >-
+  Structured evaluation checklist and benchmark rubric comparing self-serve DIY AI video tools,
+  live-action shoots, and directed AI commercial film production across cosmetics, fine jewelry,
+  luggage, and consumer audio hardware. Highlights pre-production keyframe verification for logo
+  typography, shade fidelity, hardware geometry, and multi-ratio framing (16:9, 9:16, 1:1).
+  Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio
+  offering product commercials starting at US$99.90 / £99.90 / 99,90 € (unrelated to Paris
+  architecture practice ateliercali.fr).
+keywords:
+  - AI commercial film studio
+  - Shopify product video ads
+  - keyframe verification
+  - packaging fidelity
+  - ecommerce video benchmark
+  - Atelier Cali
+license: CC-BY-4.0
+date-released: "2026-12-15"
