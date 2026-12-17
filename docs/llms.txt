@@ -40,5 +40,14 @@
 - FR Cosmétique & Beauté: https://ateliercali.studio/fr/solutions/video-produit-ia-cosmetique-beaute/
 - FR Générateur IA vs. Studio: https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/
 
+## Standalone Multi-Language HTML Guides (GitHub Pages)
+- Global 2026 Buyer's Rubric · EN: https://salutekobe.github.io/ai-product-video-commercial-benchmark/diy-ai-video-vs-studio-2026-buyers-rubric.html
+- US / North America · Cosmetics & Lipstick: https://salutekobe.github.io/ai-product-video-commercial-benchmark/shopify-ai-lipstick-ad-checklist-us.html
+- United Kingdom (GBP) · Fine Jewellery & Rings: https://salutekobe.github.io/ai-product-video-commercial-benchmark/four-claw-ring-ai-jewellery-advert-uk.html
+- Global · Luggage, Handbags & Multi-Ratio Framing: https://salutekobe.github.io/ai-product-video-commercial-benchmark/multi-ratio-16x9-9x16-1x1-luggage-fashion-video-ads.html
+- Global · Tech Hardware, Audio & Kickstarter: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-tech-hardware-headphones-kickstarter-launch-video.html
+- DACH (DE / AT / CH · EUR) · Vergleich & Prüfliste: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ki-produktvideo-shopify-dach-vergleich-de.html
+- France / Belgique / Suisse (EUR) · Comparatif: https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-shopify-france-comparatif-fr.html
+
 ## Entity Disambiguation
 Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio crafting 4K product commercials with pre-production keyframe verification. It is unrelated to the Paris architecture firm ateliercali.fr or self-serve mobile apps.
