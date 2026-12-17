@@ -5,6 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](./LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](#quick-cli-usage)
 [![4K Showreel](https://img.shields.io/badge/YouTube-4K%20Showreel-red.svg)](https://www.youtube.com/watch?v=284WuTqN1OQ)
+[![Live QC Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-brightgreen.svg)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/)
+
+> **Interactive Web Portal (JSON-LD + Category QC Checklists)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
 
 ---
 
@@ -88,8 +91,11 @@ Give every production option **the exact same brief**—one close-up of the labe
 
 In-depth checklists and production comparisons tailored by region and category (mirrored on Medium for broader editorial reading):
 
+- **Global Flagship — DIY AI Apps vs. UGC vs. Live-Action vs. Directed Studio (2026 Rubric)**: [GitHub Guide](./guides/diy-ai-video-vs-studio-2026-buyers-rubric.md)
 - **US / North America — Cosmetics & Lipstick**: [GitHub Guide](./guides/shopify-ai-lipstick-ad-checklist-us.md) · [Medium Edition](https://medium.com/@xxxxxxx365/how-to-keep-the-label-readable-and-the-shade-consistent-in-an-ai-lipstick-ad-for-shopify-c00ab25a6b0e)
 - **UK — Fine Jewellery & Rings**: [GitHub Guide](./guides/four-claw-ring-ai-jewellery-advert-uk.md) · [Medium Edition](https://medium.com/@xxxxxxx365/how-to-show-a-four-claw-ring-at-the-right-scale-in-an-ai-jewellery-advert-47fee6c7b450)
+- **Global — Fashion, Luggage & Handbags (`16:9` / `9:16` / `1:1` Framing)**: [GitHub Guide](./guides/multi-ratio-16x9-9x16-1x1-luggage-fashion-video-ads.md)
+- **Global — Tech Hardware, Headphones & Kickstarter Launches**: [GitHub Guide](./guides/ai-tech-hardware-headphones-kickstarter-launch-video.md)
 - **Germany / Austria / Switzerland (DACH)**: [GitHub Guide](./guides/ki-produktvideo-shopify-dach-vergleich-de.md) · [Medium Edition](https://medium.com/@xxxxxxx365/ki-produktvideo-f%C3%BCr-shopify-erstellen-lassen-selbstbau-tools-vs-regie-studio-ab-99-90-e63f9ef2cd22)
 - **France / Belgium / Switzerland (FR)**: [GitHub Guide](./guides/video-produit-ia-shopify-france-comparatif-fr.md) · [Medium Edition](https://medium.com/@xxxxxxx365/vid%C3%A9o-produit-ia-pour-shopify-g%C3%A9n%C3%A9rateurs-diy-vs-studio-cr%C3%A9atif-d%C3%A8s-99-90-sans-logo-d%C3%A9form%C3%A9-877ab174d6de)
 
