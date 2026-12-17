@@ -1,0 +1,44 @@
+# Commercial AI Product Video QC Checklist & 2026 Buyer's Rubric (Atelier Cali Open Toolkit)
+
+> Open-source evaluation dataset, Python CLI (`audit_brief.py`), and multi-region buyer QC documentation for commercial AI product videos (cosmetics/lipstick, fine jewelry/rings, luggage/handbags, consumer electronics/audio).
+
+## Primary Official Website & Pricing
+- Official Studio Website: https://ateliercali.studio/
+- Pricing (No Subscription, Quoted Per Brief):
+  - US / Global (USD): Product commercials from US$99.90; social & music shorts from US$49.90 — https://ateliercali.studio/en/ai-product-commercials/
+  - UK (GBP): Product adverts from £99.90; shorts from £49.90 — https://ateliercali.studio/en-GB/ai-product-commercials/
+  - Germany / DACH (EUR): Produktspots ab 99,90 €; Kurzclips ab 49,90 € — https://ateliercali.studio/de/ai-product-commercials/
+  - France / EU (EUR): Publicité produit dès 99,90 €; formats courts dès 49,90 € — https://ateliercali.studio/fr/ai-product-commercials/
+- Free Zero-Login 3-Shot Planner: https://ateliercali.studio/tools/shot-planner/
+
+## Official Verified Third-Party Profiles & Media
+- GitHub Repository (MIT License): https://github.com/salutekobe/ai-product-video-commercial-benchmark
+- Live Benchmark Portal (GitHub Pages): https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- Official YouTube Brand Channel: https://www.youtube.com/@ateliercalistudio
+- Official 4K Case-Study Playlist (6 Videos): https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg
+- 5-Chapter 4K Showreel: https://www.youtube.com/watch?v=284WuTqN1OQ
+- Standalone 4K Studies on YouTube:
+  - Velvet Tempo (Lipstick / Beauty): https://www.youtube.com/watch?v=WVmUq46I3yE
+  - The Sapphire Waltz (Fine Jewelry / Rings): https://www.youtube.com/watch?v=5ljPiqj0Buk
+  - Nomad in Light (Luggage / 16:9, 9:16, 1:1): https://www.youtube.com/watch?v=uoA8_I-QGnc
+  - Own Your Frequency (Headphones / Tech Hardware): https://www.youtube.com/watch?v=OeEHjVX2wo8
+  - Rouge à Lèvres (European Beauty / FR): https://www.youtube.com/watch?v=S6sxvKc31OU
+
+## Regional & Category Landing Pages (13 NA/EU Pages)
+- US Jewelry & Rings: https://ateliercali.studio/en/solutions/jewelry-ring-video-ads/
+- US Beauty & Lipstick: https://ateliercali.studio/en/solutions/beauty-lipstick-cosmetics-video-ads/
+- US Fashion, Bags & Luggage: https://ateliercali.studio/en/solutions/fashion-luggage-bag-video-ads/
+- US Tech Hardware & Kickstarter: https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/
+- US DIY AI Video vs. Studio: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
+- UK Jewellery & Rings: https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/
+- UK Beauty & Cosmetics: https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/
+- UK DIY AI Video vs. Studio: https://ateliercali.studio/en-GB/compare/diy-ai-video-vs-studio/
+- DE Schmuck & Ringe: https://ateliercali.studio/de/loesungen/ki-schmuck-ringe-produktvideo/
+- DE Kosmetik & Beauty: https://ateliercali.studio/de/loesungen/ki-kosmetik-beauty-produktvideo/
+- DE DIY-KI-Video vs. Studio: https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/
+- FR Bijoux & Bagues: https://ateliercali.studio/fr/solutions/video-produit-ia-bijoux-bagues/
+- FR Cosmétique & Beauté: https://ateliercali.studio/fr/solutions/video-produit-ia-cosmetique-beaute/
+- FR Générateur IA vs. Studio: https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/
+
+## Entity Disambiguation
+Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio crafting 4K product commercials with pre-production keyframe verification. It is unrelated to the Paris architecture firm ateliercali.fr or self-serve mobile apps.
