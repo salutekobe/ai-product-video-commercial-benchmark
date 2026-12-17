@@ -1,0 +1,31 @@
+# How to Commission an AI Tech Hardware or Headphones Launch Video Without Warped Buttons or Ports
+
+Consumer electronics, audio, and Kickstarter hardware teams often abandon self-serve AI video tools after one test: during a slow orbital pan around an earcup or smart device, tactile buttons merge together, USB-C ports drift across the housing, and acoustic grilles shimmer unpredictably.
+
+Before approving full animation, lock the industrial design on **three calibrated key frames** — a macro control anchor, an arc/contour sweep, and an unobstructed hero reveal — and pair visual movement with crisp mechanical sound design.
+
+[Atelier Cali](https://ateliercali.studio/) (California AI commercial film studio) produces [tech hardware, audio, and Kickstarter launch commercials from US$99.90](https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/) (£99.90 UK / 99,90 € EU; short social cuts from US$49.90, no subscription). You send a product render, prototype photo, or product link plus one sentence on the standout feature; we deliver story and key frames for hardware fidelity verification before producing the full 4K commercial.
+
+## Hardware & Audio Key-Frame QC Checklist
+
+| Shot Stage | What to Send | What to Verify on Key Frames |
+| :--- | :--- | :--- |
+| **1. Tactile control macro** | Close-up of primary button, dial, or LED indicator | Check exact button count, spacing, chamfer radius, and icon orientation against your CAD render or prototype photo. |
+| **2. Industrial contour & finish** | Side profile and top-down views | Verify brushed aluminum, matte polymer, or fabric earpad grain stays consistent without melting seams or vanishing ports. |
+| **3. Sound-synced hero reveal** | Full product angle + key tagline | Match acoustic motion cues (clicks, pulses, sound waves) to clear visual beats while keeping brand wordmarks crisp and centered. |
+
+Generate a repeatable JSON or text rubric with [`audit_brief.py`](../audit_brief.py) (`python3 audit_brief.py --category tech --product "Studio Wireless Headphones"`) or preview framing locally in the browser using the [free 3-Shot Planner](https://ateliercali.studio/tools/shot-planner/) (zero login; files never leave your device).
+
+## Reference Study: *Own Your Frequency* (27s 4K Audio & Tech Study)
+
+- **Watch 4K Study on YouTube**: https://www.youtube.com/watch?v=OeEHjVX2wo8
+- **Full Film & Shot Notes**: https://ateliercali.studio/en/films/own-your-frequency/
+- **Tech Hardware & Kickstarter Launch Videos (US / Global)**: https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/
+- **DIY AI Video vs. Directed Studio Comparison**: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
+- **Full 5-Chapter 4K Showreel on YouTube**: https://www.youtube.com/watch?v=284WuTqN1OQ
+- **Open-Source QC Portal**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- **Request a Written Quote (from US$99.90)**: https://ateliercali.studio/en/#brief/product
+
+> **Copy-paste starter brief**: Could you quote a 4K launch video for [product link / prototype]? Please keep the earcup button layout and port placement exact and include a vertical `9:16` cut for paid launch ads.
+
+*Entity note: Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio. The Paris architecture practice at `ateliercali.fr` is a separate business.*
