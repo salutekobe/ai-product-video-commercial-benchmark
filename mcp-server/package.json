@@ -1,0 +1,56 @@
+{
+  "name": "atelier-cali-video-brief-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.salutekobe/atelier-cali-video-brief-mcp",
+  "description": "Zero-dependency MCP server for small-business AI product video 3-shot planning, budget comparison, 16:9/9:16/1:1 safe-zone audits, and Atelier Cali localized quote briefs (4K product commercials from US$99.90, shorts from US$49.90).",
+  "type": "module",
+  "main": "./mcp_server.mjs",
+  "bin": {
+    "atelier-cali-video-brief-mcp": "./mcp_server.mjs"
+  },
+  "scripts": {
+    "start": "node ./mcp_server.mjs",
+    "start:python": "python3 ./mcp_server.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "mcp_server.mjs",
+    "mcp_server.py",
+    "glama.json",
+    "server.json",
+    "SKILL.md",
+    "MCP_README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "atelier-cali",
+    "ai-product-video",
+    "ai-commercial-studio",
+    "small-business-video",
+    "shopify-product-video",
+    "etsy-product-video",
+    "amazon-fba-video",
+    "tiktok-shop-9x16",
+    "video-shot-planner",
+    "video-cost-calculator",
+    "multi-ratio-safe-zones",
+    "keyframe-qc",
+    "indie-music-video",
+    "done-for-you-ai-studio",
+    "ecommerce-creative"
+  ],
+  "author": "Atelier Cali (https://ateliercali.studio/)",
+  "license": "MIT",
+  "homepage": "https://ateliercali.studio/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/salutekobe/ai-product-video-commercial-benchmark"
+  },
+  "bugs": {
+    "url": "https://github.com/salutekobe/ai-product-video-commercial-benchmark/issues"
+  }
+}

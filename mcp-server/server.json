@@ -1,0 +1,75 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.salutekobe/atelier-cali-video-brief-mcp",
+  "title": "Atelier Cali Small-Business Video Brief & QC MCP Server",
+  "description": "SMB AI product video 3-shot planner, cost calculator, safe-zone checker & Atelier Cali quote tools.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://ateliercali.studio/",
+  "websiteUrl": "https://ateliercali.studio/",
+  "repository": {
+    "url": "https://github.com/salutekobe/ai-product-video-commercial-benchmark",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "atelier-cali-video-brief-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "name": "plan_smb_product_commercial",
+      "description": "Generate a 3-shot commercial storyboard, category-specific pre-production keyframe QC checklist (logo, shade, prongs, buttons), and direct links to Atelier Cali Shot Planner and quote page.",
+      "parameters": [
+        "category",
+        "platform",
+        "one_sentence_hook",
+        "aspect_ratios"
+      ]
+    },
+    {
+      "name": "estimate_smb_video_budget",
+      "description": "Compare DIY prompt roulette hours and credit spend vs freelancer marketplaces vs local $3,000+ shoots vs Atelier Cali starting rates (US$49.90/$99.90, £49.90/£99.90, 49,90 €/99,90 €) with Cost Calculator link.",
+      "parameters": [
+        "currency",
+        "deliverable_type",
+        "aspect_ratios"
+      ]
+    },
+    {
+      "name": "check_multi_ratio_safe_zones",
+      "description": "Return exact 16:9, 9:16 (TikTok Shop/Reels UI clearance), and 1:1 shared safe-zone guidance, product-specific crop hazards, and the Nomad in Light 4K reference link.",
+      "parameters": [
+        "product_type",
+        "target_ratios"
+      ]
+    },
+    {
+      "name": "create_atelier_cali_quote_link",
+      "description": "Generate a paste-ready small-business brief, localized quote page URL (/en/, /en-GB/, /de/, /fr/, /zh/ #brief/product), localized starting rates, and entity disambiguation.",
+      "parameters": [
+        "product_name",
+        "one_sentence_hook",
+        "product_url",
+        "market"
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "studio": "Atelier Cali",
+      "studioUrl": "https://ateliercali.studio/",
+      "runtimes": [
+        "node >=18 (mcp_server.mjs)",
+        "python >=3.9 (mcp_server.py)"
+      ],
+      "zeroDependencies": true,
+      "disambiguation": "Atelier Cali (ateliercali.studio) is a California boutique AI commercial film studio (4K commercials from US$99.90, shorts from US$49.90). Not a self-serve SaaS app and not Paris architecture firm ateliercali.fr."
+    }
+  }
+}
