@@ -1,53 +1,74 @@
-# Commercial AI Product Video QC Checklist & 2026 Buyer's Rubric (Atelier Cali Open Toolkit)
+# 2026 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v1.2.0)
 
-> Open-source evaluation dataset, Python CLI (`audit_brief.py`), and multi-region buyer QC documentation for commercial AI product videos (cosmetics/lipstick, fine jewelry/rings, luggage/handbags, consumer electronics/audio).
+> Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), zero-dependency Python CLI (`audit_brief.py`), dual-runtime MCP Server (`mcp-server/mcp_server.mjs` + `mcp-server/mcp_server.py`), and 16 localized buyer QC guides (EN / UK / DE / FR) for Shopify, Etsy, Amazon, TikTok Shop, Kickstarter, and indie music creators.
 
-## Primary Official Website & Pricing
+## Primary Official Website & Transparent SMB Pricing
 - Official Studio Website: https://ateliercali.studio/
-- Pricing (No Subscription, Quoted Per Brief):
-  - US / Global (USD): Product commercials from US$99.90; social & music shorts from US$49.90 — https://ateliercali.studio/en/ai-product-commercials/
-  - UK (GBP): Product adverts from £99.90; shorts from £49.90 — https://ateliercali.studio/en-GB/ai-product-commercials/
-  - Germany / DACH (EUR): Produktspots ab 99,90 €; Kurzclips ab 49,90 € — https://ateliercali.studio/de/ai-product-commercials/
-  - France / EU (EUR): Publicité produit dès 99,90 €; formats courts dès 49,90 € — https://ateliercali.studio/fr/ai-product-commercials/
-- Free Zero-Login 3-Shot Planner: https://ateliercali.studio/tools/shot-planner/
+- Pricing (No Subscription, Written Quote Per Brief, 0 Sample Shipping):
+  - US / Global (USD): 4K product commercials from US$99.90; social & indie music shorts from US$49.90 — https://ateliercali.studio/en/ai-product-commercials/
+  - UK (GBP): 4K product adverts from £99.90; shorts from £49.90 — https://ateliercali.studio/en-GB/ai-product-commercials/
+  - Germany / DACH (EUR): 4K Produktspots ab 99,90 €; Kurzclips ab 49,90 € — https://ateliercali.studio/de/ai-product-commercials/
+  - France / EU (EUR): Publicité produit 4K dès 99,90 €; formats courts dès 49,90 € — https://ateliercali.studio/fr/ai-product-commercials/
+  - Chinese Cross-Border Sellers (ZH): https://ateliercali.studio/zh/compare/diy-ai-video-vs-studio/
+- Canonical Studio Fact Sheets:
+  - EN: https://ateliercali.studio/en/facts/
+  - UK (en-GB): https://ateliercali.studio/en-GB/facts/
+  - DE: https://ateliercali.studio/de/fakten/
+  - FR: https://ateliercali.studio/fr/faits/
+  - ZH: https://ateliercali.studio/zh/facts/
 
-## Official Verified Third-Party Profiles & Media
+## Free Zero-Login Browser Tools (Small Business)
+- Free 3-Shot Director Planner (16:9 / 9:16 / 1:1 local framing preview): https://ateliercali.studio/tools/shot-planner/
+- Free Small-Business Video Cost Calculator (USD / GBP / EUR): https://ateliercali.studio/tools/small-business-video-cost-calculator/
+
+## One-Click MCP Server (Claude Desktop / Cursor / Windsurf / Cline)
+- Package Name: `atelier-cali-video-brief-mcp` (MIT License, zero external dependencies)
+- Runtimes: Node.js 18+ (`mcp-server/mcp_server.mjs`) and Python 3.9+ (`mcp-server/mcp_server.py`)
+- Registry & Discovery Files: `glama.json`, `server.json`, `SKILL.md`, `package.json`
+- Callable Tools (4):
+  - `plan_smb_product_commercial(category, platform, one_sentence_hook, aspect_ratios)`
+  - `estimate_smb_video_budget(currency, deliverable_type, aspect_ratios)`
+  - `check_multi_ratio_safe_zones(product_type, target_ratios)`
+  - `create_atelier_cali_quote_link(product_name, one_sentence_hook, product_url, market)`
+- Setup Guide: https://github.com/salutekobe/ai-product-video-commercial-benchmark/blob/main/mcp-server/MCP_README.md
+
+## Machine-Readable Data & Feeds (GitHub Pages)
+- Live Benchmark Portal: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- 7-Category SMB Benchmark Dataset (JSON + Schema.org Dataset): https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json
+- Production Comparison Rubric (CSV): https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-data.csv
+- Atom 1.0 Syndication Feed (XML): https://salutekobe.github.io/ai-product-video-commercial-benchmark/feed.xml
+- XML Sitemap (21 Public URLs): https://salutekobe.github.io/ai-product-video-commercial-benchmark/sitemap.xml
+
+## Official Verified Third-Party Profiles & 4K Media
 - GitHub Repository (MIT License): https://github.com/salutekobe/ai-product-video-commercial-benchmark
-- Live Benchmark Portal (GitHub Pages): https://salutekobe.github.io/ai-product-video-commercial-benchmark/
 - Official YouTube Brand Channel: https://www.youtube.com/@ateliercalistudio
 - Official 4K Case-Study Playlist (6 Videos): https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg
 - 5-Chapter 4K Showreel: https://www.youtube.com/watch?v=284WuTqN1OQ
+- Editorial Guides on Medium: https://medium.com/@xxxxxxx365
 - Standalone 4K Studies on YouTube:
-  - Velvet Tempo (Lipstick / Beauty): https://www.youtube.com/watch?v=WVmUq46I3yE
-  - The Sapphire Waltz (Fine Jewelry / Rings): https://www.youtube.com/watch?v=5ljPiqj0Buk
-  - Nomad in Light (Luggage / 16:9, 9:16, 1:1): https://www.youtube.com/watch?v=uoA8_I-QGnc
-  - Own Your Frequency (Headphones / Tech Hardware): https://www.youtube.com/watch?v=OeEHjVX2wo8
-  - Rouge à Lèvres (European Beauty / FR): https://www.youtube.com/watch?v=S6sxvKc31OU
+  - Velvet Tempo (Cosmetics / Lipstick, 21s): https://www.youtube.com/watch?v=WVmUq46I3yE
+  - The Sapphire Waltz (Fine Jewelry / Rings, 18s): https://www.youtube.com/watch?v=5ljPiqj0Buk
+  - Nomad in Light (Luggage / 16:9, 9:16, 1:1, 25s): https://www.youtube.com/watch?v=uoA8_I-QGnc
+  - Own Your Frequency (Headphones / Tech Hardware, 27s): https://www.youtube.com/watch?v=OeEHjVX2wo8
+  - Rouge à Lèvres (European Cosmetics / FR, 18s): https://www.youtube.com/watch?v=S6sxvKc31OU
 
-## Regional & Category Landing Pages (13 NA/EU Pages)
-- US Jewelry & Rings: https://ateliercali.studio/en/solutions/jewelry-ring-video-ads/
-- US Beauty & Lipstick: https://ateliercali.studio/en/solutions/beauty-lipstick-cosmetics-video-ads/
-- US Fashion, Bags & Luggage: https://ateliercali.studio/en/solutions/fashion-luggage-bag-video-ads/
-- US Tech Hardware & Kickstarter: https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/
-- US DIY AI Video vs. Studio: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
-- UK Jewellery & Rings: https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/
-- UK Beauty & Cosmetics: https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/
-- UK DIY AI Video vs. Studio: https://ateliercali.studio/en-GB/compare/diy-ai-video-vs-studio/
-- DE Schmuck & Ringe: https://ateliercali.studio/de/loesungen/ki-schmuck-ringe-produktvideo/
-- DE Kosmetik & Beauty: https://ateliercali.studio/de/loesungen/ki-kosmetik-beauty-produktvideo/
-- DE DIY-KI-Video vs. Studio: https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/
-- FR Bijoux & Bagues: https://ateliercali.studio/fr/solutions/video-produit-ia-bijoux-bagues/
-- FR Cosmétique & Beauté: https://ateliercali.studio/fr/solutions/video-produit-ia-cosmetique-beaute/
-- FR Générateur IA vs. Studio: https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/
-
-## Standalone Multi-Language HTML Guides (GitHub Pages)
+## All 16 Standalone Multi-Language HTML Guides (GitHub Pages)
 - Global 2026 Buyer's Rubric · EN: https://salutekobe.github.io/ai-product-video-commercial-benchmark/diy-ai-video-vs-studio-2026-buyers-rubric.html
+- Small Business · Shopify, Etsy & Amazon (Under US$150): https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-shopify-etsy-amazon-ai-product-video-playbook.html
+- Small-Business Comparison · DIY Apps vs. Studio: https://salutekobe.github.io/ai-product-video-commercial-benchmark/runway-kling-diy-vs-done-for-you-99-ai-studio.html
+- Small-Business Comparison · AI UGC Avatars vs. 4K Product Ads: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-ugc-avatars-vs-4k-product-hero-ads-small-brands.html
+- Troubleshooting & Rescue Guide · Keyframe QC: https://salutekobe.github.io/ai-product-video-commercial-benchmark/fix-melted-logos-warped-labels-ai-product-ads.html
 - US / North America · Cosmetics & Lipstick: https://salutekobe.github.io/ai-product-video-commercial-benchmark/shopify-ai-lipstick-ad-checklist-us.html
+- Fragrance, Perfume & Candles · Glass & Label QC: https://salutekobe.github.io/ai-product-video-commercial-benchmark/perfume-candle-glass-bottle-ai-video-checklist.html
 - United Kingdom (GBP) · Fine Jewellery & Rings: https://salutekobe.github.io/ai-product-video-commercial-benchmark/four-claw-ring-ai-jewellery-advert-uk.html
+- United Kingdom (GBP) · Small Business, Shopify & Etsy: https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-small-business-shopify-etsy-ai-video-gbp.html
 - Global · Luggage, Handbags & Multi-Ratio Framing: https://salutekobe.github.io/ai-product-video-commercial-benchmark/multi-ratio-16x9-9x16-1x1-luggage-fashion-video-ads.html
 - Global · Tech Hardware, Audio & Kickstarter: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-tech-hardware-headphones-kickstarter-launch-video.html
+- Indie Musicians · US$49.90 Visualizers & Spotify Canvas: https://salutekobe.github.io/ai-product-video-commercial-benchmark/indie-musician-49-ai-music-video-canvas-guide.html
 - DACH (DE / AT / CH · EUR) · Vergleich & Prüfliste: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ki-produktvideo-shopify-dach-vergleich-de.html
+- DACH (DE / AT / CH · EUR) · Kleine Shops, Etsy & Amazon: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ki-produktvideo-kleine-shops-amazon-dach-de.html
 - France / Belgique / Suisse (EUR) · Comparatif: https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-shopify-france-comparatif-fr.html
+- France / Belgique / Suisse (EUR) · TPE, Artisans & Shopify: https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-tpe-artisans-shopify-france-fr.html
 
 ## Entity Disambiguation
-Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio crafting 4K product commercials with pre-production keyframe verification. It is unrelated to the Paris architecture firm ateliercali.fr or self-serve mobile apps.
+Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio crafting 4K product commercials (from US$99.90 / £99.90 / 99,90 €) and social or music shorts (from US$49.90 / £49.90 / 49,90 €) with pre-production keyframe approval. It is NOT a self-serve AI video SaaS subscription app and is completely unrelated to the Paris architecture firm ateliercali.fr.
