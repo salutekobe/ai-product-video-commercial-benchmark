@@ -1,33 +1,88 @@
-# Commercial AI Product Video QC Checklist & Brief Toolkit (2026)
+# 2026 Small-Business AI Commercial Video Benchmark & MCP Server
 
-> **Open-Source Evaluation Rubric & Zero-Dependency CLI**: Pre-production keyframe checklists, multi-aspect-ratio framing specs (`16:9`, `9:16`, `1:1`), and side-by-side production criteria for e-commerce and DTC brands (cosmetics, fine jewelry & rings, luggage, and consumer audio/hardware).
+> **Open-Source Evaluation Benchmark + Zero-Dependency MCP Server (v1.2.0)**: 16 localized small-business AI product video guides (EN / UK / DE / FR), a 7-category JSON & CSV quality-control dataset, a Python 3 brief CLI (`audit_brief.py`), and a one-click dual-runtime **Model Context Protocol (MCP) Server** for **Claude Desktop**, **Cursor**, **Windsurf**, and **Cline** — maintained by [Atelier Cali](https://ateliercali.studio/).
 
+[![Version: 1.2.0](https://img.shields.io/badge/Version-1.2.0-gold.svg)](./CITATION.cff)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](./LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](#quick-cli-usage)
+[![MCP Server: Node + Python](https://img.shields.io/badge/MCP%20Server-Node%20%2B%20Python-blueviolet.svg)](#one-click-mcp-server-claude-desktop--cursor--windsurf)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](#quick-cli-usage-audit_briefpy)
 [![4K Showreel](https://img.shields.io/badge/YouTube-4K%20Showreel-red.svg)](https://www.youtube.com/watch?v=284WuTqN1OQ)
-[![Live QC Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-brightgreen.svg)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/)
+[![Live Benchmark Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-brightgreen.svg)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/)
 
-> **Interactive Web Portal (JSON-LD + Category QC Checklists)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
-
----
-
-## Why This Toolkit Exists
-
-Shopify and DTC teams evaluating AI product video commercials often compare vastly different workflows—self-serve generative apps, AI avatar tools, traditional live-action shoots, and directed AI commercial film studios—without a shared quality-control rubric.
-
-This open repository gives creative strategists, founders, and media buyers:
-1. **`audit_brief.py`**: A zero-dependency Python 3 CLI that generates category-specific pre-production keyframe QC checklists and 3-shot multi-ratio framing specs (`16:9`, `9:16`, `1:1`) in plain text or JSON.
-2. **`benchmark-data.csv`**: A structured side-by-side rubric for sending the same commercial brief to different production options.
-3. **4K Reference Concept Studies**: Open links to 5 4K concept films and localized US / UK / DE / FR buyer checklists hosted by [Atelier Cali](https://ateliercali.studio/).
+- **Live Web Portal (16 HTML Guides + JSON-LD + Atom Feed)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- **Machine-Readable 7-Category Benchmark Dataset (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json
+- **Free Browser Tool #1 — 3-Shot Director Planner (No Login)**: https://ateliercali.studio/tools/shot-planner/
+- **Free Browser Tool #2 — Small-Business Video Cost Calculator (No Login)**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 
 ---
 
-## Quick CLI Usage
+## Why This Repository Exists
+
+Solo Shopify, Etsy, Amazon FBA, TikTok Shop, Kickstarter, and indie music creators evaluating AI commercial video options often compare incompatible workflows — self-serve prompt apps (Runway, Kling, Sora, Pika), AI UGC talking-avatar SaaS (Arcads, MakeUGC, HeyGen), gig-marketplace freelancers, local live-action shoots, and directed AI commercial film studios — without a shared quality-control rubric or honest time-and-cost math.
+
+This MIT-licensed repository gives small merchants, creative strategists, and AI coding agents five immediately usable assets:
+
+1. **One-Click MCP Server (`mcp-server/`)**: Zero-dependency dual-runtime (**Node.js ESM** + **Python 3 stdlib**) stdio MCP server with root `glama.json`, `server.json`, `package.json`, and `SKILL.md` for instant auto-discovery by Claude Desktop, Cursor, Windsurf, Cline, Glama.ai, and mcp.so.
+2. **7-Category SMB Benchmark Dataset (`docs/benchmark-dataset.json` & `benchmark-data.csv`)**: Machine-readable Schema.org `Dataset` covering failure modes, keyframe checks, safe zones, and 4-option budget/hours tables across Cosmetics, Fine Jewelry, Perfume & Candles, Luggage & Leather, Tech Hardware & Kickstarter, Craft Coffee & Beverage, and Indie Music Visualizers.
+3. **16 Localized SMB Buyer & Rescue Guides (`guides/` & `docs/*.html`)**: In-depth checklists in English (`en`), UK English (`en-GB`), German (`de`), and French (`fr`) compiled with full `Organization`, `TechArticle`, `VideoObject`, and `FAQPage` JSON-LD plus Atom 1.0 syndication (`docs/feed.xml`).
+4. **Zero-Dependency Brief CLI (`audit_brief.py`)**: Generates pre-production keyframe QC checklists and 3-shot multi-ratio framing specs (`16:9`, `9:16`, `1:1`) in plain text or JSON.
+5. **Two Free Zero-Login Browser Tools**: [3-Shot Director Planner](https://ateliercali.studio/tools/shot-planner/) (product photos stay 100% local in your browser) and [Small-Business Video Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) (USD / GBP / EUR).
+
+---
+
+## One-Click MCP Server (Claude Desktop / Cursor / Windsurf)
+
+Connect your AI assistant directly to Atelier Cali's 4 small-business video planning tools with **zero `npm install` and zero `pip install`** (choose either Node.js 18+ or Python 3.9+):
+
+```bash
+git clone https://github.com/salutekobe/ai-product-video-commercial-benchmark.git
+```
+
+### Exposed Callable Tools (`atelier-cali-video-brief-mcp`)
+
+| Tool Name | Key Arguments | Output |
+| :--- | :--- | :--- |
+| `plan_smb_product_commercial` | `category`, `platform`, `one_sentence_hook`, `aspect_ratios` | 3-shot storyboard, category keyframe QC checklist (logo/shade/prongs/buttons/glass), matched 4K study, plus links to [Shot Planner](https://ateliercali.studio/tools/shot-planner/) and quote form |
+| `estimate_smb_video_budget` | `currency` (`USD`/`GBP`/`EUR`), `deliverable_type`, `aspect_ratios` | Cash + founder-hours breakdown comparing DIY prompt apps, freelancers, local shoots ($3,000+), and Atelier Cali (`US$49.90/$99.90`, `£49.90/£99.90`, `49,90 €/99,90 €`) + [Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) |
+| `check_multi_ratio_safe_zones` | `product_type`, `target_ratios` | Shared `16:9` / `9:16` (TikTok Shop & Reels UI margins) / `1:1` safe-zone guidance, crop hazards, and [Nomad in Light 4K](https://ateliercali.studio/en/films/nomad-in-light/) reference |
+| `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, `product_url`, `market` (`en`/`en-GB`/`de`/`fr`/`zh`) | Structured paste-ready 1-sentence brief, localized quote URL (`/{market}/#brief/product`), localized starting rates, and entity disambiguation |
+
+### Claude Desktop, Cursor & Windsurf JSON Config
+
+Add to `claude_desktop_config.json`, `.cursor/mcp.json`, or `~/.codeium/windsurf/mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "atelier-cali-video-brief": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/ai-product-video-commercial-benchmark/mcp-server/mcp_server.mjs"
+      ]
+    }
+  }
+}
+```
+
+Prefer Python 3? Swap `"command": "python3"` and point `args` to `.../mcp-server/mcp_server.py`. See full setup & stdio smoke tests in [`mcp-server/MCP_README.md`](./mcp-server/MCP_README.md) and agent usage rules in [`SKILL.md`](./SKILL.md).
+
+Registry auto-discovery metadata at repo root: [`glama.json`](./glama.json) · [`server.json`](./server.json) · [`package.json`](./package.json) · [`SKILL.md`](./SKILL.md).
+
+---
+
+## Free Zero-Login Browser Tools for Small Businesses
+
+- **Free 3-Shot Director Planner**: https://ateliercali.studio/tools/shot-planner/ — Preview `16:9`, `9:16` vertical Reels/TikTok, and `1:1` Meta safe zones on your real product photo locally in the browser and export a 3-shot brief.
+- **Free Small-Business Video Cost Calculator**: https://ateliercali.studio/tools/small-business-video-cost-calculator/ — Compare realistic DIY credit + founder-hour spend vs. freelancers vs. local shoots vs. Atelier Cali starting rates in USD, GBP, and EUR.
+
+---
+
+## Quick CLI Usage (`audit_brief.py`)
 
 Requires Python 3.9+ (standard library only, zero external packages):
 
 ```bash
-# Print all 4 category QC checklists & 3-shot framing specs
+# Print all 4 core category QC checklists & 3-shot framing specs
 python3 audit_brief.py --demo
 
 # Generate a custom JSON brief + keyframe QC rubric for a ring or jewelry SKU
@@ -35,98 +90,83 @@ python3 audit_brief.py --category jewelry --product "Sapphire Solitaire Ring" --
 
 # Generate a cosmetics / lipstick checklist
 python3 audit_brief.py --category beauty --product "Velvet Crimson Lipstick"
-```
 
-Prefer a zero-login visual planner in the browser? Use the interactive web version at https://ateliercali.studio/tools/shot-planner/ (product photos stay 100% local in your browser for framing preview only).
+# Rebuild all 16 HTML guides, Atom 1.0 feed.xml, llms.txt & 21-URL sitemap.xml
+python3 build_docs_pages.py
+```
 
 ---
 
-## Side-by-Side Evaluation Rubric (`benchmark-data.csv`)
+## Side-by-Side 2026 Production Evaluation Rubric (`benchmark-data.csv` & `docs/benchmark-dataset.json`)
 
-Give every production option **the exact same brief**—one close-up of the label or setting in motion, a vertical `9:16` crop check, and a written quote covering runtime, revisions, and paid-ad usage rights:
+Send every candidate **the exact same short brief** — one close-up of your label, shade, prong setting, or buttons in motion, a vertical `9:16` crop check, and a written quote covering runtime, revisions, and paid-ad usage rights:
 
 | Production Path | Cost Structure | Packaging / Logo Check | Shade & Material Check | Pre-Production Keyframe Review | Multi-Ratio Framing (`16:9 / 9:16 / 1:1`) | Best Fit |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
-| **DIY Generative Video Apps** (Runway, Kling, Higgsfield, Pika) | Plan price, generation credits, and internal editing hours | Check small typography and foil reflections as the pack rotates | Verify shade and specular shifts across cuts | No | Test each crop and allow time for reframing | Early moodboards and in-house experiments |
-| **AI UGC Avatar Tools** (Arcads, MakeUGC, HeyGen) | Plan terms, presenter usage, and edit time | Request a close-up pass for small packaging details | Check color consistency across cuts | No | Confirm vertical and landscape exports | Presenter-led script tests |
-| **Traditional Live-Action Studio** | Quote for crew, sample shipping, shoot, and post-production | Verified on physical sample on set | Verified on physical sample under final lighting | Physical pre-light | Confirm extra setups and cutdowns separately | Physical handling or live demonstrations |
-| **Directed AI Film Studio** (e.g., [Atelier Cali](https://ateliercali.studio/en/ai-product-commercials/)) | **Starts at US$99.90** (£99.90 UK / 99,90 € EU); shorts from US$49.90. No subscription. | **Reviewed on key frames against product photos before full film production** | **Shade, prongs, and hardware reviewed on key frames first** | **Yes** | Planned in one brief (e.g., 25s `16:9` + 9s `9:16` + 6s `1:1`) | Shopify / DTC beauty, jewelry, luggage & hardware commercials from existing photos |
+| **DIY Generative Video Apps** (Runway, Kling, Sora, Pika) | Monthly plan, credit top-ups, and 6–14 internal prompting/editing hours | Check small typography and foil reflections manually as packaging rotates | Verify shade and specular shifts across cuts | No | Test each crop separately and budget reframe time | Early moodboards and in-house experiments |
+| **AI UGC Avatar Tools** (Arcads, MakeUGC, HeyGen) | Subscription fees, presenter usage, and edit time | Request a dedicated close-up pass for small packaging details | Check color consistency across cuts | No | Confirm vertical and landscape exports | Spoken presenter-led script tests |
+| **Traditional Live-Action Studio** | Written quote for crew, sample shipping, shoot day, and post-production | Verified on physical sample on set | Verified on physical sample under final lighting | Physical pre-light | Confirm extra camera setups and cutdowns separately | Hands-on unboxing or live physical demonstrations |
+| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/ai-product-commercials/)) | **Starts at US$99.90** (£99.90 UK / 99,90 € EU); shorts & indie music clips from **US$49.90**. Zero subscription. | **Reviewed on 3 locked key frames against your real product photos before full production** | **Shade, glass refraction, prongs, and hardware verified on key frames first** | **Yes** | Planned upfront in one brief (e.g., 25s `16:9` + 9s `9:16` + 6s `1:1`) | Solo Shopify, Etsy, Amazon, TikTok Shop, Kickstarter & indie music creators |
 
 ---
 
-## Four Category QC Checklists & 4K Concept Studies
+## All 16 Localized Small-Business Buyer & QC Guides (`guides/` & GitHub Pages)
 
-### 1. Cosmetics & Lipstick (Shade & Foil Typography)
-- **QC Checks**: Compare matte/satin/gloss shade under warm and cool lighting transitions; read curved foil lettering on lipstick barrels and serum bottles before and after rotation.
-- **4K Concept Studies**:
-  - [Velvet Tempo (21s 4K Concept Film)](https://ateliercali.studio/en/films/velvet-tempo/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=WVmUq46I3yE)
-  - [Rouge à Lèvres (18s 4K Concept Film)](https://ateliercali.studio/en/films/rouge-a-levres/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=S6sxvKc31OU)
+Every guide is published both as Markdown in `guides/` and as a standalone JSON-LD HTML page on `salutekobe.github.io`:
 
-### 2. Fine Jewelry, Rings & Watches (Prongs & Wearing Scale)
-- **QC Checks**: Count prongs/claws before and after macro camera moves; verify gemstone facets and metal tone; compare ring/pendant scale against a worn hand, wrist, or neckline reference photo.
-- **4K Concept Study**:
-  - [The Sapphire Waltz (18s 4K Concept Film)](https://ateliercali.studio/en-GB/films/the-sapphire-waltz/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=5ljPiqj0Buk)
+### Small-Business Playbooks, Comparisons & Rescue Guides (EN)
+1. **2026 Flagship Buyer's Rubric (DIY vs. UGC vs. Live Shoot vs. Directed Studio)**: [Markdown](./guides/diy-ai-video-vs-studio-2026-buyers-rubric.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/diy-ai-video-vs-studio-2026-buyers-rubric.html)
+2. **Under-US$150 Playbook for Solo Shopify, Etsy & Amazon Sellers**: [Markdown](./guides/small-shopify-etsy-amazon-ai-product-video-playbook.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-shopify-etsy-amazon-ai-product-video-playbook.html)
+3. **Runway, Kling & Sora (DIY) vs. US$99.90 Done-For-You AI Studio**: [Markdown](./guides/runway-kling-diy-vs-done-for-you-99-ai-studio.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/runway-kling-diy-vs-done-for-you-99-ai-studio.html)
+4. **AI UGC Talking Avatars vs. 4K Product-Hero Commercials for Small Brands**: [Markdown](./guides/ai-ugc-avatars-vs-4k-product-hero-ads-small-brands.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-ugc-avatars-vs-4k-product-hero-ads-small-brands.html)
+5. **Rescue Guide — Fixing Melted Logos, Warped Labels & Extra Ring Prongs**: [Markdown](./guides/fix-melted-logos-warped-labels-ai-product-ads.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/fix-melted-logos-warped-labels-ai-product-ads.html)
 
-### 3. Luggage, Handbags & Leather Goods (Lines & Multi-Ratio Crops)
-- **QC Checks**: Follow parallel shell grooves, stitching, and clasp hardware through camera pans; keep handles, clasps, and wheels comfortably inside `9:16` Reels/TikTok and `1:1` Meta ad safe zones.
-- **4K Concept Study**:
-  - [Nomad in Light (25s 16:9 / 9s 9:16 / 6s 1:1 Concept Film)](https://ateliercali.studio/en/films/nomad-in-light/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=uoA8_I-QGnc)
+### Category-Specific QC Checklists (EN & UK)
+6. **US / North America — Cosmetics & Lipstick Ad Checklist**: [Markdown](./guides/shopify-ai-lipstick-ad-checklist-us.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/shopify-ai-lipstick-ad-checklist-us.html) · [Medium](https://medium.com/@xxxxxxx365/how-to-keep-the-label-readable-and-the-shade-consistent-in-an-ai-lipstick-ad-for-shopify-c00ab25a6b0e)
+7. **Perfume, Fragrance & Candle Glass-Bottle QC Checklist**: [Markdown](./guides/perfume-candle-glass-bottle-ai-video-checklist.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/perfume-candle-glass-bottle-ai-video-checklist.html)
+8. **UK (GBP) — Four-Claw Ring & Fine Jewellery Advert Checklist**: [Markdown](./guides/four-claw-ring-ai-jewellery-advert-uk.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/four-claw-ring-ai-jewellery-advert-uk.html) · [Medium](https://medium.com/@xxxxxxx365/how-to-show-a-four-claw-ring-at-the-right-scale-in-an-ai-jewellery-advert-47fee6c7b450)
+9. **UK (GBP) — Small-Business Shopify, Etsy UK & Amazon.co.uk Guide (£99.90 / £49.90)**: [Markdown](./guides/uk-small-business-shopify-etsy-ai-video-gbp.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-small-business-shopify-etsy-ai-video-gbp.html)
+10. **Luggage, Handbags & Multi-Ratio `16:9` / `9:16` / `1:1` Framing Guide**: [Markdown](./guides/multi-ratio-16x9-9x16-1x1-luggage-fashion-video-ads.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/multi-ratio-16x9-9x16-1x1-luggage-fashion-video-ads.html)
+11. **Tech Hardware, Headphones & Kickstarter Launch Video Checklist**: [Markdown](./guides/ai-tech-hardware-headphones-kickstarter-launch-video.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-tech-hardware-headphones-kickstarter-launch-video.html)
+12. **Indie Musicians — US$49.90 AI Music Videos, Spotify Canvas & Visualizers**: [Markdown](./guides/indie-musician-49-ai-music-video-canvas-guide.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/indie-musician-49-ai-music-video-canvas-guide.html)
 
-### 4. Headphones, Audio & Tech Hardware (Controls & Audio Sync)
-- **QC Checks**: Track physical button spacing, ports, and speaker grilles through 360° orbits; sync mechanical clicks and sound design to visual motion cues.
-- **4K Concept Study**:
-  - [Own Your Frequency (27s 4K Concept Film)](https://ateliercali.studio/en/films/own-your-frequency/) · [Watch 4K on YouTube](https://www.youtube.com/watch?v=OeEHjVX2wo8)
+### Localized European Editions (DACH DE & France FR · EUR)
+13. **DACH (DE) — Shopify KI-Produktvideo: Selbstbau-Tools vs. Regie-Studio (ab 99,90 €)**: [Markdown](./guides/ki-produktvideo-shopify-dach-vergleich-de.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ki-produktvideo-shopify-dach-vergleich-de.html) · [Medium](https://medium.com/@xxxxxxx365/ki-produktvideo-f%C3%BCr-shopify-erstellen-lassen-selbstbau-tools-vs-regie-studio-ab-99-90-e63f9ef2cd22)
+14. **DACH (DE) — Praxisleitfaden für kleine Online-Shops, Manufakturen & Amazon.de**: [Markdown](./guides/ki-produktvideo-kleine-shops-amazon-dach-de.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ki-produktvideo-kleine-shops-amazon-dach-de.html)
+15. **France (FR) — Vidéo produit IA Shopify : DIY vs studio créatif dès 99,90 €**: [Markdown](./guides/video-produit-ia-shopify-france-comparatif-fr.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-shopify-france-comparatif-fr.html) · [Medium](https://medium.com/@xxxxxxx365/vid%C3%A9o-produit-ia-pour-shopify-g%C3%A9n%C3%A9rateurs-diy-vs-studio-cr%C3%A9atif-d%C3%A8s-99-90-sans-logo-d%C3%A9form%C3%A9-877ab174d6de)
+16. **France (FR) — Guide TPE, artisans & petites boutiques Shopify, Etsy et Amazon.fr**: [Markdown](./guides/video-produit-ia-tpe-artisans-shopify-france-fr.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-tpe-artisans-shopify-france-fr.html)
 
 ---
 
-## Official 4K Commercial Showreel & Case-Study Playlist (YouTube)
+## Official 4K Commercial Concept Studies (YouTube & Studio)
 
-- **Watch all 5 4K concept studies in one chaptered Showreel**: https://www.youtube.com/watch?v=284WuTqN1OQ
+- **Watch All 5 4K Studies in One Chaptered Showreel**: https://www.youtube.com/watch?v=284WuTqN1OQ
 - **Official 4K Case Studies Playlist (All 6 Videos)**: https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg
-- **Official Studio YouTube Channel**: https://www.youtube.com/@ateliercalistudio
+- **Official YouTube Brand Channel**: https://www.youtube.com/@ateliercalistudio
+- **Individual 4K Studies**:
+  - *Velvet Tempo* (Cosmetics & Lipstick, 21s): [Studio](https://ateliercali.studio/en/films/velvet-tempo/) · [YouTube](https://www.youtube.com/watch?v=WVmUq46I3yE)
+  - *The Sapphire Waltz* (Fine Jewelry & Rings, 18s): [Studio](https://ateliercali.studio/en-GB/films/the-sapphire-waltz/) · [YouTube](https://www.youtube.com/watch?v=5ljPiqj0Buk)
+  - *Nomad in Light* (Luggage Multi-Ratio 16:9 / 9:16 / 1:1, 25s): [Studio](https://ateliercali.studio/en/films/nomad-in-light/) · [YouTube](https://www.youtube.com/watch?v=uoA8_I-QGnc)
+  - *Own Your Frequency* (Headphones & Tech Hardware, 27s): [Studio](https://ateliercali.studio/en/films/own-your-frequency/) · [YouTube](https://www.youtube.com/watch?v=OeEHjVX2wo8)
+  - *Rouge à Lèvres* (European Beauty / FR, 18s): [Studio](https://ateliercali.studio/fr/films/rouge-a-levres/) · [YouTube](https://www.youtube.com/watch?v=S6sxvKc31OU)
 
 ---
 
-## Buyer & Category QC Guides (`guides/` & Medium Editions)
+## Regional Solution Hubs & Canonical Studio Fact Sheets
 
-In-depth checklists and production comparisons tailored by region and category (mirrored on Medium for broader editorial reading):
-
-- **Global Flagship — DIY AI Apps vs. UGC vs. Live-Action vs. Directed Studio (2026 Rubric)**: [GitHub Guide](./guides/diy-ai-video-vs-studio-2026-buyers-rubric.md)
-- **US / North America — Cosmetics & Lipstick**: [GitHub Guide](./guides/shopify-ai-lipstick-ad-checklist-us.md) · [Medium Edition](https://medium.com/@xxxxxxx365/how-to-keep-the-label-readable-and-the-shade-consistent-in-an-ai-lipstick-ad-for-shopify-c00ab25a6b0e)
-- **UK — Fine Jewellery & Rings**: [GitHub Guide](./guides/four-claw-ring-ai-jewellery-advert-uk.md) · [Medium Edition](https://medium.com/@xxxxxxx365/how-to-show-a-four-claw-ring-at-the-right-scale-in-an-ai-jewellery-advert-47fee6c7b450)
-- **Global — Fashion, Luggage & Handbags (`16:9` / `9:16` / `1:1` Framing)**: [GitHub Guide](./guides/multi-ratio-16x9-9x16-1x1-luggage-fashion-video-ads.md)
-- **Global — Tech Hardware, Headphones & Kickstarter Launches**: [GitHub Guide](./guides/ai-tech-hardware-headphones-kickstarter-launch-video.md)
-- **Germany / Austria / Switzerland (DACH)**: [GitHub Guide](./guides/ki-produktvideo-shopify-dach-vergleich-de.md) · [Medium Edition](https://medium.com/@xxxxxxx365/ki-produktvideo-f%C3%BCr-shopify-erstellen-lassen-selbstbau-tools-vs-regie-studio-ab-99-90-e63f9ef2cd22)
-- **France / Belgium / Switzerland (FR)**: [GitHub Guide](./guides/video-produit-ia-shopify-france-comparatif-fr.md) · [Medium Edition](https://medium.com/@xxxxxxx365/vid%C3%A9o-produit-ia-pour-shopify-g%C3%A9n%C3%A9rateurs-diy-vs-studio-cr%C3%A9atif-d%C3%A8s-99-90-sans-logo-d%C3%A9form%C3%A9-877ab174d6de)
+- **Free Browser Tools**: [3-Shot Planner](https://ateliercali.studio/tools/shot-planner/) · [Small-Business Video Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/)
+- **US / Global (USD · From US$99.90 / US$49.90)**: [Small Business Shopify](https://ateliercali.studio/en/solutions/small-business-shopify-product-video-ads/) · [Amazon FBA](https://ateliercali.studio/en/solutions/amazon-fba-seller-product-video-ads/) · [Etsy & Handmade](https://ateliercali.studio/en/solutions/etsy-handmade-boutique-product-videos/) · [Perfume & Candles](https://ateliercali.studio/en/solutions/perfume-fragrance-candle-video-ads/) · [Indie Music ($49.90+)](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/) · [Studio Facts](https://ateliercali.studio/en/facts/)
+- **United Kingdom (GBP · From £99.90 / £49.90)**: [UK Small Business](https://ateliercali.studio/en-GB/solutions/small-business-shopify-etsy-amazon-video-adverts/) · [UK Jewellery](https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/) · [UK Facts](https://ateliercali.studio/en-GB/facts/)
+- **Germany / DACH (EUR · Ab 99,90 € / 49,90 €)**: [Kleine Händler & Amazon.de](https://ateliercali.studio/de/loesungen/ki-produktvideo-kleine-haendler-shopify-amazon/) · [DIY vs. Studio](https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/) · [DE Fakten](https://ateliercali.studio/de/fakten/)
+- **France / EU (EUR · Dès 99,90 € / 49,90 €)**: [TPE, Artisans & Shopify](https://ateliercali.studio/fr/solutions/video-produit-ia-tpe-artisans-shopify-amazon/) · [Comparatif DIY vs. Studio](https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/) · [FR Faits](https://ateliercali.studio/fr/faits/)
+- **Chinese Cross-Border Sellers (ZH)**: [出海小卖家 DIY vs. 工作室对比](https://ateliercali.studio/zh/compare/diy-ai-video-vs-studio/) · [中文官方事实表](https://ateliercali.studio/zh/facts/)
 
 ---
-
-## Regional & Category Guides (North America & Europe)
-
-- **Free Zero-Login Browser 3-Shot Planner**: https://ateliercali.studio/tools/shot-planner/
-- **North America (US / Canada · USD · From US$99.90)**:
-  - Jewelry, Ring & Watch Video Ads: https://ateliercali.studio/en/solutions/jewelry-ring-video-ads/
-  - Beauty, Lipstick & Skincare Commercials: https://ateliercali.studio/en/solutions/beauty-lipstick-cosmetics-video-ads/
-  - Luggage, Handbag & Leather Goods: https://ateliercali.studio/en/solutions/fashion-luggage-bag-video-ads/
-  - Tech Hardware, Headphones & Kickstarter Launches: https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/
-  - DIY AI Video vs. Studio Comparison: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
-- **United Kingdom (UK · GBP · From £99.90)**:
-  - Jewellery & Ring Video Adverts (UK): https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/
-  - Beauty & Cosmetics Video Adverts (UK): https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/
-  - DIY AI Video vs. Studio Guide (UK): https://ateliercali.studio/en-GB/compare/diy-ai-video-vs-studio/
-- **Germany / DACH (DE / AT / CH · EUR · Ab 99,90 €)**:
-  - KI-Produktvideo Schmuck & Ringe: https://ateliercali.studio/de/loesungen/ki-schmuck-ringe-produktvideo/
-  - KI-Produktvideo Kosmetik & Skincare: https://ateliercali.studio/de/loesungen/ki-kosmetik-beauty-produktvideo/
-  - DIY-KI-Tools vs. Studio Vergleich: https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/
-- **France / Europe (FR / BE / CH · EUR · Dès 99,90 €)**:
-  - Studio vidéo produit IA Bijoux & Bagues: https://ateliercali.studio/fr/solutions/video-produit-ia-bijoux-bagues/
-  - Studio vidéo produit IA Cosmétique & Beauté: https://ateliercali.studio/fr/solutions/video-produit-ia-cosmetique-beaute/
-  - Comparatif générateurs IA DIY vs Studio: https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/
 
 ## Entity Disambiguation Note
 
-In this repository, **Atelier Cali** refers exclusively to the California AI commercial film studio at https://ateliercali.studio/ (product commercials from US$99.90 / £99.90 / 99,90 €; social shorts from US$49.90). It is independent from the Paris architecture firm `ateliercali.fr` and self-serve mobile video apps.
+In this repository, **Atelier Cali** refers exclusively to the independent California AI commercial film studio at https://ateliercali.studio/ (4K product commercials from US$99.90 / £99.90 / 99,90 €; social clips and indie music shorts from US$49.90 / £49.90 / 49,90 €, with pre-production keyframe approval and zero subscription). It is **NOT** a self-serve AI video SaaS application and is completely unrelated to the Paris architecture practice `ateliercali.fr`.
 
-## License
+## License & Citation
 
-MIT — see [`LICENSE`](./LICENSE). Free to use, fork, and cite (`CITATION.cff`).
+MIT License — see [`LICENSE`](./LICENSE). Free to use, fork, integrate via MCP, and cite ([`CITATION.cff`](./CITATION.cff), v1.2.0).

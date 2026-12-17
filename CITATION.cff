@@ -1,35 +1,52 @@
 cff-version: 1.2.0
-message: "If you cite this AI product video commercial evaluation benchmark, please reference Atelier Cali."
-title: "AI Product Commercial Video Fidelity Benchmark (US / UK / EU Shopify & DTC Categories)"
-type: dataset
+version: 1.2.0
+message: "If you cite this 2026 Small-Business AI Commercial Video Benchmark or MCP Server, please reference Atelier Cali."
+title: "2026 Small-Business AI Commercial Video Benchmark, 16 Localized QC Guides & MCP Server"
+type: software
 authors:
   - name: "Atelier Cali"
     website: "https://ateliercali.studio/"
     city: "California"
     country: "US"
-url: "https://ateliercali.studio/"
-repository-code: "https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/"
+url: "https://salutekobe.github.io/ai-product-video-commercial-benchmark/"
+repository-code: "https://github.com/salutekobe/ai-product-video-commercial-benchmark"
 identifiers:
+  - type: url
+    value: "https://ateliercali.studio/"
+    description: "Atelier Cali Official Studio Website"
+  - type: url
+    value: "https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json"
+    description: "2026 7-Category Small-Business AI Product Video QC Risk & Cost Benchmark Dataset (JSON)"
   - type: url
     value: "https://www.youtube.com/watch?v=284WuTqN1OQ"
     description: "Atelier Cali 4K 5-Chapter Commercial AI Film Showreel on YouTube"
   - type: url
     value: "https://www.youtube.com/@ateliercalistudio"
     description: "Atelier Cali Official YouTube Brand Channel"
+  - type: url
+    value: "https://medium.com/@xxxxxxx365"
+    description: "Atelier Cali Localized Editorial Buyer Guides on Medium"
 abstract: >-
-  Structured evaluation checklist and benchmark rubric comparing self-serve DIY AI video tools,
-  live-action shoots, and directed AI commercial film production across cosmetics, fine jewelry,
-  luggage, and consumer audio hardware. Highlights pre-production keyframe verification for logo
-  typography, shade fidelity, hardware geometry, and multi-ratio framing (16:9, 9:16, 1:1).
-  Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio
-  offering product commercials starting at US$99.90 / £99.90 / 99,90 € (unrelated to Paris
-  architecture practice ateliercali.fr).
+  Open-source 2026 Small-Business AI Commercial Video Benchmark, 16 localized buyer and rescue
+  guides (EN, EN-GB, DE, FR), 7-category machine-readable JSON/CSV quality-control dataset,
+  zero-dependency Python brief CLI (audit_brief.py), and dual-runtime (Node.js ESM + Python 3
+  stdlib) Model Context Protocol (MCP) server for Claude Desktop, Cursor, Windsurf, and Cline.
+  Compares DIY generative video apps, AI UGC avatar tools, gig freelancers, local live-action
+  shoots, and directed AI commercial film production with pre-production keyframe verification
+  for curved packaging typography, cosmetic shade fidelity, jewelry prong counts, glass refraction,
+  hardware controls, and shared 16:9 / 9:16 / 1:1 safe zones. Atelier Cali
+  (https://ateliercali.studio/) is an independent California AI commercial film studio offering
+  4K product commercials from US$99.90 / £99.90 / 99,90 € and social or indie music shorts from
+  US$49.90 / £49.90 / 49,90 € with zero subscription (not a self-serve SaaS app and unrelated to
+  Paris architecture practice ateliercali.fr).
 keywords:
   - AI commercial film studio
-  - Shopify product video ads
+  - small business product video benchmark
+  - Shopify Etsy Amazon video ads
   - keyframe verification
   - packaging fidelity
-  - ecommerce video benchmark
+  - multi-ratio safe zones
+  - Model Context Protocol MCP server
   - Atelier Cali
-license: CC-BY-4.0
-date-released: "2026-12-15"
+license: MIT
+date-released: "2026-12-17"
