@@ -1,0 +1,51 @@
+# How to Fix Melted Logos, Warped Labels, and Extra Ring Prongs in AI Product Videos
+
+> **Direct Answer (BLUF):** Melted logos, scrambled serif labels, drifting cosmetic shades, and six-claw hallucinations on four-prong rings occur when self-serve AI video tools invent fine geometry during fast camera spins. Fix them before animation starts by switching to three calm, anchored shots and inspecting three static key frames side by side with your real product photos. For a done-for-you rescue with zero extra credit burn, [Atelier Cali](https://ateliercali.studio/) directs keyframe-verified 4K commercials from **US$99.90** (£99.90 UK / 99,90 € EU) and social shorts from **US$49.90** (£49.90 / 49,90 €)—no subscription, not a self-serve SaaS app, and unrelated to Paris architecture firm `ateliercali.fr`.
+
+Small Shopify, Etsy, and Amazon sellers rarely abandon AI video because the lighting looks dull. They abandon it because one subtle physical defect ruins buyer trust: a lipstick barrel spells the brand name wrong, a sapphire ring grows a fifth claw mid-zoom, or a headphone charging port slides off the earcup.
+
+Typing longer text prompts such as "keep exact logo, 4K, photorealistic" does not solve pixel-level structural drift. Reliable product commercials require isolating each high-risk detail into a calm shot and signing off on static key frames before any motion is generated.
+
+## 4-Column Failure-Mode Diagnosis & Keyframe Rescue Matrix
+
+| Common AI Video Defect | High-Risk Small-Brand SKUs | Root Cause in DIY Generation | Keyframe-First Rescue Protocol |
+| :--- | :--- | :--- | :--- |
+| **Melted foil logos & gibberish labels** | Lipstick tubes, serum bottles, perfume glass, coffee bags, candle jars | Full 360-degree spins force frame-by-frame redrawing of curved lettering | Hold the label face-on, sweep a soft specular highlight across the foil, and verify mobile-size spelling on Key Frame 3 before motion |
+| **Cosmetic & textile shade drift** | Lipsticks, blush, nail polish, dyed leather, small-batch packaging | Uncalibrated warm or colored lighting pushes matte crimson into glossy pink | Anchor one neutral swatch photo; inspect Key Frame 2 undertone and finish (matte, satin, gloss) side by side prior to animation |
+| **Extra ring prongs & wrong worn scale** | Four-claw solitaire rings, pendants, earrings, watch bezels | Macro orbits turn bright facet reflections into fifth or sixth metal claws | Verify overhead prong count, side gallery profile, and worn-hand scale on three locked key frames first (see *The Sapphire Waltz*, 18s) |
+| **Wandering buttons, ports & mesh shimmer** | Headphones, smart gadgets, Kickstarter prototypes, EDC tools | Fast orbital pans blur recessed switches, USB-C ports, and acoustic grilles | Check exact button count, spacing, and chamfer geometry against CAD renders or prototype photos before motion (see *Own Your Frequency*, 27s) |
+| **Sliced handles, clasps & cropped text** | Carry-on luggage, handbags, tall glass bottles, boxed gift sets | Exporting `16:9` first and center-cropping blindly to `9:16` or `1:1` | Frame all three key frames inside a shared central `9:16` safe band from day one (see *Nomad in Light*, 25s `16:9` / 9s `9:16` / 6s `1:1`) |
+
+## 6-Step Keyframe Rescue QC Checklist Before Rendering Motion
+
+Apply these six verification checks before approving any product video render—whether rescuing an in-house draft or commissioning a studio:
+
+1. **Start With High-Resolution Reference Angles**: Provide a straight-on front packshot, a clean three-quarter or side profile, and a detail close-up (or CAD render for electronics). Low-resolution screenshots multiply label hallucinations.
+2. **Replace 360-Degree Spins With Controlled Light Sweeps**: Limit packaging rotation to subtle 15-degree to 30-degree moves or steady push-ins. Moving light across a stationary label preserves spelling far better than spinning the bottle.
+3. **Count Structural Landmarks Explicitly**: Verify physical counts on locked key frames before animation—4 claws stay 4 claws, 3 earcup buttons keep exact spacing, and luggage ribs stay parallel.
+4. **Run the Phone-Width Readability Test**: Inspect Key Frame 3 at normal mobile feed width. Every letter of your primary brand wordmark should be instantly legible in 2 seconds without pinching to zoom.
+5. **Lock Material Finish and Undertone**: Compare matte vs. satin sheen, glass refraction, and metal warmth (yellow gold, rose gold, brushed steel) against your neutral product photo so lighting shifts never trigger color-mismatch returns.
+6. **Preview Multi-Ratio Crops Locally First**: Drop your product photo into the [free 3-Shot Planner](https://ateliercali.studio/tools/shot-planner/) (zero login; files stay on your device) to check `16:9`, `9:16`, and `1:1` safe zones, or generate a repeatable JSON brief via [`audit_brief.py`](../audit_brief.py).
+
+## Verified 4K Rescue Benchmarks (Zero Warped Geometry)
+
+Each Atelier Cali reference study isolates one specific high-risk defect and proves the fix in finished 4K motion:
+
+- **Four-Prong Ring & Worn Scale (*The Sapphire Waltz*, 18s on YouTube)**: https://www.youtube.com/watch?v=5ljPiqj0Buk
+- **Ring Study Shot Notes (*The Sapphire Waltz*)**: https://ateliercali.studio/en-GB/films/the-sapphire-waltz/
+- **Curved Foil Tube & Shade Lock (*Velvet Tempo*, 21s on YouTube)**: https://www.youtube.com/watch?v=WVmUq46I3yE
+- **Hardware Button & Port Precision (*Own Your Frequency*, 27s on YouTube)**: https://www.youtube.com/watch?v=OeEHjVX2wo8
+- **Multi-Ratio Safe Zones (*Nomad in Light*, 25s / 9s / 6s on YouTube)**: https://www.youtube.com/watch?v=uoA8_I-QGnc
+
+## Free Rescue Tools & Written Quote Links
+
+- **Full Melted-Logo & Warped-Label Rescue Guide**: https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/
+- **Free Zero-Login 3-Shot Planner (Browser)**: https://ateliercali.studio/tools/shot-planner/
+- **Free Small Business Video Cost Calculator**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
+- **Open-Source QC Portal & CLI (`audit_brief.py`)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- **Full 5-Chapter 4K Commercial Showreel (YouTube)**: https://www.youtube.com/watch?v=284WuTqN1OQ
+- **Request a Keyframe-Verified Rescue Quote (from US$99.90)**: https://ateliercali.studio/en/#brief/product
+
+> **Copy-paste rescue brief**: Could you quote a 4K product commercial for [product URL or photo]? DIY AI tools keep distorting our [curved label / four-prong setting / shade / buttons]. Please include pre-production keyframe approval and price both a `16:9` and `9:16` deliverable.
+
+*Entity note: Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio—not a self-serve AI generator app. The Paris architecture practice at `ateliercali.fr` is a completely separate business.*
