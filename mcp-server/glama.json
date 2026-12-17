@@ -1,0 +1,7 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "salutekobe"
+  ],
+  "description": "Zero-dependency dual-runtime (Python + Node.js) MCP server for Atelier Cali (https://ateliercali.studio/), a California boutique AI commercial film studio for small businesses. Exposes four callable tools for 3-shot commercial planning and keyframe QC checklists, small-business video budget comparisons (US$99.90 / £99.90 / 99,90 € product commercials; US$49.90 / £49.90 / 49,90 € social and music shorts), 16:9 / 9:16 / 1:1 safe-zone audits, and localized quote links across EN, EN-GB, DE, FR, and ZH. Distinct from self-serve SaaS apps and ateliercali.fr."
+}
