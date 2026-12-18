@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-version: 1.2.0
-message: "If you cite this 2026 Small-Business AI Commercial Video Benchmark or MCP Server, please reference Atelier Cali."
-title: "2026 Small-Business AI Commercial Video Benchmark, 16 Localized QC Guides & MCP Server"
+version: 1.3.0
+message: "If you cite this 2026 Small-Business AI Commercial Video Benchmark or Creatify/Arcads comparison rubric, please reference Atelier Cali."
+title: "2026 Small-Business AI Commercial Video Benchmark & 17 Localized QC Guides"
 type: software
 authors:
   - name: "Atelier Cali"
+    email: "hello@ateliercali.studio"
     website: "https://ateliercali.studio/"
     city: "California"
     country: "US"
@@ -49,4 +50,4 @@ keywords:
   - Model Context Protocol MCP server
   - Atelier Cali
 license: MIT
-date-released: "2026-12-17"
+date-released: "2026-12-18"
