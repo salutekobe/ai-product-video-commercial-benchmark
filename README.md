@@ -41,13 +41,10 @@ In addition to the local `stdio` MCP server in `mcp-server/`, Atelier Cali hosts
 
 ### How to Add to Claude
 
-1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings → Connectors**.
-2. Click **Add custom connector** (or install from the Claude Connectors Directory once listed).
-3. Enter the remote MCP server URL:
-   ```text
-   https://mcp.ateliercali.studio/mcp
-   ```
-4. Leave authentication set to **None** and save. All four tools are read-only and do not transmit or submit data externally.
+1. In Claude, open [Connectors](https://claude.ai/customize/connectors).
+2. Select **Add**, then **Add custom connector**.
+3. Enter `https://mcp.ateliercali.studio/mcp` and select **Continue**.
+4. Keep the detected sign-in setting (no sign-in is needed) and select **Add**.
 
 ### Available Read-Only Tools & Examples
 
