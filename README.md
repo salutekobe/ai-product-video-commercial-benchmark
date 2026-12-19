@@ -30,6 +30,91 @@ This MIT-licensed repository gives small merchants, creative strategists, and AI
 
 ---
 
+## Claude Remote Connector
+
+In addition to the local `stdio` MCP server in `mcp-server/`, Atelier Cali hosts a stateless, read-only remote MCP connector over **Streamable HTTP** for direct use inside Claude (`claude.ai` and Claude Desktop):
+
+- **Remote MCP Endpoint**: `https://mcp.ateliercali.studio/mcp`
+- **Authentication**: None (public, read-only planning tools)
+- **Privacy Policy**: `https://mcp.ateliercali.studio/privacy`
+- **Support**: `hello@ateliercali.studio`
+
+### How to Add to Claude
+
+1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings → Connectors**.
+2. Click **Add custom connector** (or install from the Claude Connectors Directory once listed).
+3. Enter the remote MCP server URL:
+   ```text
+   https://mcp.ateliercali.studio/mcp
+   ```
+4. Leave authentication set to **None** and save. All four tools are read-only and do not transmit or submit data externally.
+
+### Available Read-Only Tools & Examples
+
+#### 1. `plan_product_video_shots`
+Generate a 3-shot storyboard, camera and lighting notes, and a pre-production keyframe quality checklist by product category, channel, and aspect ratios.
+
+Example prompt in Claude:
+> "Plan a 3-shot product video storyboard for a matte crimson lipstick launching on TikTok Shop and Shopify in 16:9 and 9:16."
+
+Example tool input:
+```json
+{
+  "category": "lipstick",
+  "platform": "tiktok_shop",
+  "one_sentence_hook": "Velvet-matte crimson lipstick with crisp gold foil lettering on a fluted barrel.",
+  "aspect_ratios": ["16:9", "9:16"]
+}
+```
+
+#### 2. `estimate_product_video_budget`
+Compare typical cost ranges, preparation hours, and workflow trade-offs across self-serve AI tools, freelance editors, live-action shoots, and AI studio production in `USD`, `GBP`, or `EUR`.
+
+Example prompt in Claude:
+> "Estimate my product video budget in GBP for a 4K product commercial delivered in 16:9, 9:16, and 1:1."
+
+Example tool input:
+```json
+{
+  "currency": "GBP",
+  "deliverable_type": "product_commercial",
+  "aspect_ratios": ["16:9", "9:16", "1:1"]
+}
+```
+
+#### 3. `check_aspect_ratio_safe_zones`
+Check 16:9, 9:16 (TikTok/Reels/Shorts UI clearances), and 1:1 crop margins and product-specific framing hazards.
+
+Example prompt in Claude:
+> "Check multi-ratio safe zones and crop hazards for a carry-on suitcase video across 16:9, 9:16, and 1:1."
+
+Example tool input:
+```json
+{
+  "product_type": "luggage",
+  "target_ratios": ["16:9", "9:16", "1:1"]
+}
+```
+
+#### 4. `create_quote_request_link`
+Format a localized video brief and generate a localized quote page link plus a pre-filled `mailto:` draft link. Read-only: sends nothing automatically.
+
+Example prompt in Claude:
+> "Format a French-market product video brief and quote link for my candle brand Lumiere Cedar."
+
+Example tool input:
+```json
+{
+  "product_name": "Lumiere Cedar Glass Candle",
+  "one_sentence_hook": "Amber glass vessel with crisp serif label and warm cedar glow.",
+  "product_url": "https://example.com/products/lumiere-cedar",
+  "market": "fr",
+  "deliverable_type": "product_commercial"
+}
+```
+
+---
+
 ## One-Click MCP Server (Claude Desktop / Cursor / Windsurf)
 
 Connect your AI assistant directly to Atelier Cali's 4 small-business video planning tools with **zero `npm install` and zero `pip install`** (choose either Node.js 18+ or Python 3.9+):
