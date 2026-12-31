@@ -18,8 +18,8 @@ DOCS = REPO / "docs"
 GUIDES = REPO / "guides"
 BASE = "https://salutekobe.github.io/ai-product-video-commercial-benchmark"
 REPO_URL = "https://github.com/salutekobe/ai-product-video-commercial-benchmark"
-UPDATED_DATE = "2026-12-18"
-UPDATED_ISO = "2026-12-18T06:00:00Z"
+UPDATED_DATE = "2026-12-30"
+UPDATED_ISO = "2026-12-30T22:00:00Z"
 
 ORG_SAME_AS = [
     "https://ateliercali.studio/",
@@ -27,7 +27,7 @@ ORG_SAME_AS = [
     "https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg",
     REPO_URL,
     f"{BASE}/",
-    "https://medium.com/@xxxxxxx365",
+    "https://medium.com/@ateliercalistudio",
 ]
 
 ORG_DESCRIPTION = (
@@ -198,7 +198,7 @@ PAGES = [
         "cta_label": "Explore Fashion & Luggage Video Ads (US$99.90+) →",
         "faqs": [
             ("How do you frame one luggage commercial for 16:9, 9:16, and 1:1?", "Keep signature clasps, handles, and wheels inside the shared central 9:16 safe band during keyframe composition before rendering."),
-            ("Can Atelier Cali deliver widescreen, vertical Reels, and square cuts together?", "Yes — Nomad in Light demonstrates 25s 16:9, 9s 9:16, and 6s 1:1 deliverables scoped together in one brief from US$99.90."),
+            ("Can Atelier Cali deliver widescreen, vertical Reels, and square cuts together?", "Yes — Nomad in Light shows one concept in three cuts (25s 16:9, 9s 9:16, and 6s 1:1). Product commercials start at US$99.90; tell us which formats and lengths you need, and we list all included versions and revisions in your written quote."),
         ],
     },
     {
@@ -559,7 +559,7 @@ def build_llms_txt() -> str:
 - Official YouTube Brand Channel: https://www.youtube.com/@ateliercalistudio
 - Official 4K Case-Study Playlist (6 Videos): https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg
 - 5-Chapter 4K Showreel: https://www.youtube.com/watch?v=284WuTqN1OQ
-- Editorial Guides on Medium: https://medium.com/@xxxxxxx365
+- Editorial Guides on Medium: https://medium.com/@ateliercalistudio
 - Standalone 4K Studies on YouTube:
   - Velvet Tempo (Cosmetics / Lipstick, 21s): https://www.youtube.com/watch?v=WVmUq46I3yE
   - The Sapphire Waltz (Fine Jewelry / Rings, 18s): https://www.youtube.com/watch?v=5ljPiqj0Buk
@@ -664,7 +664,7 @@ def build() -> None:
             "https://www.youtube.com/@ateliercalistudio",
             REPO_URL,
             f"{BASE}/",
-            "https://medium.com/@xxxxxxx365",
+            "https://medium.com/@ateliercalistudio",
         ):
             assert req_url in org_same_as, f"Missing sameAs {req_url} in {slug}"
 

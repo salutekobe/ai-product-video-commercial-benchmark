@@ -23,7 +23,7 @@ Let the tube rotate into position, then pause on the brand name. Request a key f
 Send the selected variant link and type the shade name or SKU code in your brief. Choose one swatch photo as the color anchor so every lighting transition is checked against the same reference.
 
 ### What does one vertical lipstick ad cost?
-Product commercials start at **US$99.90**, including short vertical cuts, and social shorts start at **US$49.90**. Every project is quoted in writing based on runtime, aspect ratios (`16:9`, `9:16`, `1:1`), shot complexity, and revision rounds. For paid social campaigns, share your target markets and campaign dates so usage rights are confirmed in the quote.
+Product commercials start at **US$99.90** and social shorts start at **US$49.90** (a vertical aspect ratio alone does not determine the price). Every project is quoted in writing based on runtime, aspect ratios (`16:9`, `9:16`, `1:1`), shot complexity, and revision rounds. For paid social campaigns, share your target markets and campaign dates so usage rights are confirmed in the quote.
 
 ## Reference Studies & Next Steps
 
