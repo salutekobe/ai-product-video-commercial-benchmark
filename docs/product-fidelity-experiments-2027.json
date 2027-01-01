@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Atelier Cali 2027 Reproducible AI Product Video Fidelity Test Protocol",
+  "version": "1.0.0",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "license": "https://opensource.org/licenses/MIT",
+  "url": "https://salutekobe.github.io/ai-product-video-commercial-benchmark/product-fidelity-experiments-2027.json",
+  "creator": {
+    "@type": "Organization",
+    "name": "Atelier Cali",
+    "url": "https://ateliercali.studio/"
+  },
+  "disclosure": {
+    "asset_type": "first_party_studio_demonstration_references_and_vendor_neutral_protocol",
+    "third_party_blind_test": false,
+    "fabricated_pass_rates_included": false,
+    "summary": "This file defines four vendor-neutral inspection protocols anchored to authorized first-party Atelier Cali 4K studio demonstrations on YouTube (@ateliercalistudio). No blind third-party laboratory pass rates, return-rate percentages, or competitor win claims are asserted."
+  },
+  "verified_master_assets": [
+    {
+      "film_key": "showreel",
+      "title": "AI Product Commercial Showreel (4K) for Small Brands | Atelier Cali",
+      "youtube_url": "https://www.youtube.com/watch?v=284WuTqN1OQ",
+      "verified_duration_s": 109.033,
+      "supports_formal_youtube_chapters": true
+    },
+    {
+      "film_key": "velvet",
+      "title": "Velvet Tempo — Cosmetics & Lipstick (4K)",
+      "youtube_url": "https://www.youtube.com/watch?v=WVmUq46I3yE",
+      "verified_duration_s": 21.183,
+      "supports_formal_youtube_chapters": false
+    },
+    {
+      "film_key": "sapphire",
+      "title": "The Sapphire Waltz — Fine Jewellery & Four-Claw Ring (4K)",
+      "youtube_url": "https://www.youtube.com/watch?v=5ljPiqj0Buk",
+      "verified_duration_s": 17.706,
+      "supports_formal_youtube_chapters": false
+    },
+    {
+      "film_key": "rouge",
+      "title": "Rouge à Lèvres — European Cosmetics & Packaging (4K)",
+      "youtube_url": "https://www.youtube.com/watch?v=S6sxvKc31OU",
+      "verified_duration_s": 17.706,
+      "supports_formal_youtube_chapters": false
+    },
+    {
+      "film_key": "nomad",
+      "title": "Nomad in Light — Luggage Multi-Ratio 16:9 / 9:16 / 1:1 (4K)",
+      "youtube_url": "https://www.youtube.com/watch?v=uoA8_I-QGnc",
+      "verified_duration_s": 25.045,
+      "supports_formal_youtube_chapters": false
+    },
+    {
+      "film_key": "frequency",
+      "title": "Own Your Frequency — Headphones & Hardware Controls (4K)",
+      "youtube_url": "https://www.youtube.com/watch?v=OeEHjVX2wo8",
+      "verified_duration_s": 27.413,
+      "supports_formal_youtube_chapters": false
+    }
+  ],
+  "experiments": [
+    {
+      "id": "EXP-01",
+      "name": "Packaging Typography & Occlusion Recovery",
+      "surface": "Curved matte/metallic lipstick barrels, embossed foil marks, and printed shade labels",
+      "reference_asset": "https://www.youtube.com/watch?v=WVmUq46I3yE",
+      "reference_duration_s": 21.183,
+      "inspection_windows": [
+        { "window": "00:00–00:05", "check": "Opening Hold: verify exact brand spelling, serif stroke weights, and pigment undertone against the straight-on product photo." },
+        { "window": "00:05–00:13", "check": "0.25x Mid-Motion Scrub: inspect rotation and lighting sweeps for letter merging, extra glyphs, or shade drift toward orange/pink." },
+        { "window": "00:13–00:21", "check": "End Hero Hold: confirm wordmark legibility at 390 px mobile width with zero missing or altered digits." }
+      ],
+      "required_inputs": [
+        "Straight-on high-resolution front label photograph",
+        "Reference color swatch or daylight shade photograph"
+      ],
+      "mandatory_gate": true,
+      "known_failure_limits": "Rapid 360-degree spins and tight hand-occlusion passes across micro serif text still fail frequently across current video models. Restage with a restrained slow turn or insert a real physical macro clip when spelling fails."
+    },
+    {
+      "id": "EXP-02",
+      "name": "Fine Jewellery Structure & Prong Integrity",
+      "surface": "Four-claw ring settings, gemstone facet symmetry, side gallery height, and worn-hand scale",
+      "reference_asset": "https://www.youtube.com/watch?v=5ljPiqj0Buk",
+      "reference_duration_s": 17.706,
+      "inspection_windows": [
+        { "window": "00:00–00:05", "check": "Overhead Keyframe: count every prong/claw directly against the original ring photograph (4 must remain 4)." },
+        { "window": "00:05–00:12", "check": "0.25x Motion Scrub: verify gallery height, bezel edges, stone shape, and gold/platinum warmth remain stable during light sweeps." },
+        { "window": "00:12–00:17", "check": "Worn Scale Check: confirm stone coverage relative to the finger matches real physical measurements." }
+      ],
+      "required_inputs": [
+        "Overhead macro photograph of the ring setting",
+        "Side profile photograph and worn-hand scale reference"
+      ],
+      "mandatory_gate": true,
+      "known_failure_limits": "Continuous fast orbits over reflective prongs can spawn extra claws or warp pavé stones. Lock overhead and side keyframes before rendering motion."
+    },
+    {
+      "id": "EXP-03",
+      "name": "Transparent Glass, Meniscus & Refraction Continuity",
+      "surface": "Clear/amber glass perfume bottles, cosmetic droppers, liquid level lines, and fine serif apothecary labels",
+      "reference_asset": "https://www.youtube.com/watch?v=S6sxvKc31OU",
+      "reference_duration_s": 17.706,
+      "inspection_windows": [
+        { "window": "00:00–00:05", "check": "Contour Check: confirm bottle shoulder symmetry, neck collar proportion, and cap alignment." },
+        { "window": "00:05–00:12", "check": "0.25x Refraction Scrub: verify liquid hue, meniscus line stability, and rear-wall refraction do not warp erratically." },
+        { "window": "00:12–00:17", "check": "Label Legibility: confirm volume text (e.g., ml / oz / Eau de Parfum) stays sharp and unaltered." }
+      ],
+      "required_inputs": [
+        "Clean straight-on bottle photograph against neutral background",
+        "Close-up label text photograph"
+      ],
+      "mandatory_gate": false,
+      "known_failure_limits": "Heavy swirling liquids behind serif text or bright backlight caustic sweeps can introduce shimmering letters. Note: Rouge à Lèvres demonstrates cosmetics texture and packaging continuity; glass perfume/candle protocols extend the same frame gates."
+    },
+    {
+      "id": "EXP-04",
+      "name": "Vertical 9:16 Paid-Social UI Safe-Zone Clearance",
+      "surface": "Luggage clasps, handles, wheels, focal SKUs, and brand marks across 16:9, 9:16, and 1:1",
+      "reference_asset": "https://www.youtube.com/watch?v=uoA8_I-QGnc",
+      "reference_duration_s": 25.045,
+      "inspection_windows": [
+        { "window": "00:00–00:06", "check": "Top/Bottom Clearance: keep focal logos and clasps clear of top 14% and bottom 25% TikTok Shop / Reels / Shorts UI overlays." },
+        { "window": "00:06–00:18", "check": "Right/Left Clearance: keep key hardware out of the right 16% action-button rail and left 6% edge margin." },
+        { "window": "00:18–00:25", "check": "Multi-Ratio Check: inspect hero hold separately in 16:9, 9:16, and 1:1 crops before final export." }
+      ],
+      "required_inputs": [
+        "Target placement list (TikTok Shop, Instagram Reels, YouTube Shorts, Shopify hero, Meta 1:1)",
+        "Full-silhouette product photograph showing top handles and bottom edges"
+      ],
+      "mandatory_gate": false,
+      "known_failure_limits": "Wide hero shots reframed blindly to 9:16 often clip top handles, wheels, or bottom copy. Always plan a shared central safe band before animating."
+    }
+  ]
+}

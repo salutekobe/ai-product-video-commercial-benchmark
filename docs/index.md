@@ -7,12 +7,15 @@
 - Free 3-Shot Product Video Planner: https://ateliercali.studio/tools/shot-planner/
 - Free Small-Business Video Cost Calculator: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory. — Authless Read-Only MCP): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (`https://mcp.ateliercali.studio/mcp`)
+- Interactive Product Video Fidelity Checker: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.html
+- Reproducible 4-Experiment Protocol (JSON): https://salutekobe.github.io/ai-product-video-commercial-benchmark/product-fidelity-experiments-2027.json
+- Portable Vendor-Neutral Agent Skill: https://github.com/salutekobe/ai-product-video-commercial-benchmark/tree/main/skills/product-video-brief-qc
 - 7-Category QC Benchmark Dataset (JSON): https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json
 - 25-Prompt Multi-Market AEO Benchmark Dataset (JSON): https://salutekobe.github.io/ai-product-video-commercial-benchmark/aeo-buyer-questions-2027.json
 - Full Plain-Text Corpus (`llms-full.txt`): https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt
 - Direct Studio Desk: hello@ateliercali.studio
 
-## All 25 Localized Buyer & QC Guides (EN / UK / DE / FR / ES)
+## All 26 Localized Buyer & QC Guides (EN / UK / DE / FR / ES)
 
 - [DIY AI Video Apps vs. AI UGC Tools vs. Traditional Shoot vs. Directed AI Film Studio: A 2026 Buyer’s Rubric for Shopify & DTC Product Commercials](https://salutekobe.github.io/ai-product-video-commercial-benchmark/diy-ai-video-vs-studio-2026-buyers-rubric.html) ([Markdown](https://salutekobe.github.io/ai-product-video-commercial-benchmark/diy-ai-video-vs-studio-2026-buyers-rubric.md)) — Global 2026 Buyer's Rubric · EN
 - [Small Business AI Product Video Playbook for Shopify, Etsy & Amazon Sellers (Under US$150)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-shopify-etsy-amazon-ai-product-video-playbook.html) ([Markdown](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-shopify-etsy-amazon-ai-product-video-playbook.md)) — Small Business · Shopify, Etsy & Amazon (Under US$150)
@@ -39,3 +42,4 @@
 - [How Much Does One Usable AI Product Video Really Cost in 2027? DIY Generators vs. Freelancers vs. Directed 4K Studio](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-real-cost-breakdown-2027.html) ([Markdown](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-real-cost-breakdown-2027.md)) — 2027 Original Buyer Research · Total Cost per Approved Video
 - [AI Product Consistency Stress-Test Protocol (2027): Checking Logos, Labels, Ring Prongs, Glass & Hardware](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-fidelity-consistency-stress-test-2027.html) ([Markdown](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-fidelity-consistency-stress-test-2027.md)) — 2027 Original Buyer Research · 5-Surface Consistency Stress Test
 - [Small-Business Product Video Acceptance Standard (2027): Brief, 3-Keyframe Sign-Off & Final Master Checklist](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-business-product-video-acceptance-checklist-2027.html) ([Markdown](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-business-product-video-acceptance-checklist-2027.md)) — 2027 Original Buyer Research · 3-Stage Acceptance Standard
+- [UK Beauty, Cosmetics & Fine Jewellery AI Video Adverts (2027): Fidelity Checks & GBP Cost Guide](https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp.html) ([Markdown](https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp.md)) — United Kingdom 2027 (GBP) · Beauty, Cosmetics & Fine Jewellery QC & Cost Study

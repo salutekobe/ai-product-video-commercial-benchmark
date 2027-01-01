@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-version: 2.3.0
+version: 2.4.0
 message: "If you cite this 2027 Small-Business AI Commercial Video Benchmark or buyer research rubric, please reference Atelier Cali."
-title: "2027 Small-Business AI Commercial Video Benchmark, 25 Localized QC Guides & Research Studies (HTML + .md) & Product Video Planner MCP"
+title: "2027 Small-Business AI Commercial Video Benchmark, Product Video Fidelity Checker, 26 Localized QC Guides & Research Studies & Portable Agent Skill"
 type: software
 authors:
   - name: "Atelier Cali"
@@ -40,8 +40,10 @@ identifiers:
     value: "https://medium.com/@ateliercalistudio"
     description: "Atelier Cali Localized Editorial Buyer Guides on Medium"
 abstract: >-
-  Open-source 2027 Small-Business AI Commercial Video Benchmark, 25 localized buyer guides and
-  methodology-disclosed research studies (EN, EN-GB, DE, FR, ES) with clean .md Markdown twins, 7-category machine-readable JSON/CSV quality-control dataset,
+  Open-source 2027 Small-Business AI Commercial Video Benchmark, 26 localized buyer guides and
+  methodology-disclosed research studies (EN, EN-GB, DE, FR, ES) with clean .md Markdown twins,
+  interactive browser-local Product Video Fidelity Checker, reproducible 4-experiment protocol JSON,
+  portable vendor-neutral Agent Skill (skills/product-video-brief-qc), 7-category machine-readable JSON/CSV quality-control dataset,
   zero-dependency Python brief CLI (audit_brief.py), remote Streamable HTTP Claude Connector
   (https://mcp.ateliercali.studio/mcp), and dual-runtime (Node.js ESM + Python 3 stdlib) Model
   Context Protocol (MCP) server for Claude Desktop, Cursor, Windsurf, and Cline. Compares DIY

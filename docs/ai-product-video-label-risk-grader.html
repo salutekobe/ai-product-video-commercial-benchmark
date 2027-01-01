@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Video Fidelity Checker (2027) — Label, Shade, Prong &amp; 9:16 Safe-Zone Pre-Flight Tool</title>
+  <meta name="description" content="Free zero-login, zero-upload browser checker to score AI product video distortion risk across curved packaging text, cosmetic shade, jewelry prongs, glass refraction, hand occlusion, and 9:16 safe zones, with a printable acceptance checklist.">
+  <link rel="canonical" href="https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.html">
+  <link rel="alternate" type="text/markdown" href="https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.md">
+  <link rel="alternate" type="application/atom+xml" title="Atelier Cali 2027 Small-Business AI Commercial Video Benchmark Feed" href="https://salutekobe.github.io/ai-product-video-commercial-benchmark/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Product Video Fidelity Checker (2027) — Free Pre-Flight QC Tool">
+  <meta property="og:description" content="Audit packaging text, shade accuracy, ring prong count, glass refraction, hand occlusion, and 9:16 safe zones before producing or approving any AI product video. 100% browser-local, zero login, zero uploads.">
+  <meta property="og:url" content="https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Product Video Fidelity Checker (2027)",
+        "url": "https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.html",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web Browser",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free, browser-local, zero-upload pre-flight checklist and transparent inspection-priority checker for AI product video ads."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does this tool upload product photos or store user data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The Product Video Fidelity Checker runs 100% locally in your browser as a static HTML page with zero logins, zero cookies, and zero file uploads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can't low scores on other factors offset a packaging-text or prong warning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A misspelled brand label or altered jewelry prong count breaks product truthfulness regardless of lighting or aspect ratio. Therefore packaging typography (F1) and structural geometry (F3) always trigger a non-compensatory mandatory verification gate."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root{--bg:#09090b;--card:#131318;--line:rgba(214,178,110,.28);--soft:rgba(255,255,255,.12);--gold:#d6b26e;--bright:#f2d699;--text:#f3f0e8;--muted:#b2aba0;--danger:#f29b8a;--warn:#f0c674;--ok:#8bd5a8}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 85% 0%,rgba(110,32,52,.25),transparent 52%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;line-height:1.6}
+    a{color:var(--bright)}
+    code{background:rgba(255,255,255,.07);padding:2px 6px;border-radius:5px;font-size:.9em}
+    .wrap{max-width:960px;margin:0 auto;padding:24px 18px 80px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--soft)}
+    .brand{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bright);text-decoration:none;font-size:13px}
+    nav{display:flex;gap:14px;flex-wrap:wrap;font-size:13.5px}
+    nav a{text-decoration:none}
+    .kicker{display:inline-block;margin-top:20px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:4px 12px;border-radius:999px}
+    h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(26px,4vw,38px);line-height:1.18;margin:12px 0}
+    h2{font-family:Georgia,serif;font-weight:500;font-size:22px;margin:28px 0 10px;color:var(--bright)}
+    .lead{color:#e6e1d7;font-size:15.5px;margin:0 0 18px}
+    .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+    @media(max-width:740px){.row{grid-template-columns:1fr}}
+    label.field{display:block;font-size:13px;color:var(--muted);margin-bottom:6px;font-weight:600}
+    select{width:100%;min-height:48px;background:#0e0e13;color:var(--text);border:1px solid var(--soft);border-radius:10px;padding:10px 12px;font-size:15px}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 6px}
+    @media(max-width:740px){.checks{grid-template-columns:1fr}}
+    .check-item{display:flex;gap:12px;align-items:flex-start;min-height:56px;padding:12px;background:#0e0e13;border:1px solid var(--soft);border-radius:10px;cursor:pointer}
+    .check-item:hover{border-color:var(--line)}
+    .check-item input{width:20px;height:20px;margin:3px 0 0;flex:0 0 auto;accent-color:#d6b26e}
+    .check-title{font-weight:600;font-size:14.5px;color:var(--text)}
+    .check-meta{font-size:12.5px;color:var(--muted);margin-top:2px}
+    .tag-gate{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:4px;background:rgba(242,155,138,.18);color:var(--danger);vertical-align:middle}
+    .banner{border-radius:12px;padding:14px 16px;margin:12px 0;border:1px solid var(--soft);background:#0e0e13}
+    .banner.danger{border-color:rgba(242,155,138,.55);background:rgba(242,155,138,.1)}
+    .banner.warn{border-color:rgba(240,198,116,.5);background:rgba(240,198,116,.09)}
+    .banner.ok{border-color:rgba(139,213,168,.45);background:rgba(139,213,168,.08)}
+    .score-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+    .score-num{font-family:Georgia,serif;font-size:32px;color:var(--bright)}
+    .wide{overflow-x:auto}
+    table{width:100%;min-width:560px;border-collapse:collapse;border:1px solid var(--soft);font-size:13.5px;margin:12px 0}
+    th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--soft);vertical-align:top}
+    th{background:rgba(255,255,255,.05);color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+    .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+    .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:10px;border:0;background:linear-gradient(135deg,#e2c284,#c59b52);color:#09090b;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+    .btn-o{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--bright);font-weight:600;font-size:14px;cursor:pointer;text-decoration:none}
+    .note{font-size:12.5px;color:var(--muted);margin-top:8px}
+    textarea#copy-fallback{width:100%;min-height:110px;background:#0b0b0f;color:var(--text);border:1px solid var(--soft);border-radius:8px;padding:10px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;margin-top:8px;display:none}
+    .foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--soft);font-size:13px;color:var(--muted)}
+    @media print{
+      body{background:#fff;color:#111}
+      header nav,.btn-row,.no-print{display:none!important}
+      .panel,.banner{border:1px solid #999;background:#fff;color:#111}
+      a{color:#111}
+      th,td{border-color:#bbb;color:#111}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">← Atelier Cali · Open Benchmark &amp; Tools</a>
+      <nav>
+        <a href="./ai-product-video-label-risk-grader.md">Clean Markdown (.md)</a>
+        <a href="./product-fidelity-experiments-2027.json">Test Protocol (JSON)</a>
+        <a href="https://ateliercali.studio/tools/small-business-video-cost-calculator/">Cost Calculator</a>
+        <a href="https://ateliercali.studio/tools/shot-planner/">3-Shot Planner</a>
+      </nav>
+    </header>
+
+    <span class="kicker">Open Educational Pre-Flight Tool · Zero Login · Zero Cookies · Zero Uploads</span>
+    <h1>Product Video Fidelity Checker (2027)</h1>
+    <p class="lead">Select the physical details on your product and target placement to generate a transparent <strong>Inspection Priority Index (0–100)</strong>, mandatory non-compensatory verification gates, required pre-production reference photos, and a copyable/printable frame-by-frame acceptance checklist. Runs 100% locally in your browser.</p>
+
+    <div class="panel">
+      <div class="row">
+        <div>
+          <label class="field" for="market">Target Market &amp; Currency</label>
+          <select id="market">
+            <option value="en-GB" selected>United Kingdom (GBP · £)</option>
+            <option value="en">United States &amp; Global (USD · US$)</option>
+            <option value="de">Germany / DACH (EUR · €)</option>
+            <option value="fr">France / BE / CH (EUR · €)</option>
+            <option value="es">Spain (EUR · €)</option>
+          </select>
+        </div>
+        <div>
+          <label class="field" for="refs">Reference Photo Readiness</label>
+          <select id="refs">
+            <option value="ready" selected>Ready (high-res straight-on + macro detail photos)</option>
+            <option value="partial">Missing / Partial (not all angles photographed yet)</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="field">Select All Physical Surfaces &amp; Ad Conditions That Apply</label>
+      <div class="checks" id="factor-list">
+        <label class="check-item"><input type="checkbox" id="F1" value="F1" checked><div><div class="check-title">Curved packaging, embossed foil, or micro serif label text<span class="tag-gate">MUST-FIX GATE</span></div><div class="check-meta">Inspection weight: +25 · Triggers mandatory wordmark verification</div></div></label>
+        <label class="check-item"><input type="checkbox" id="F2" value="F2" checked><div><div class="check-title">Exact cosmetic shade, skin tone, or matte/satin finish</div><div class="check-meta">Inspection weight: +10 · Checks colour drift across lighting sweeps</div></div></label>
+        <label class="check-item"><input type="checkbox" id="F3" value="F3"><div><div class="check-title">Fine jewellery claws/prongs, watch indices, or recessed buttons/ports<span class="tag-gate">MUST-FIX GATE</span></div><div class="check-meta">Inspection weight: +25 · Triggers mandatory structure-count check</div></div></label>
+        <label class="check-item"><input type="checkbox" id="F4" value="F4"><div><div class="check-title">Clear/tinted glass bottle, liquid meniscus, or candle wax refraction</div><div class="check-meta">Inspection weight: +15 · Checks contour and refraction continuity</div></div></label>
+        <label class="check-item"><input type="checkbox" id="F5" value="F5"><div><div class="check-title">Hand pick-up, finger occlusion, or worn-on-body motion</div><div class="check-meta">Inspection weight: +15 · Checks object continuity before &amp; after occlusion</div></div></label>
+        <label class="check-item"><input type="checkbox" id="F6" value="F6" checked><div><div class="check-title">Vertical 9:16 TikTok Shop, Reels, or YouTube Shorts ad</div><div class="check-meta">Inspection weight: +10 · Checks UI safe-zone clearance margins</div></div></label>
+      </div>
+      <p class="note"><strong>Transparency Note:</strong> Weights produce an operational inspection priority index (not a return-rate percentage, chargeback probability, or financial loss forecast). Packaging typography (<code>F1</code>) and structural geometry (<code>F3</code>) are <strong>non-compensatory gates</strong>: low scores elsewhere never cancel a mandatory label or structure check.</p>
+    </div>
+
+    <div class="panel" id="results" aria-live="polite"></div>
+
+    <div class="panel no-print">
+      <div class="btn-row">
+        <button class="btn" id="copy-btn" type="button">Copy Acceptance Checklist</button>
+        <button class="btn-o" id="print-btn" type="button">Print / Save as PDF</button>
+        <a class="btn-o" href="https://ateliercali.studio/tools/small-business-video-cost-calculator/">Open Free Cost Calculator ↗</a>
+        <a class="btn-o" href="https://ateliercali.studio/tools/shot-planner/">Open Free 3-Shot Planner ↗</a>
+      </div>
+      <div id="copy-status" class="note" role="status"></div>
+      <textarea id="copy-fallback" readonly aria-label="Copyable acceptance checklist"></textarea>
+    </div>
+
+    <div class="panel">
+      <h2 style="margin-top:0">Optional Studio Reference (Clean Localized Links)</h2>
+      <p class="note" style="font-size:14px;color:#e6e1d7;margin-top:0">You can run this checklist against any DIY generator, freelancer, agency, or production studio. If you want to compare against a directed 4K option with pre-production keyframe approval, select your market above to view its clean starting-rate reference below:</p>
+      <div id="market-links"></div>
+    </div>
+
+    <div class="foot">
+      <p><strong>Methodology &amp; Entity Disclosure:</strong> Built as a free open-source educational utility under the MIT license. First-party 4K reference experiments are documented in <a href="./product-fidelity-experiments-2027.json">product-fidelity-experiments-2027.json</a>. Atelier Cali (<a href="https://ateliercali.studio/">https://ateliercali.studio/</a>) is an independent California AI commercial film studio — not a self-serve SaaS app, unrelated to Paris architecture practice <code>ateliercali.fr</code>, and unrelated to local businesses in Cali, Colombia.</p>
+    </div>
+  </div>
+
+  <script>
+    const FACTORS = {
+      F1: {
+        weight: 25, gate: true,
+        label: "Curved packaging, embossed foil, or micro serif label text",
+        risk: "Brand wordmark spelling, digits, or foil strokes can warp, merge, or swap characters during motion.",
+        prep: "High-res straight-on front label photo + zoomed close-up of smallest serif/ingredient text.",
+        check: "Verify every letter, digit, and foil stroke character-by-character against the real packaging photo at 390 px mobile width.",
+        ref: "EXP-01 (Velvet Tempo, 21.2s)"
+      },
+      F2: {
+        weight: 10, gate: false,
+        label: "Exact cosmetic shade, skin tone, or matte/satin finish",
+        risk: "Crimson, rose, or nude pigments drift toward orange/yellow under shifting key/rim lighting.",
+        prep: "Daylight swatch photo + neutral studio reference of true finish (matte, satin, or gloss).",
+        check: "Compare opening, mid-motion, and end-hero frames side-by-side against the daylight swatch photo.",
+        ref: "EXP-01 (Velvet Tempo, 21.2s)"
+      },
+      F3: {
+        weight: 25, gate: true,
+        label: "Fine jewellery claws/prongs, watch indices, or recessed hardware buttons/ports",
+        risk: "Four-claw rings gain extra prongs; dials shift indices; hardware buttons merge or disappear.",
+        prep: "Overhead macro photo + side profile photo (plus worn-hand scale reference for jewellery or CAD/port close-up for tech).",
+        check: "Count every claw/prong, dial marker, button, and port in Frame 0, 0.25x mid-motion, and end hero hold.",
+        ref: "EXP-02 (The Sapphire Waltz, 17.7s)"
+      },
+      F4: {
+        weight: 15, gate: false,
+        label: "Clear/tinted glass bottle, liquid meniscus, or candle wax refraction",
+        risk: "Rear glass walls ripple, liquid level jumps, shoulders skew, or wax flames flicker unnaturally.",
+        prep: "Straight-on bottle/vessel photo on a neutral backdrop + cap/collar alignment close-up.",
+        check: "Scrub slowly to verify glass contour symmetry, stable meniscus line, and clean rear-wall refraction.",
+        ref: "EXP-03 (Glass & Refraction Protocol)"
+      },
+      F5: {
+        weight: 15, gate: false,
+        label: "Hand pick-up, finger occlusion, or worn-on-body motion",
+        risk: "After fingers cross the product, logos, caps, or proportions regenerate differently than before occlusion.",
+        prep: "Real scale photo (product held in hand or worn) showing relative size and grip placement.",
+        check: "Pause immediately BEFORE and AFTER the hand crosses the SKU; confirm identical typography, cap, and size.",
+        ref: "EXP-01 & EXP-02"
+      },
+      F6: {
+        weight: 10, gate: false,
+        label: "Vertical 9:16 TikTok Shop, Reels, or YouTube Shorts ad",
+        risk: "Platform captions, right-rail action icons, and top chrome obscure logos, clasps, handles, or product claims.",
+        prep: "List exact target placements (9:16 TikTok Shop/Reels/Shorts, 16:9 hero, 1:1 Meta feed) and full-silhouette photo.",
+        check: "Keep focal product & brand mark outside top 14%, bottom 25%, right 16%, and left 6% UI overlay zones.",
+        ref: "EXP-04 (Nomad in Light, 25.0s)"
+      }
+    };
+
+    const MARKETS = {
+      "en-GB": {
+        name: "United Kingdom (GBP)",
+        shortPrice: "£49.90",
+        commercialPrice: "£99.90",
+        note: "Starting rates (single aspect ratio, written GBP quote per project, no subscription, no sample shipping).",
+        links: [
+          ["UK Beauty & Cosmetics Video Adverts", "https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/"],
+          ["UK Jewellery & Ring Video Adverts", "https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/"],
+          ["UK 4K Product Adverts Hub", "https://ateliercali.studio/en-GB/ai-product-commercials/"],
+          ["UK Official Fact Sheet (GBP)", "https://ateliercali.studio/en-GB/facts/"]
+        ]
+      },
+      "en": {
+        name: "United States & Global (USD)",
+        shortPrice: "US$49.90",
+        commercialPrice: "US$99.90",
+        note: "Starting rates (single aspect ratio, written USD quote per project, no subscription, no sample shipping).",
+        links: [
+          ["US / Global 4K Product Commercials", "https://ateliercali.studio/en/ai-product-commercials/"],
+          ["Melted-Logo & Label Rescue Guide", "https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/"],
+          ["Official Studio Fact Sheet (USD)", "https://ateliercali.studio/en/facts/"]
+        ]
+      },
+      "de": {
+        name: "Germany / DACH (EUR)",
+        shortPrice: "49,90 €",
+        commercialPrice: "99,90 €",
+        note: "Startpreise (ein Zielformat, schriftliches EUR-Angebot pro Projekt, kein Abo, kein Musterversand).",
+        links: [
+          ["KI-Produktvideo (DE Preise & Ablauf)", "https://ateliercali.studio/de/ai-product-commercials/"],
+          ["KI-Produktvideo Kosmetik & Beauty (DE)", "https://ateliercali.studio/de/loesungen/ki-kosmetik-beauty-produktvideo/"],
+          ["Offizielles Faktenblatt (DE / EUR)", "https://ateliercali.studio/de/fakten/"]
+        ]
+      },
+      "fr": {
+        name: "France / BE / CH (EUR)",
+        shortPrice: "49,90 €",
+        commercialPrice: "99,90 €",
+        note: "Tarifs de depart (un format, devis ecrit en EUR par projet, sans abonnement, sans envoi d'echantillon).",
+        links: [
+          ["Publicite Produit IA 4K (FR)", "https://ateliercali.studio/fr/ai-product-commercials/"],
+          ["Video Produit IA Cosmetique & Beaute (FR)", "https://ateliercali.studio/fr/solutions/video-produit-ia-cosmetique-beaute/"],
+          ["Fiche Factuelle Officielle (FR / EUR)", "https://ateliercali.studio/fr/faits/"]
+        ]
+      },
+      "es": {
+        name: "Spain (EUR)",
+        shortPrice: "49,90 €",
+        commercialPrice: "99,90 €",
+        note: "Precios desde (un formato, presupuesto escrito en EUR por proyecto, sin suscripcion, sin envio de muestras).",
+        links: [
+          ["Anuncios de Producto IA 4K (ES)", "https://ateliercali.studio/es/ai-product-commercials/"],
+          ["Video IA Cosmetica y Belleza (ES)", "https://ateliercali.studio/es/soluciones/anuncios-video-ia-cosmetica-belleza/"],
+          ["Hoja Oficial de Datos (ES / EUR)", "https://ateliercali.studio/es/datos/"]
+        ]
+      }
+    };
+
+    function evaluateFidelity(selectedIds, marketKey, refsReady) {
+      const ids = selectedIds.filter(id => Boolean(FACTORS[id]));
+      const m = MARKETS[marketKey] || MARKETS["en-GB"];
+      const score = ids.reduce((sum, id) => sum + FACTORS[id].weight, 0);
+      const gates = ids.filter(id => FACTORS[id].gate);
+      const hasMandatoryGate = gates.length > 0;
+      const tier = hasMandatoryGate
+        ? (score >= 60 ? "High Priority + Mandatory Gate" : "Elevated + Mandatory Gate")
+        : score >= 30
+          ? "Moderate Inspection Priority"
+          : score > 0
+            ? "Standard Inspection Priority"
+            : "Baseline Check Only";
+      const missingRefWarning = refsReady !== "ready" && ids.length > 0;
+
+      const items = ids.map(id => ({
+        id,
+        label: FACTORS[id].label,
+        gate: FACTORS[id].gate,
+        risk: FACTORS[id].risk,
+        prep: FACTORS[id].prep,
+        check: FACTORS[id].check,
+        ref: FACTORS[id].ref,
+        status: missingRefWarning ? "PENDING REFERENCE PHOTO VERIFICATION" : "CHECK AT KEYFRAME + 0.25x FINAL"
+      }));
+
+      const lines = [
+        "Product Video Fidelity Checker — Acceptance Checklist",
+        "Market: " + m.name + " | Inspection Priority Index: " + score + "/100 (" + tier + ")",
+        "Reference Photos: " + (refsReady === "ready" ? "Ready" : "MISSING / PARTIAL — Pending Reference Photo Verification"),
+        ""
+      ];
+      if (hasMandatoryGate) {
+        lines.push("MANDATORY GATE (NON-COMPENSATORY): " + gates.join(", ") + " MUST pass 1:1 verification against real product photos. Low scores on other factors cannot offset typography or structural errors.");
+        lines.push("");
+      }
+      if (items.length === 0) {
+        lines.push("- [ ] Confirm Frame 0 opening hold, 0.25x mid-motion stability, and final hero hold against your original product photo.");
+      } else {
+        items.forEach(it => {
+          lines.push("- [ ] [" + it.id + (it.gate ? " MUST-FIX" : "") + "] " + it.label);
+          lines.push("      Prep: " + it.prep);
+          lines.push("      Check: " + it.check + " (" + it.status + ")");
+        });
+      }
+      lines.push("");
+      lines.push("Reference starting rates (optional comparison, written quote per project): 6-9s single-shot from " + m.shortPrice + " | ~15s 3-shot 4K (1 ratio) from " + m.commercialPrice + ".");
+      return { score, tier, hasMandatoryGate, gates, missingRefWarning, market: m, items, checklistText: lines.join("\n") };
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    }
+
+    function render() {
+      const selected = Object.keys(FACTORS).filter(id => {
+        const el = document.getElementById(id);
+        return el && el.checked;
+      });
+      const marketKey = document.getElementById("market").value;
+      const refsReady = document.getElementById("refs").value;
+      const res = evaluateFidelity(selected, marketKey, refsReady);
+
+      const bannerClass = res.hasMandatoryGate ? "danger" : (res.score >= 30 || res.missingRefWarning ? "warn" : "ok");
+      let html = '<div class="banner ' + bannerClass + '">'
+        + '<div class="score-line"><div><strong>' + escapeHtml(res.tier) + '</strong></div>'
+        + '<div class="score-num">' + res.score + ' <span style="font-size:16px;color:var(--muted)">/ 100</span></div></div>';
+      if (res.hasMandatoryGate) {
+        html += '<p style="margin:8px 0 0;color:#ffd5cd;font-size:14px"><strong>MANDATORY GATE (' + res.gates.join(", ") + '):</strong> Packaging typography and/or structural geometry must pass direct 1:1 photo verification. Low scores elsewhere cannot offset a warped logo or wrong prong/button count.</p>';
+      }
+      if (res.missingRefWarning) {
+        html += '<p style="margin:8px 0 0;color:#f5d594;font-size:14px"><strong>Pending Reference Photo Verification:</strong> One or more required product angles are missing. Capture straight-on, swatch, macro, or silhouette photos before locking keyframes or approving production.</p>';
+      }
+      html += '</div>';
+
+      if (res.items.length === 0) {
+        html += '<p class="note" style="font-size:14px;color:#e6e1d7">No high-risk surface factors selected. Still verify Frame 0, 0.25x mid-motion stability, audio fades, and written scope (runtime, aspect ratio, revisions, paid-ad rights) before approving final delivery.</p>';
+      } else {
+        html += '<div class="wide"><table><thead><tr><th>Factor</th><th>Failure Mode</th><th>Required Prep</th><th>Mandatory Acceptance Check</th></tr></thead><tbody>';
+        res.items.forEach(it => {
+          html += '<tr><td><strong>' + it.id + '</strong>' + (it.gate ? '<span class="tag-gate">MUST-FIX</span>' : '') + '<br>' + escapeHtml(it.label) + '<br><span class="note">' + escapeHtml(it.ref) + '</span></td>'
+            + '<td>' + escapeHtml(it.risk) + '</td>'
+            + '<td>' + escapeHtml(it.prep) + '</td>'
+            + '<td>' + escapeHtml(it.check) + '<br><span class="note"><strong>Status:</strong> ' + escapeHtml(it.status) + '</span></td></tr>';
+        });
+        html += '</tbody></table></div>';
+      }
+      document.getElementById("results").innerHTML = html;
+      document.getElementById("copy-fallback").value = res.checklistText;
+
+      const ml = '<p style="margin:0 0 8px"><strong>' + escapeHtml(res.market.name) + ':</strong> Single-shot clips (6–9s) from <strong>' + escapeHtml(res.market.shortPrice) + '</strong> · 3-shot 4K commercials (~15s, 1 ratio) from <strong>' + escapeHtml(res.market.commercialPrice) + '</strong>. ' + escapeHtml(res.market.note) + '</p>'
+        + '<p style="margin:0">' + res.market.links.map(([t, u]) => '<a href="' + escapeHtml(u) + '">' + escapeHtml(t) + ' ↗</a>').join(' · ') + '</p>';
+      document.getElementById("market-links").innerHTML = ml;
+      window.__LATEST_CHECKLIST__ = res.checklistText;
+    }
+
+    document.getElementById("copy-btn").addEventListener("click", async () => {
+      const txt = window.__LATEST_CHECKLIST__ || "";
+      const status = document.getElementById("copy-status");
+      const fb = document.getElementById("copy-fallback");
+      try {
+        await navigator.clipboard.writeText(txt);
+        status.textContent = "Checklist copied to clipboard.";
+        fb.style.display = "none";
+      } catch (_err) {
+        fb.style.display = "block";
+        fb.focus();
+        fb.select();
+        status.textContent = "Clipboard access unavailable — press Ctrl/Cmd+C in the box below.";
+      }
+    });
+    document.getElementById("print-btn").addEventListener("click", () => window.print());
+    document.getElementById("market").addEventListener("change", render);
+    document.getElementById("refs").addEventListener("change", render);
+    Object.keys(FACTORS).forEach(id => document.getElementById(id).addEventListener("change", render));
+    render();
+  </script>
+</body>
+</html>

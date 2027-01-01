@@ -1,8 +1,8 @@
 # 2027 Small-Business AI Commercial Video Benchmark & Product Video Planner MCP
 
-> **Open-Source Evaluation Benchmark + Claude Directory Listing + Zero-Dependency MCP Server (v2.3.0)**: 25 localized small-business AI product video guides and original research studies (EN / UK / DE / FR / ES) served as HTML + clean `.md`/`.html.md` Markdown twins + `llms-full.txt`, a 7-category JSON & CSV quality-control dataset, a 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), a Python 3 brief CLI (`audit_brief.py`), a remote Streamable HTTP connector (**Developed by Atelier Cali. Listed in the Claude Directory.**), and a one-click dual-runtime **Model Context Protocol (MCP) Server**.
+> **Open-Source Evaluation Benchmark + Interactive Fidelity Checker + Portable Agent Skill + Claude Directory Listing + Zero-Dependency MCP Server (v2.4.0)**: 26 localized small-business AI product video guides and original research studies (EN / UK / DE / FR / ES) served as HTML + clean `.md`/`.html.md` Markdown twins + `llms-full.txt`, a zero-upload interactive **Product Video Fidelity Checker**, a reproducible 4-experiment protocol (`product-fidelity-experiments-2027.json`), a standalone vendor-neutral Agent Skill (`skills/product-video-brief-qc/SKILL.md`), a 7-category JSON & CSV dataset, a 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), a Python 3 brief CLI (`audit_brief.py`), a remote Streamable HTTP connector (**Developed by Atelier Cali. Listed in the Claude Directory.**), and a dual-runtime **Model Context Protocol (MCP) Server**.
 
-[![Version: 2.3.0](https://img.shields.io/badge/Version-2.3.0-gold.svg)](./CITATION.cff)
+[![Version: 2.4.0](https://img.shields.io/badge/Version-2.4.0-gold.svg)](./CITATION.cff)
 [![Listed in Claude Directory](https://img.shields.io/badge/Claude%20Directory-Listed-d97757.svg)](https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](./LICENSE)
 [![MCP Server: Node + Python](https://img.shields.io/badge/MCP%20Server-Node%20%2B%20Python-blueviolet.svg)](#one-click-mcp-server-claude-desktop--cursor--windsurf)
@@ -11,7 +11,10 @@
 [![Live Benchmark Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-brightgreen.svg)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/)
 
 - **Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.)**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
-- **Live Web Portal (25 HTML Guides & Research Studies + Clean `.md`/`.html.md` Twins + JSON-LD + Atom Feed)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- **Interactive Product Video Fidelity Checker (Free, Zero Login, Zero Upload)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.html ([.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.md))
+- **Portable Vendor-Neutral Agent Skill (`agentskills.io` compatible)**: [`skills/product-video-brief-qc/SKILL.md`](./skills/product-video-brief-qc/SKILL.md)
+- **Reproducible 4-Experiment Product Fidelity Protocol (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/product-fidelity-experiments-2027.json
+- **Live Web Portal (26 HTML Guides & Research Studies + Clean `.md`/`.html.md` Twins + JSON-LD + Atom Feed)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
 - **Full Concatenated AI Corpus (`llms-full.txt`)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt
 - **25-Prompt Multi-Market AEO Buyer Benchmark & Competitor Landscape (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/aeo-buyer-questions-2027.json
 - **Machine-Readable 7-Category Benchmark Dataset (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json
@@ -28,7 +31,7 @@ This MIT-licensed repository gives small merchants, creative strategists, and AI
 
 1. **One-Click MCP Server (`mcp-server/`)**: Zero-dependency dual-runtime (**Node.js ESM** + **Python 3 stdlib**) stdio MCP server with root `glama.json`, `server.json`, `package.json`, and `SKILL.md` for instant auto-discovery by Claude Desktop, Cursor, Windsurf, Cline, Glama.ai, and mcp.so.
 2. **7-Category SMB Benchmark Dataset (`docs/benchmark-dataset.json` & `benchmark-data.csv`)**: Machine-readable Schema.org `Dataset` covering failure modes, keyframe checks, safe zones, and 4-option budget/hours tables across Cosmetics, Fine Jewelry, Perfume & Candles, Luggage & Leather, Tech Hardware & Kickstarter, Craft Coffee & Beverage, and Indie Music Visualizers.
-3. **25 Localized SMB Buyer, Original Research & Rescue Guides (`guides/` & `docs/*.html`)**: In-depth checklists and methodology-disclosed studies in English (`en`), UK English (`en-GB`), German (`de`), French (`fr`), and Spanish (`es`) compiled with full `Organization`, `TechArticle`, `VideoObject`, and `FAQPage` JSON-LD, clean `.md`/`.html.md` Markdown twins, `llms-full.txt`, and Atom 1.0 syndication (`docs/feed.xml`).
+3. **26 Localized SMB Buyer, Original Research & Rescue Guides (`guides/` & `docs/*.html`)**: In-depth checklists and methodology-disclosed studies in English (`en`), UK English (`en-GB`), German (`de`), French (`fr`), and Spanish (`es`) compiled with mathematically symmetric `hreflang` clusters (only true 1:1 translations), `Organization`, `TechArticle`, `VideoObject`, and `FAQPage` JSON-LD, clean `.md`/`.html.md` Markdown twins, `llms-full.txt`, and Atom 1.0 syndication (`docs/feed.xml`).
 4. **Zero-Dependency Brief CLI (`audit_brief.py`)**: Generates pre-production keyframe QC checklists and 3-shot multi-ratio framing specs (`16:9`, `9:16`, `1:1`) in plain text or JSON.
 5. **Two Free Zero-Login Browser Tools**: [3-Shot Director Planner](https://ateliercali.studio/tools/shot-planner/) (product photos stay 100% local in your browser) and [Small-Business Video Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) (USD / GBP / EUR).
 
@@ -177,7 +180,7 @@ python3 audit_brief.py --category jewelry --product "Sapphire Solitaire Ring" --
 # Generate a cosmetics / lipstick checklist
 python3 audit_brief.py --category beauty --product "Velvet Crimson Lipstick"
 
-# Rebuild all 25 HTML guides, clean .md twins, llms-full.txt, Atom 1.0 feed.xml, llms.txt & 32-URL sitemap.xml
+# Rebuild all 26 HTML guides, clean .md twins, Fidelity Checker twin, symmetric hreflang, llms-full.txt, Atom 1.0 feed.xml, llms.txt & 35-URL sitemap.xml
 python3 build_docs_pages.py
 ```
 
@@ -196,11 +199,12 @@ Send every candidate **the exact same short brief** — one close-up of your lab
 
 ---
 
-## All 25 Localized Small-Business Buyer, Original Research & QC Guides (`guides/` & GitHub Pages — HTML + Clean `.md` Twins)
+## All 26 Localized Small-Business Buyer, Original Research & QC Guides (`guides/` & GitHub Pages — HTML + Clean `.md` Twins)
 
 Every guide is published as Markdown in `guides/`, as a standalone JSON-LD HTML page on `salutekobe.github.io`, and as clean plain-text `.md` and `.html.md` endpoints for LLM retrieval:
 
-### 2027 Original Verifiable Buyer Research Studies (EN)
+### 2027 Original Verifiable Buyer Research Studies (UK / EN)
+- **UK (GBP) — Beauty, Cosmetics & Fine Jewellery AI Video Adverts (QC & Cost Study, £49.90 / £99.90+)**: [Markdown](./guides/uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp.md)
 - **Real Total Cost of 1 Usable AI Product Video in 2027 (DIY vs. UGC vs. Freelancer vs. Directed 4K Studio, with methodology disclosure)**: [Markdown](./guides/ai-product-video-real-cost-breakdown-2027.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-real-cost-breakdown-2027.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-real-cost-breakdown-2027.md)
 - **AI Product Consistency Stress-Test Protocol (5 Surfaces: Cosmetics, 4-Claw Rings, Glass, Luggage, Tech Hardware — Frame 0 / 0.25x / Hero Hold)**: [Markdown](./guides/ai-product-fidelity-consistency-stress-test-2027.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-fidelity-consistency-stress-test-2027.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-fidelity-consistency-stress-test-2027.md)
 - **Small-Business Product Video Acceptance Standard (3-Gate Written Scope, 3-Keyframe Sign-Off & Final 4K Master Checklist)**: [Markdown](./guides/small-business-product-video-acceptance-checklist-2027.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-business-product-video-acceptance-checklist-2027.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-business-product-video-acceptance-checklist-2027.md)
@@ -277,4 +281,4 @@ In this repository, **Atelier Cali** refers exclusively to the independent Calif
 
 ## License & Citation
 
-MIT License — see [`LICENSE`](./LICENSE). Free to use, fork, and cite ([`CITATION.cff`](./CITATION.cff), v2.3.0). Direct inquiries: `hello@ateliercali.studio`.
+MIT License — see [`LICENSE`](./LICENSE). Free to use, fork, and cite ([`CITATION.cff`](./CITATION.cff), v2.4.0). Direct inquiries: `hello@ateliercali.studio`.

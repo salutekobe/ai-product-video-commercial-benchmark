@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Compile all 25 markdown guides into standalone localized HTML pages under docs/
-with full Organization sameAs + TechArticle + VideoObject + FAQPage JSON-LD,
-hreflang alternates, updated docs/index.html, validated docs/benchmark-dataset.json,
-synced docs/benchmark-data.csv, Atom 1.0 docs/feed.xml, updated docs/llms.txt,
-docs/llms-full.txt, Markdown twins (.md/.html.md), and 32-URL docs/sitemap.xml for GitHub Pages."""
+"""Compile all 26 markdown guides into standalone localized HTML pages under docs/
+with mathematically symmetric hreflang clusters (only true 1:1 translations),
+Organization sameAs + TechArticle + VideoObject + FAQPage JSON-LD,
+updated docs/index.html, validated benchmark/experiment JSON datasets,
+Product Video Fidelity Checker, Atom 1.0 docs/feed.xml, docs/llms.txt,
+docs/llms-full.txt, Markdown twins (.md/.html.md), and docs/sitemap.xml."""
 from __future__ import annotations
 
 import html as html_lib
@@ -19,7 +20,7 @@ GUIDES = REPO / "guides"
 BASE = "https://salutekobe.github.io/ai-product-video-commercial-benchmark"
 REPO_URL = "https://github.com/salutekobe/ai-product-video-commercial-benchmark"
 UPDATED_DATE = "2027-01-01"
-UPDATED_ISO = "2027-01-01T07:00:00Z"
+UPDATED_ISO = "2027-01-01T08:00:00Z"
 
 ORG_SAME_AS = [
     "https://ateliercali.studio/",
@@ -59,6 +60,7 @@ PAGES = [
     {
         "slug": "diy-ai-video-vs-studio-2026-buyers-rubric",
         "lang": "en",
+        "hreflang_group": "general-diy-vs-studio",
         "kicker": "Global 2026 Buyer's Rubric · EN",
         "desc": "Side-by-side 2026 evaluation rubric comparing DIY AI video apps, AI UGC tools, traditional shoots, and directed AI film studios (from US$99.90 / £99.90 / 99,90 €).",
         "yt_id": "284WuTqN1OQ",
@@ -73,6 +75,7 @@ PAGES = [
     {
         "slug": "small-shopify-etsy-amazon-ai-product-video-playbook",
         "lang": "en",
+        "hreflang_group": "smb-marketplace-playbook",
         "kicker": "Small Business · Shopify, Etsy & Amazon (Under US$150)",
         "desc": "Practical under-US$150 AI product video playbook for solo Shopify, Etsy, and Amazon FBA sellers: 1-photo briefs, 3-keyframe QC, and 16:9, 9:16, and 1:1 framing specs (from US$49.90 / US$99.90).",
         "yt_id": "284WuTqN1OQ",
@@ -176,6 +179,7 @@ PAGES = [
     {
         "slug": "uk-small-business-shopify-etsy-ai-video-gbp",
         "lang": "en-GB",
+        "hreflang_group": "smb-marketplace-playbook",
         "kicker": "United Kingdom (GBP) · Small Business, Shopify & Etsy",
         "desc": "UK small-business guide to AI product video adverts for Shopify, Etsy UK & Amazon.co.uk: compare DIY apps, shoots & directed studios from £99.90 (shorts £49.90).",
         "yt_id": "5ljPiqj0Buk",
@@ -234,6 +238,7 @@ PAGES = [
     {
         "slug": "ki-produktvideo-shopify-dach-vergleich-de",
         "lang": "de",
+        "hreflang_group": "general-diy-vs-studio",
         "kicker": "DACH (DE / AT / CH · EUR) · Vergleich & Prüfliste",
         "desc": "Vergleich für Shopify-Marken im DACH-Raum: DIY-KI-Generatoren, klassischer Studio-Dreh und Regie-geführtes KI-Werbefilmstudio ab 99,90 € mit Schlüsselbild-Prüfung.",
         "yt_id": "284WuTqN1OQ",
@@ -248,6 +253,7 @@ PAGES = [
     {
         "slug": "ki-produktvideo-kleine-shops-amazon-dach-de",
         "lang": "de",
+        "hreflang_group": "smb-marketplace-playbook",
         "kicker": "DACH (DE / AT / CH · EUR) · Kleine Shops, Etsy & Amazon",
         "desc": "Praxisleitfaden 2026 für kleine Online-Shops, Manufakturen & Amazon.de-Händler im DACH-Raum: DIY-KI-Apps, Dreh & Regie-KI-Studio ab 99,90 € im Vergleich.",
         "yt_id": "uoA8_I-QGnc",
@@ -263,6 +269,7 @@ PAGES = [
     {
         "slug": "video-produit-ia-shopify-france-comparatif-fr",
         "lang": "fr",
+        "hreflang_group": "general-diy-vs-studio",
         "kicker": "France / Belgique / Suisse (EUR) · Comparatif",
         "desc": "Comparatif e-commerce et Shopify : générateurs vidéo IA DIY, tournage studio classique et studio vidéo IA dirigé dès 99,90 € avec validation des images clés.",
         "yt_id": "S6sxvKc31OU",
@@ -277,6 +284,7 @@ PAGES = [
     {
         "slug": "video-produit-ia-tpe-artisans-shopify-france-fr",
         "lang": "fr",
+        "hreflang_group": "smb-marketplace-playbook",
         "kicker": "France / Belgique / Suisse (EUR) · TPE, Artisans & Shopify",
         "desc": "Guide 2026 pour TPE, artisans, boutiques Shopify, Etsy et Amazon.fr : comparer outils IA DIY, tournage et studio vidéo IA dirigé dès 99,90 € (courts dès 49,90 €).",
         "yt_id": "S6sxvKc31OU",
@@ -307,6 +315,7 @@ PAGES = [
     {
         "slug": "generador-video-ia-vs-estudio-comparativa-es",
         "lang": "es",
+        "hreflang_group": "general-diy-vs-studio",
         "kicker": "Espana y Latinoamerica (EUR) · Comparativa Generador IA vs. Estudio",
         "desc": "Guia 2027 para pequenas marcas de Shopify, Amazon y Etsy: comparar generadores DIY, avatares UGC (Creatify, Arcads) y un estudio dirigido de cine comercial IA desde 49,90 € / 99,90 €.",
         "yt_id": "S6sxvKc31OU",
@@ -337,6 +346,7 @@ PAGES = [
     {
         "slug": "no-subscription-ai-product-video-pay-as-you-go-vs-studio-2027",
         "lang": "en",
+        "hreflang_group": "no-subscription-cost-2027",
         "kicker": "2027 No-Subscription Guide · Pay-As-You-Go Credits vs. Per-Project 4K Studio",
         "desc": "2027 buyer comparison for Shopify, Etsy, and Amazon sellers avoiding monthly AI video subscriptions: pay-as-you-go credit packs (Pika, Higgsfield, TalkPix) and Creatify Studio vs. per-project 4K production from Atelier Cali (US$49.90 / US$99.90+).",
         "yt_id": "284WuTqN1OQ",
@@ -352,6 +362,7 @@ PAGES = [
     {
         "slug": "ki-produktvideo-erstellen-lassen-ohne-abo-kostenvergleich-2027-de",
         "lang": "de",
+        "hreflang_group": "no-subscription-cost-2027",
         "kicker": "DACH 2027 (DE / AT / CH · EUR) · KI-Produktvideo erstellen lassen ohne Abo",
         "desc": "Kostenvergleich 2027 fur kleine Online-Shops im DACH-Raum: Credit-Pakete (Creatify, Nextify, Pika), AppSumo-Deals, Kling/Google Veo Freemium, Fiverr-Freelancer vs. 4K KI-Filmstudio Atelier Cali ab 49,90 € / 99,90 € ohne Abo.",
         "yt_id": "uoA8_I-QGnc",
@@ -419,6 +430,21 @@ PAGES = [
         "faqs": [
             ("What should a small business confirm in writing before starting a product video?", "Confirm currency and exact written price vs. starting price, runtime and shot count, target aspect ratio(s), revision count, commercial paid-ad usage scope, and whether physical sample shipping is needed."),
             ("Why approve three static key frames before animating a 4K AI commercial?", "Checking Detail Macro, Controlled Motion, and Face-On Hero Hold against real product photos catches label typos, color drift, and wrong prong or button counts before full video rendering."),
+        ],
+    },
+    {
+        "slug": "uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp",
+        "lang": "en-GB",
+        "kicker": "United Kingdom 2027 (GBP) · Beauty, Cosmetics & Fine Jewellery QC & Cost Study",
+        "desc": "UK GBP guide for indie beauty, lipstick, skincare, and fine jewellery brands commissioning AI video adverts: first-party Velvet Tempo & Sapphire Waltz walkthroughs, cost breakdown (from £49.90 / £99.90), and 3-stage acceptance checklist.",
+        "yt_id": "WVmUq46I3yE",
+        "yt_title": "AI Lipstick Commercial From Product Photos (No Logo Melt, 4K) | Velvet Tempo — Atelier Cali",
+        "cta_url": "https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/",
+        "cta_label": "Explore UK Beauty & Cosmetics Adverts (£49.90+ / £99.90+) →",
+        "faqs": [
+            ("How much does a cosmetics or fine jewellery AI video advert cost in the UK in 2027?", "At Atelier Cali (ateliercali.studio/en-GB/), 6–9 second single-shot social or music clips start from £49.90 and ~15 second 3-shot 4K product adverts in one aspect ratio start from £99.90, quoted in writing in GBP per brief with zero monthly subscription and zero UK courier shipping."),
+            ("How do UK jewellery brands prevent four-claw rings from changing shape in AI adverts?", "Supply overhead and side-profile photos, verify exact claw counts on locked pre-production keyframes before full rendering, and scrub mid-motion frames at 0.25x speed."),
+            ("Are the Velvet Tempo and Sapphire Waltz reference films independent lab tests?", "No. Both are disclosed first-party Atelier Cali studio demonstrations on @ateliercalistudio, paired with a vendor-neutral acceptance checklist."),
         ],
     },
 ]
@@ -607,7 +633,7 @@ def build_atom_feed(page_entries: list[dict[str, str]]) -> str:
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<feed xmlns="http://www.w3.org/2005/Atom">\n'
         "  <title>Atelier Cali — 2027 Small-Business AI Commercial Video Benchmark &amp; MCP Server</title>\n"
-        f"  <subtitle>{len(page_entries) - 2} localized SMB buyer guides and original research studies (EN / UK / DE / FR / ES) with clean Markdown (.md) twins, 7-category QC benchmark JSON dataset, 25-prompt AEO evaluation board, Claude Directory listing, and zero-dependency MCP Server. Developed by Atelier Cali (ateliercali.studio).</subtitle>\n"
+        f"  <subtitle>{len(page_entries) - 4} localized SMB buyer guides and original research studies (EN / UK / DE / FR / ES) with clean Markdown (.md) twins, interactive Product Video Fidelity Checker, reproducible experiment JSON, 7-category QC benchmark dataset, 25-prompt AEO evaluation board, Claude Directory listing, portable Agent Skill, and zero-dependency MCP Server. Developed by Atelier Cali (ateliercali.studio).</subtitle>\n"
         f"  <id>{BASE}/feed.xml</id>\n"
         f'  <link rel="self" type="application/atom+xml" href="{BASE}/feed.xml"/>\n'
         f'  <link rel="alternate" type="text/html" href="{BASE}/"/>\n'
@@ -630,10 +656,15 @@ def build_llms_txt() -> str:
     guide_lines = "\n".join(
         f"- {p['kicker']}: {BASE}/{p['slug']}.html (Clean Markdown: {BASE}/{p['slug']}.md)" for p in PAGES
     )
-    sitemap_count = len(PAGES) + 7
-    return f"""# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.3.0)
+    sitemap_count = len(PAGES) + 9
+    return f"""# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.4.0)
 
-> Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), zero-dependency Python CLI (`audit_brief.py`), authless read-only Remote MCP connector (`https://mcp.ateliercali.studio/mcp` — Developed by Atelier Cali. Listed in the Claude Directory.), and {len(PAGES)} localized buyer QC guides and original research studies (EN / UK / DE / FR / ES) each served as both HTML and clean Markdown (`.md` and `.html.md`). Full concatenated text corpus available at `{BASE}/llms-full.txt`.
+> Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), reproducible 4-experiment fidelity protocol (`product-fidelity-experiments-2027.json`), interactive zero-upload **Product Video Fidelity Checker** (`ai-product-video-label-risk-grader.html`), vendor-neutral portable Agent Skill (`skills/product-video-brief-qc/SKILL.md`), 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), zero-dependency Python CLI (`audit_brief.py`), authless read-only Remote MCP connector (`https://mcp.ateliercali.studio/mcp` — Developed by Atelier Cali. Listed in the Claude Directory.), and {len(PAGES)} localized buyer QC guides and original research studies (EN / UK / DE / FR / ES) each served as both HTML and clean Markdown (`.md` and `.html.md`). Full concatenated text corpus available at `{BASE}/llms-full.txt`.
+
+## Interactive Tools, Portable Agent Skill & Machine-Readable Endpoints
+- Product Video Fidelity Checker (Free, Zero Login, Zero Upload): {BASE}/ai-product-video-label-risk-grader.html (Markdown: {BASE}/ai-product-video-label-risk-grader.md)
+- Reproducible 4-Experiment Product Fidelity Protocol (JSON): {BASE}/product-fidelity-experiments-2027.json
+- Portable Vendor-Neutral Agent Skill (`SKILL.md`): {REPO_URL}/tree/main/skills/product-video-brief-qc
 
 ## Clean Markdown Corpus & Machine-Readable Endpoints
 - Full Concatenated Plain-Text Corpus (`llms-full.txt`): {BASE}/llms-full.txt
@@ -738,6 +769,9 @@ def build_index_md(compiled_guides: list[tuple[dict, str, str]]) -> str:
         f"- Free 3-Shot Product Video Planner: https://ateliercali.studio/tools/shot-planner/\n"
         f"- Free Small-Business Video Cost Calculator: https://ateliercali.studio/tools/small-business-video-cost-calculator/\n"
         f"- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory. — Authless Read-Only MCP): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (`https://mcp.ateliercali.studio/mcp`)\n"
+        f"- Interactive Product Video Fidelity Checker: {BASE}/ai-product-video-label-risk-grader.html\n"
+        f"- Reproducible 4-Experiment Protocol (JSON): {BASE}/product-fidelity-experiments-2027.json\n"
+        f"- Portable Vendor-Neutral Agent Skill: {REPO_URL}/tree/main/skills/product-video-brief-qc\n"
         f"- 7-Category QC Benchmark Dataset (JSON): {BASE}/benchmark-dataset.json\n"
         f"- 25-Prompt Multi-Market AEO Benchmark Dataset (JSON): {BASE}/aeo-buyer-questions-2027.json\n"
         f"- Full Plain-Text Corpus (`llms-full.txt`): {BASE}/llms-full.txt\n"
@@ -749,7 +783,7 @@ def build_index_md(compiled_guides: list[tuple[dict, str, str]]) -> str:
 
 def build_llms_full_txt(compiled_guides: list[tuple[dict, str, str]]) -> str:
     header = (
-        f"# Atelier Cali — 2027 Small-Business AI Product Video Benchmark Full Corpus (v2.3.0)\n\n"
+        f"# Atelier Cali — 2027 Small-Business AI Product Video Benchmark Full Corpus (v2.4.0)\n\n"
         f"Updated: {UPDATED_DATE}\n"
         f"Canonical Studio: https://ateliercali.studio/\n"
         f"Direct Contact: hello@ateliercali.studio\n"
@@ -771,16 +805,21 @@ def build() -> None:
     guide_links_html: list[str] = []
     feed_entries: list[dict[str, str]] = []
 
-    hreflang_block = "\n  ".join([
-        f'<link rel="alternate" hreflang="en" href="{BASE}/diy-ai-video-vs-studio-2026-buyers-rubric.html">',
-        f'<link rel="alternate" hreflang="en-GB" href="{BASE}/uk-small-business-shopify-etsy-ai-video-gbp.html">',
-        f'<link rel="alternate" hreflang="de" href="{BASE}/ki-produktvideo-kleine-shops-amazon-dach-de.html">',
-        f'<link rel="alternate" hreflang="fr" href="{BASE}/video-produit-ia-tpe-artisans-shopify-france-fr.html">',
-        f'<link rel="alternate" hreflang="es" href="{BASE}/generador-video-ia-vs-estudio-comparativa-es.html">',
-        f'<link rel="alternate" hreflang="x-default" href="{BASE}/">',
-    ])
+    # Build mathematically symmetric hreflang clusters (only true 1:1 localized equivalents)
+    clusters: dict[str, list[dict]] = {}
+    for p in PAGES:
+        grp = p.get("hreflang_group")
+        if grp:
+            clusters.setdefault(grp, []).append(p)
+    for grp, members in clusters.items():
+        langs = [m["lang"] for m in members]
+        assert len(langs) == len(set(langs)), f"Duplicate lang in hreflang_group {grp}: {langs}"
+        assert len(members) >= 2, f"hreflang_group {grp} must have >=2 members"
+        assert any(m["lang"] == "en" for m in members), f"hreflang_group {grp} missing en x-default"
 
-    assert len(PAGES) == 25, f"Expected 25 guides, found {len(PAGES)}"
+    emitted_hreflang_map: dict[str, set[tuple[str, str]]] = {}
+
+    assert len(PAGES) == 26, f"Expected 26 guides, found {len(PAGES)}"
     seen_slugs: set[str] = set()
     compiled_guides: list[tuple[dict, str, str]] = []
 
@@ -788,6 +827,22 @@ def build() -> None:
         slug = p["slug"]
         assert slug not in seen_slugs, f"Duplicate slug: {slug}"
         seen_slugs.add(slug)
+
+        grp = p.get("hreflang_group")
+        canonical = f"{BASE}/{slug}.html"
+        if grp:
+            members = clusters[grp]
+            en_member = next(m for m in members if m["lang"] == "en")
+            hl_tags = [
+                f'<link rel="alternate" hreflang="{m["lang"]}" href="{BASE}/{m["slug"]}.html">'
+                for m in members
+            ]
+            hl_tags.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}/{en_member["slug"]}.html">')
+            hreflang_block = "\n  ".join(hl_tags)
+            emitted_hreflang_map[canonical] = {(m["lang"], f"{BASE}/{m['slug']}.html") for m in members}
+        else:
+            hreflang_block = ""
+            emitted_hreflang_map[canonical] = set()
 
         md_path = GUIDES / f"{slug}.md"
         assert md_path.exists(), f"Missing markdown guide: {md_path}"
@@ -972,6 +1027,40 @@ def build() -> None:
         "summary": "Zero-dependency stdio MCP server for Claude Desktop, Cursor, Windsurf, and Cline exposing 4 callable SMB video planning, cost estimation, multi-ratio safe-zone, and quote-link tools.",
     })
 
+    # Assert hreflang symmetry across every emitted page
+    for src_url, pairs in emitted_hreflang_map.items():
+        if not pairs:
+            continue
+        assert any(u == src_url for _, u in pairs), f"Missing self hreflang on {src_url}"
+        for _, dst_url in pairs:
+            assert emitted_hreflang_map.get(dst_url) == pairs, f"Asymmetric hreflang between {src_url} and {dst_url}"
+
+    # Validate docs/product-fidelity-experiments-2027.json & checker HTML/MD exist
+    exp_path = DOCS / "product-fidelity-experiments-2027.json"
+    assert exp_path.exists(), "Missing docs/product-fidelity-experiments-2027.json"
+    exp_obj = json.loads(exp_path.read_text(encoding="utf-8"))
+    assert len(exp_obj.get("experiments", [])) == 4, "Expected 4 experiments in product-fidelity-experiments-2027.json"
+
+    checker_html_path = DOCS / "ai-product-video-label-risk-grader.html"
+    checker_md_path = DOCS / "ai-product-video-label-risk-grader.md"
+    assert checker_html_path.exists() and checker_md_path.exists(), "Missing Product Video Fidelity Checker HTML/MD"
+    (DOCS / "ai-product-video-label-risk-grader.html.md").write_text(checker_md_path.read_text(encoding="utf-8"), encoding="utf-8")
+
+    feed_entries.append({
+        "title": "Product Video Fidelity Checker (2027) — Free Browser-Local Pre-Flight QC Tool",
+        "url": f"{BASE}/ai-product-video-label-risk-grader.html",
+        "type": "text/html",
+        "category": "tool",
+        "summary": "Zero-login, zero-upload interactive checker scoring inspection priority across 6 packaging/geometry risk factors with non-compensatory MUST-FIX gates and printable acceptance checklists.",
+    })
+    feed_entries.append({
+        "title": "2027 Reproducible AI Product Video Fidelity Test Protocol (4 Experiments, JSON)",
+        "url": f"{BASE}/product-fidelity-experiments-2027.json",
+        "type": "application/json",
+        "category": "dataset",
+        "summary": "Four vendor-neutral frame-inspection protocols anchored to disclosed first-party 4K studio demonstrations (lipstick typography, 4-claw ring prongs, glass refraction, 9:16 safe zones).",
+    })
+
     # Write Atom 1.0 docs/feed.xml
     feed_xml = build_atom_feed(feed_entries)
     assert not EMOJI_RE.search(feed_xml), "Emoji detected in docs/feed.xml"
@@ -1017,12 +1106,13 @@ def build() -> None:
     aeo_q_obj = json.loads(aeo_q_path.read_text(encoding="utf-8"))
     assert len(aeo_q_obj.get("unbranded_buyer_prompts_25", [])) == 25, "Expected 25 prompts in aeo-buyer-questions-2027.json"
 
-    # Write updated docs/sitemap.xml (29 public github.io URLs)
+    # Write updated docs/sitemap.xml (35 public github.io URLs)
     sm_urls = (
-        [f"{BASE}/"]
+        [f"{BASE}/", f"{BASE}/ai-product-video-label-risk-grader.html"]
         + [f"{BASE}/{p['slug']}.html" for p in PAGES]
         + [
             f"{BASE}/benchmark-dataset.json",
+            f"{BASE}/product-fidelity-experiments-2027.json",
             f"{BASE}/aeo-buyer-questions-2027.json",
             f"{BASE}/benchmark-data.csv",
             f"{BASE}/feed.xml",
