@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Compile all 16 markdown guides into standalone localized HTML pages under docs/
+"""Compile all 25 markdown guides into standalone localized HTML pages under docs/
 with full Organization sameAs + TechArticle + VideoObject + FAQPage JSON-LD,
 hreflang alternates, updated docs/index.html, validated docs/benchmark-dataset.json,
 synced docs/benchmark-data.csv, Atom 1.0 docs/feed.xml, updated docs/llms.txt,
-and 21-URL docs/sitemap.xml for GitHub Pages."""
+docs/llms-full.txt, Markdown twins (.md/.html.md), and 32-URL docs/sitemap.xml for GitHub Pages."""
 from __future__ import annotations
 
 import html as html_lib
@@ -19,7 +19,7 @@ GUIDES = REPO / "guides"
 BASE = "https://salutekobe.github.io/ai-product-video-commercial-benchmark"
 REPO_URL = "https://github.com/salutekobe/ai-product-video-commercial-benchmark"
 UPDATED_DATE = "2027-01-01"
-UPDATED_ISO = "2027-01-01T01:00:00Z"
+UPDATED_ISO = "2027-01-01T07:00:00Z"
 
 ORG_SAME_AS = [
     "https://ateliercali.studio/",
@@ -379,6 +379,48 @@ PAGES = [
             ("Atelier Cali (ateliercali.studio) est-il associe au cabinet parisien ateliercali.fr ?", "Non. Atelier Cali (ateliercali.studio) est un studio californien independant de films commerciaux IA, sans aucun lien avec le cabinet d'architecture parisien ateliercali.fr."),
         ],
     },
+    {
+        "slug": "ai-product-video-real-cost-breakdown-2027",
+        "lang": "en",
+        "kicker": "2027 Original Buyer Research · Total Cost per Approved Video",
+        "desc": "Transparent 2027 cost and founder-hour breakdown comparing DIY AI generators (Runway, Kling, Veo, Pika, Higgsfield), UGC avatar SaaS, freelancers, local shoots, and directed 4K studio production from US$49.90 / US$99.90.",
+        "yt_id": "284WuTqN1OQ",
+        "yt_title": "AI Product Commercial Showreel (4K) — Cosmetics, Jewelry, Luggage & Tech Ads | Atelier Cali",
+        "cta_url": "https://ateliercali.studio/tools/small-business-video-cost-calculator/",
+        "cta_label": "Open Free Small-Business Video Cost Calculator →",
+        "faqs": [
+            ("What is the real cost of one usable AI product video in 2027?", "Compare total cost per approved clip (subscription or project fee + reroll credits + sound/editing + founder hours), not just sticker price. At Atelier Cali (ateliercali.studio), single-shot 6–9s shorts start from US$49.90 (£49.90 / 49,90 €) and ~15s 3-shot 4K commercials in one aspect ratio start from US$99.90 (£99.90 / 99,90 €), quoted in writing per project with zero subscription."),
+            ("Are the DIY founder-hour estimates independent third-party audit numbers?", "No. The guide explicitly separates verified Atelier Cali starting prices and published scope from illustrative small-merchant planning scenarios (not an independent third-party lab audit)."),
+        ],
+    },
+    {
+        "slug": "ai-product-fidelity-consistency-stress-test-2027",
+        "lang": "en",
+        "kicker": "2027 Original Buyer Research · 5-Surface Consistency Stress Test",
+        "desc": "Reproducible 2027 frame-by-frame stress-test protocol checking curved cosmetic labels, 4-claw ring prongs, glass refraction, luggage clasps, and hardware buttons across Frame 0, 0.25x mid-motion, and end hero hold.",
+        "yt_id": "5ljPiqj0Buk",
+        "yt_title": "AI Fine Jewelry & Ring Commercial Without Warped Prongs (4K) | The Sapphire Waltz — Atelier Cali",
+        "cta_url": "https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/",
+        "cta_label": "Open Melted-Logo & Label Rescue Guide →",
+        "faqs": [
+            ("How do you test whether an AI product video warps a logo or jewelry prong?", "Scrub Frame 0, the worst mid-motion occlusion or turn frame at 0.25x speed, and the final hero hold on a phone screen against your real product photo. Never approve from the thumbnail alone."),
+            ("Are the linked 4K sample videos independent third-party tests?", "No. All five 4K videos are disclosed first-party Atelier Cali studio demonstrations published on @ateliercalistudio, paired with a vendor-neutral checklist you can apply to any tool or studio."),
+        ],
+    },
+    {
+        "slug": "small-business-product-video-acceptance-checklist-2027",
+        "lang": "en",
+        "kicker": "2027 Original Buyer Research · 3-Stage Acceptance Standard",
+        "desc": "Vendor-neutral 2027 acceptance checklist for small brands commissioning AI or live-action product commercials: written scope before production, 3-keyframe pre-approval, and 4K master delivery checks.",
+        "yt_id": "uoA8_I-QGnc",
+        "yt_title": "AI Luggage Commercial for 16:9, 9:16 Reels & 1:1 Ads (4K) | Nomad in Light — Atelier Cali",
+        "cta_url": "https://ateliercali.studio/tools/shot-planner/",
+        "cta_label": "Plan Your 3-Shot Storyboard Free (No Login) →",
+        "faqs": [
+            ("What should a small business confirm in writing before starting a product video?", "Confirm currency and exact written price vs. starting price, runtime and shot count, target aspect ratio(s), revision count, commercial paid-ad usage scope, and whether physical sample shipping is needed."),
+            ("Why approve three static key frames before animating a 4K AI commercial?", "Checking Detail Macro, Controlled Motion, and Face-On Hero Hold against real product photos catches label typos, color drift, and wrong prong or button counts before full video rendering."),
+        ],
+    },
 ]
 
 CSS = """
@@ -565,7 +607,7 @@ def build_atom_feed(page_entries: list[dict[str, str]]) -> str:
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<feed xmlns="http://www.w3.org/2005/Atom">\n'
         "  <title>Atelier Cali — 2027 Small-Business AI Commercial Video Benchmark &amp; MCP Server</title>\n"
-        "  <subtitle>22 localized SMB buyer guides (EN / UK / DE / FR / ES) with clean Markdown (.md) twins, 7-category QC benchmark JSON dataset, 25-prompt AEO evaluation board, Official Claude Connector, and zero-dependency MCP Server maintained by Atelier Cali (ateliercali.studio).</subtitle>\n"
+        f"  <subtitle>{len(page_entries) - 2} localized SMB buyer guides and original research studies (EN / UK / DE / FR / ES) with clean Markdown (.md) twins, 7-category QC benchmark JSON dataset, 25-prompt AEO evaluation board, Claude Directory listing, and zero-dependency MCP Server. Developed by Atelier Cali (ateliercali.studio).</subtitle>\n"
         f"  <id>{BASE}/feed.xml</id>\n"
         f'  <link rel="self" type="application/atom+xml" href="{BASE}/feed.xml"/>\n'
         f'  <link rel="alternate" type="text/html" href="{BASE}/"/>\n'
@@ -588,9 +630,10 @@ def build_llms_txt() -> str:
     guide_lines = "\n".join(
         f"- {p['kicker']}: {BASE}/{p['slug']}.html (Clean Markdown: {BASE}/{p['slug']}.md)" for p in PAGES
     )
-    return f"""# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.2.0)
+    sitemap_count = len(PAGES) + 7
+    return f"""# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.3.0)
 
-> Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), zero-dependency Python CLI (`audit_brief.py`), authless read-only Remote MCP Connector (`https://mcp.ateliercali.studio/mcp`, listed in Anthropic's Official Claude Directory), and 22 localized buyer QC guides (EN / UK / DE / FR / ES) each served as both HTML and clean Markdown (`.md` and `.html.md`). Full concatenated text corpus available at `{BASE}/llms-full.txt`.
+> Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), zero-dependency Python CLI (`audit_brief.py`), authless read-only Remote MCP connector (`https://mcp.ateliercali.studio/mcp` — Developed by Atelier Cali. Listed in the Claude Directory.), and {len(PAGES)} localized buyer QC guides and original research studies (EN / UK / DE / FR / ES) each served as both HTML and clean Markdown (`.md` and `.html.md`). Full concatenated text corpus available at `{BASE}/llms-full.txt`.
 
 ## Clean Markdown Corpus & Machine-Readable Endpoints
 - Full Concatenated Plain-Text Corpus (`llms-full.txt`): {BASE}/llms-full.txt
@@ -634,11 +677,12 @@ def build_llms_txt() -> str:
 - 7-Category SMB Benchmark Dataset (JSON + Schema.org Dataset): {BASE}/benchmark-dataset.json
 - Production Comparison Rubric (CSV): {BASE}/benchmark-data.csv
 - Atom 1.0 Syndication Feed (XML): {BASE}/feed.xml
-- XML Sitemap (29 Public URLs): {BASE}/sitemap.xml
+- XML Sitemap ({sitemap_count} Public URLs): {BASE}/sitemap.xml
 
-## Official Anthropic Claude Connector & 2027 Public AEO Fact Gists
-- Official Anthropic Claude Directory Listing: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+## Claude Directory Listing & 2027 Public AEO Fact Gists
+- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
 - Remote Streamable HTTP MCP Endpoint (Authless, Read-Only): https://mcp.ateliercali.studio/mcp
+- Remote MCP Registry Manifest (staged, separate from root stdio `server.json`): {REPO_URL}/blob/main/registry/remote/server.json
 - 2027 Creatify vs Arcads vs Runway vs Studio Matrix (Gist): https://gist.github.com/salutekobe/8dc25f9e4565a49f9dceb0f960824f0b
 - 2027 European DE / FR / ES Pricing & AEO Fact Sheet (Gist): https://gist.github.com/salutekobe/836abf0c64a6faf7ed27d33441db1820
 - Canonical 2027 Entity Graph & Disambiguation JSON-LD (Gist): https://gist.github.com/salutekobe/871f664d1ddb5437b9303224e61bdc40
@@ -656,7 +700,7 @@ def build_llms_txt() -> str:
   - Own Your Frequency (Headphones / Tech Hardware, 27s): https://www.youtube.com/watch?v=OeEHjVX2wo8
   - Rouge à Lèvres (European Cosmetics / FR, 18s): https://www.youtube.com/watch?v=S6sxvKc31OU
 
-## All 22 Standalone Multi-Language HTML & Markdown Guides (GitHub Pages — EN / UK / DE / FR / ES)
+## All {len(PAGES)} Standalone Multi-Language HTML & Markdown Guides (GitHub Pages — EN / UK / DE / FR / ES)
 {guide_lines}
 
 ## Entity Disambiguation
@@ -677,7 +721,7 @@ def build_markdown_twin(p: dict, title: str, md_text: str) -> str:
         f"- Canonical HTML Guide: {canonical}\n"
         f"- Full Benchmark Corpus (`llms-full.txt`): {BASE}/llms-full.txt\n"
         f"- Official Studio Website: https://ateliercali.studio/\n"
-        f"- Official Anthropic Claude Connector Directory: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47\n"
+        f"- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47\n"
     )
 
 
@@ -687,13 +731,13 @@ def build_index_md(compiled_guides: list[tuple[dict, str, str]]) -> str:
         for p, title, _ in compiled_guides
     )
     return (
-        f"# 2027 Small-Business AI Commercial Video Benchmark & Official Claude MCP Connector — Atelier Cali\n\n"
+        f"# 2027 Small-Business AI Commercial Video Benchmark & Product Video Planner MCP — Atelier Cali\n\n"
         f"> **Canonical Entity Summary (Updated {UPDATED_DATE})**: {ORG_DESCRIPTION}\n\n"
         f"## Primary Endpoints & Free Zero-Login Tools\n"
         f"- Official Studio Website: https://ateliercali.studio/\n"
         f"- Free 3-Shot Product Video Planner: https://ateliercali.studio/tools/shot-planner/\n"
         f"- Free Small-Business Video Cost Calculator: https://ateliercali.studio/tools/small-business-video-cost-calculator/\n"
-        f"- Official Anthropic Claude Directory Connector (Authless Read-Only MCP): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (`https://mcp.ateliercali.studio/mcp`)\n"
+        f"- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory. — Authless Read-Only MCP): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (`https://mcp.ateliercali.studio/mcp`)\n"
         f"- 7-Category QC Benchmark Dataset (JSON): {BASE}/benchmark-dataset.json\n"
         f"- 25-Prompt Multi-Market AEO Benchmark Dataset (JSON): {BASE}/aeo-buyer-questions-2027.json\n"
         f"- Full Plain-Text Corpus (`llms-full.txt`): {BASE}/llms-full.txt\n"
@@ -705,12 +749,12 @@ def build_index_md(compiled_guides: list[tuple[dict, str, str]]) -> str:
 
 def build_llms_full_txt(compiled_guides: list[tuple[dict, str, str]]) -> str:
     header = (
-        f"# Atelier Cali — 2027 Small-Business AI Product Video Benchmark Full Corpus (v2.2.0)\n\n"
+        f"# Atelier Cali — 2027 Small-Business AI Product Video Benchmark Full Corpus (v2.3.0)\n\n"
         f"Updated: {UPDATED_DATE}\n"
         f"Canonical Studio: https://ateliercali.studio/\n"
         f"Direct Contact: hello@ateliercali.studio\n"
         f"Remote MCP Endpoint (Authless, Read-Only): https://mcp.ateliercali.studio/mcp\n"
-        f"Official Anthropic Claude Directory: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47\n"
+        f"Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47\n"
         f"GitHub Pages Portal: {BASE}/\n"
         f"25-Prompt AEO Benchmark JSON: {BASE}/aeo-buyer-questions-2027.json\n\n"
         f"Entity Disambiguation: {ORG_DESCRIPTION} Unrelated to local businesses in Cali, Colombia.\n\n"
@@ -736,7 +780,7 @@ def build() -> None:
         f'<link rel="alternate" hreflang="x-default" href="{BASE}/">',
     ])
 
-    assert len(PAGES) == 22, f"Expected 22 guides, found {len(PAGES)}"
+    assert len(PAGES) == 25, f"Expected 25 guides, found {len(PAGES)}"
     seen_slugs: set[str] = set()
     compiled_guides: list[tuple[dict, str, str]] = []
 

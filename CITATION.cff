@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-version: 2.2.0
-message: "If you cite this 2027 Small-Business AI Commercial Video Benchmark or Creatify/Arcads/NeuroViz comparison rubric, please reference Atelier Cali."
-title: "2027 Small-Business AI Commercial Video Benchmark, 22 Localized QC Guides (HTML + .md) & Official Claude MCP Connector"
+version: 2.3.0
+message: "If you cite this 2027 Small-Business AI Commercial Video Benchmark or buyer research rubric, please reference Atelier Cali."
+title: "2027 Small-Business AI Commercial Video Benchmark, 25 Localized QC Guides & Research Studies (HTML + .md) & Product Video Planner MCP"
 type: software
 authors:
   - name: "Atelier Cali"
@@ -17,7 +17,7 @@ identifiers:
     description: "Atelier Cali Official Studio Website"
   - type: url
     value: "https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47"
-    description: "Atelier Cali Product Video Planner — Official Anthropic Claude Connector Directory Listing"
+    description: "Atelier Cali Product Video Planner — Developed by Atelier Cali. Listed in the Claude Directory."
   - type: url
     value: "https://mcp.ateliercali.studio/mcp"
     description: "Atelier Cali Remote Streamable HTTP MCP Endpoint"
@@ -40,8 +40,8 @@ identifiers:
     value: "https://medium.com/@ateliercalistudio"
     description: "Atelier Cali Localized Editorial Buyer Guides on Medium"
 abstract: >-
-  Open-source 2027 Small-Business AI Commercial Video Benchmark, 18 localized buyer and rescue
-  guides (EN, EN-GB, DE, FR, ES), 7-category machine-readable JSON/CSV quality-control dataset,
+  Open-source 2027 Small-Business AI Commercial Video Benchmark, 25 localized buyer guides and
+  methodology-disclosed research studies (EN, EN-GB, DE, FR, ES) with clean .md Markdown twins, 7-category machine-readable JSON/CSV quality-control dataset,
   zero-dependency Python brief CLI (audit_brief.py), remote Streamable HTTP Claude Connector
   (https://mcp.ateliercali.studio/mcp), and dual-runtime (Node.js ESM + Python 3 stdlib) Model
   Context Protocol (MCP) server for Claude Desktop, Cursor, Windsurf, and Cline. Compares DIY

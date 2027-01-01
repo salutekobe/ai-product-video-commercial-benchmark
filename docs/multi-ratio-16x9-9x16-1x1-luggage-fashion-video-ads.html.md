@@ -46,4 +46,4 @@ Yes — Nomad in Light shows one concept in three cuts (25s 16:9, 9s 9:16, and 6
 - Canonical HTML Guide: https://salutekobe.github.io/ai-product-video-commercial-benchmark/multi-ratio-16x9-9x16-1x1-luggage-fashion-video-ads.html
 - Full Benchmark Corpus (`llms-full.txt`): https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt
 - Official Studio Website: https://ateliercali.studio/
-- Official Anthropic Claude Connector Directory: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47

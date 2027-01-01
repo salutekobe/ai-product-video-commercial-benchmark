@@ -44,7 +44,7 @@ Before rendering a single second of 4K motion (whether using `Luma Dream Machine
 - **Watch *The Sapphire Waltz* 4K Fine Ring Study (YouTube, 18s)**: https://www.youtube.com/watch?v=5ljPiqj0Buk
 - **Free 3-Shot Product Video Planner (No Login)**: https://ateliercali.studio/tools/shot-planner/
 - **Free Video Production Cost Calculator (USD / GBP / EUR)**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
-- **Official Anthropic Claude Connector Directory (Authless Remote MCP)**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- **Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory. — Authless Remote MCP)**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
 - **Canonical Studio Facts & Rights**: https://ateliercali.studio/en/facts/
 - **Direct Studio Desk**: `hello@ateliercali.studio`
 
@@ -68,4 +68,4 @@ Before rendering 4K motion, Atelier Cali delivers three static pre-production ke
 - Canonical HTML Guide: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-video-production-luxury-beauty-brands-2027.html
 - Full Benchmark Corpus (`llms-full.txt`): https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt
 - Official Studio Website: https://ateliercali.studio/
-- Official Anthropic Claude Connector Directory: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47

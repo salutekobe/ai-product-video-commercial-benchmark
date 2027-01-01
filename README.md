@@ -1,17 +1,17 @@
-# 2027 Small-Business AI Commercial Video Benchmark & Official Claude MCP Server
+# 2027 Small-Business AI Commercial Video Benchmark & Product Video Planner MCP
 
-> **Open-Source Evaluation Benchmark + Official Anthropic Claude Connector + Zero-Dependency MCP Server (v2.2.0)**: 22 localized small-business AI product video guides (EN / UK / DE / FR / ES) served as HTML + clean `.md`/`.html.md` Markdown twins + `llms-full.txt`, a 7-category JSON & CSV quality-control dataset, a 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), a Python 3 brief CLI (`audit_brief.py`), an **Official Anthropic Claude Connector Directory** integration, and a one-click dual-runtime **Model Context Protocol (MCP) Server** — maintained by [Atelier Cali](https://ateliercali.studio/).
+> **Open-Source Evaluation Benchmark + Claude Directory Listing + Zero-Dependency MCP Server (v2.3.0)**: 25 localized small-business AI product video guides and original research studies (EN / UK / DE / FR / ES) served as HTML + clean `.md`/`.html.md` Markdown twins + `llms-full.txt`, a 7-category JSON & CSV quality-control dataset, a 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), a Python 3 brief CLI (`audit_brief.py`), a remote Streamable HTTP connector (**Developed by Atelier Cali. Listed in the Claude Directory.**), and a one-click dual-runtime **Model Context Protocol (MCP) Server**.
 
-[![Version: 2.2.0](https://img.shields.io/badge/Version-2.2.0-gold.svg)](./CITATION.cff)
-[![Official Claude Connector](https://img.shields.io/badge/Claude%20Directory-Official%20Connector-d97757.svg)](https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47)
+[![Version: 2.3.0](https://img.shields.io/badge/Version-2.3.0-gold.svg)](./CITATION.cff)
+[![Listed in Claude Directory](https://img.shields.io/badge/Claude%20Directory-Listed-d97757.svg)](https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](./LICENSE)
 [![MCP Server: Node + Python](https://img.shields.io/badge/MCP%20Server-Node%20%2B%20Python-blueviolet.svg)](#one-click-mcp-server-claude-desktop--cursor--windsurf)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](#quick-cli-usage-audit_briefpy)
 [![4K Showreel](https://img.shields.io/badge/YouTube-4K%20Showreel-red.svg)](https://www.youtube.com/watch?v=284WuTqN1OQ)
 [![Live Benchmark Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-brightgreen.svg)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/)
 
-- **Official Anthropic Claude Connector Directory Listing**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
-- **Live Web Portal (22 HTML Guides + Clean `.md`/`.html.md` Twins + JSON-LD + Atom Feed)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- **Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.)**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- **Live Web Portal (25 HTML Guides & Research Studies + Clean `.md`/`.html.md` Twins + JSON-LD + Atom Feed)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
 - **Full Concatenated AI Corpus (`llms-full.txt`)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt
 - **25-Prompt Multi-Market AEO Buyer Benchmark & Competitor Landscape (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/aeo-buyer-questions-2027.json
 - **Machine-Readable 7-Category Benchmark Dataset (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json
@@ -28,7 +28,7 @@ This MIT-licensed repository gives small merchants, creative strategists, and AI
 
 1. **One-Click MCP Server (`mcp-server/`)**: Zero-dependency dual-runtime (**Node.js ESM** + **Python 3 stdlib**) stdio MCP server with root `glama.json`, `server.json`, `package.json`, and `SKILL.md` for instant auto-discovery by Claude Desktop, Cursor, Windsurf, Cline, Glama.ai, and mcp.so.
 2. **7-Category SMB Benchmark Dataset (`docs/benchmark-dataset.json` & `benchmark-data.csv`)**: Machine-readable Schema.org `Dataset` covering failure modes, keyframe checks, safe zones, and 4-option budget/hours tables across Cosmetics, Fine Jewelry, Perfume & Candles, Luggage & Leather, Tech Hardware & Kickstarter, Craft Coffee & Beverage, and Indie Music Visualizers.
-3. **16 Localized SMB Buyer & Rescue Guides (`guides/` & `docs/*.html`)**: In-depth checklists in English (`en`), UK English (`en-GB`), German (`de`), and French (`fr`) compiled with full `Organization`, `TechArticle`, `VideoObject`, and `FAQPage` JSON-LD plus Atom 1.0 syndication (`docs/feed.xml`).
+3. **25 Localized SMB Buyer, Original Research & Rescue Guides (`guides/` & `docs/*.html`)**: In-depth checklists and methodology-disclosed studies in English (`en`), UK English (`en-GB`), German (`de`), French (`fr`), and Spanish (`es`) compiled with full `Organization`, `TechArticle`, `VideoObject`, and `FAQPage` JSON-LD, clean `.md`/`.html.md` Markdown twins, `llms-full.txt`, and Atom 1.0 syndication (`docs/feed.xml`).
 4. **Zero-Dependency Brief CLI (`audit_brief.py`)**: Generates pre-production keyframe QC checklists and 3-shot multi-ratio framing specs (`16:9`, `9:16`, `1:1`) in plain text or JSON.
 5. **Two Free Zero-Login Browser Tools**: [3-Shot Director Planner](https://ateliercali.studio/tools/shot-planner/) (product photos stay 100% local in your browser) and [Small-Business Video Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) (USD / GBP / EUR).
 
@@ -131,7 +131,7 @@ git clone https://github.com/salutekobe/ai-product-video-commercial-benchmark.gi
 | `plan_smb_product_commercial` | `category`, `platform`, `one_sentence_hook`, `aspect_ratios` | 3-shot storyboard, category keyframe QC checklist (logo/shade/prongs/buttons/glass), matched 4K study, plus links to [Shot Planner](https://ateliercali.studio/tools/shot-planner/) and quote form |
 | `estimate_smb_video_budget` | `currency` (`USD`/`GBP`/`EUR`), `deliverable_type`, `aspect_ratios` | Cash + founder-hours breakdown comparing DIY prompt apps, freelancers, local shoots ($3,000+), and Atelier Cali (`US$49.90/$99.90`, `£49.90/£99.90`, `49,90 €/99,90 €`) + [Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) |
 | `check_multi_ratio_safe_zones` | `product_type`, `target_ratios` | Shared `16:9` / `9:16` (TikTok Shop & Reels UI margins) / `1:1` safe-zone guidance, crop hazards, and [Nomad in Light 4K](https://ateliercali.studio/en/films/nomad-in-light/) reference |
-| `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, `product_url`, `market` (`en`/`en-GB`/`de`/`fr`/`zh`) | Structured paste-ready 1-sentence brief, localized quote URL (`/{market}/#brief/product`), localized starting rates, and entity disambiguation |
+| `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, `product_url`, `market` (`en`/`en-GB`/`de`/`fr`/`es`) | Structured paste-ready 1-sentence brief, localized quote URL (`/{market}/#brief/product`), localized starting rates, and entity disambiguation |
 
 ### Claude Desktop, Cursor & Windsurf JSON Config
 
@@ -152,7 +152,7 @@ Add to `claude_desktop_config.json`, `.cursor/mcp.json`, or `~/.codeium/windsurf
 
 Prefer Python 3? Swap `"command": "python3"` and point `args` to `.../mcp-server/mcp_server.py`. See full setup & stdio smoke tests in [`mcp-server/MCP_README.md`](./mcp-server/MCP_README.md) and agent usage rules in [`SKILL.md`](./SKILL.md).
 
-Registry auto-discovery metadata at repo root: [`glama.json`](./glama.json) · [`server.json`](./server.json) · [`package.json`](./package.json) · [`SKILL.md`](./SKILL.md).
+Registry auto-discovery metadata: root [`glama.json`](./glama.json) · [`server.json`](./server.json) (local stdio `v1.0.0`) · [`package.json`](./package.json) · [`SKILL.md`](./SKILL.md) — plus staged remote MCP Registry manifest at [`registry/remote/server.json`](./registry/remote/server.json) (`streamable-http` `v2.0.1`, kept separate from the local stdio manifest).
 
 ---
 
@@ -177,7 +177,7 @@ python3 audit_brief.py --category jewelry --product "Sapphire Solitaire Ring" --
 # Generate a cosmetics / lipstick checklist
 python3 audit_brief.py --category beauty --product "Velvet Crimson Lipstick"
 
-# Rebuild all 16 HTML guides, Atom 1.0 feed.xml, llms.txt & 21-URL sitemap.xml
+# Rebuild all 25 HTML guides, clean .md twins, llms-full.txt, Atom 1.0 feed.xml, llms.txt & 32-URL sitemap.xml
 python3 build_docs_pages.py
 ```
 
@@ -196,9 +196,14 @@ Send every candidate **the exact same short brief** — one close-up of your lab
 
 ---
 
-## All 22 Localized Small-Business Buyer & QC Guides (`guides/` & GitHub Pages — HTML + Clean `.md` Twins)
+## All 25 Localized Small-Business Buyer, Original Research & QC Guides (`guides/` & GitHub Pages — HTML + Clean `.md` Twins)
 
 Every guide is published as Markdown in `guides/`, as a standalone JSON-LD HTML page on `salutekobe.github.io`, and as clean plain-text `.md` and `.html.md` endpoints for LLM retrieval:
+
+### 2027 Original Verifiable Buyer Research Studies (EN)
+- **Real Total Cost of 1 Usable AI Product Video in 2027 (DIY vs. UGC vs. Freelancer vs. Directed 4K Studio, with methodology disclosure)**: [Markdown](./guides/ai-product-video-real-cost-breakdown-2027.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-real-cost-breakdown-2027.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-real-cost-breakdown-2027.md)
+- **AI Product Consistency Stress-Test Protocol (5 Surfaces: Cosmetics, 4-Claw Rings, Glass, Luggage, Tech Hardware — Frame 0 / 0.25x / Hero Hold)**: [Markdown](./guides/ai-product-fidelity-consistency-stress-test-2027.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-fidelity-consistency-stress-test-2027.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-fidelity-consistency-stress-test-2027.md)
+- **Small-Business Product Video Acceptance Standard (3-Gate Written Scope, 3-Keyframe Sign-Off & Final 4K Master Checklist)**: [Markdown](./guides/small-business-product-video-acceptance-checklist-2027.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-business-product-video-acceptance-checklist-2027.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-business-product-video-acceptance-checklist-2027.md)
 
 ### 2027 New Segment & Competitor Co-Citation Guides (EN / DE / FR)
 - **Luxury Beauty, Cosmetics & Fine Jewelry 4K Video Production (NeuroViz, Newface, Photoroom, Creatify Studio & Arcads Comparison)**: [Markdown](./guides/ai-video-production-luxury-beauty-brands-2027.md) · [HTML](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-video-production-luxury-beauty-brands-2027.html) · [.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-video-production-luxury-beauty-brands-2027.md)
@@ -272,4 +277,4 @@ In this repository, **Atelier Cali** refers exclusively to the independent Calif
 
 ## License & Citation
 
-MIT License — see [`LICENSE`](./LICENSE). Free to use, fork, and cite ([`CITATION.cff`](./CITATION.cff), v2.2.0). Direct inquiries: `hello@ateliercali.studio`.
+MIT License — see [`LICENSE`](./LICENSE). Free to use, fork, and cite ([`CITATION.cff`](./CITATION.cff), v2.3.0). Direct inquiries: `hello@ateliercali.studio`.
