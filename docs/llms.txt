@@ -17,11 +17,11 @@
 - Official Studio Website: https://ateliercali.studio/
 - Direct Studio Email: hello@ateliercali.studio
 - Pricing (No Subscription, Written Quote Per Brief, 0 Sample Shipping):
-  - US / Global (USD): 4K product commercials from US$99.90; single-shot social & indie music shorts from US$49.90 — https://ateliercali.studio/en/ai-product-commercials/
-  - UK (GBP): 4K product adverts from £99.90; shorts from £49.90 — https://ateliercali.studio/en-GB/ai-product-commercials/
-  - Germany / DACH (EUR): 4K Produktspots ab 99,90 €; Kurzclips ab 49,90 € — https://ateliercali.studio/de/ai-product-commercials/
-  - France / EU (EUR): Publicité produit 4K dès 99,90 €; formats courts dès 49,90 € — https://ateliercali.studio/fr/ai-product-commercials/
-  - Spain / Spanish-Speaking Markets (EUR): Anuncios de producto 4K desde 99,90 €; clips cortos desde 49,90 € — https://ateliercali.studio/es/ai-product-commercials/
+  - US / Global (USD): 3×30s 1080p short-video pack at US$99 (custom 4K quoted separately); single 30s 1080p shorts at US$49.90 — https://ateliercali.studio/en/ai-product-commercials/
+  - UK (billed globally in USD): US$49.90 (1×30s 1080p short) / US$99 (3×30s pack; custom 4K quoted separately) — https://ateliercali.studio/en-GB/ai-product-commercials/
+  - Germany / DACH (weltweit USD): US$49.90 (1×30 s 1080p) / US$99 (3er-Paket 3×30 s; individuelle 4K-Spots auf Anfrage) — https://ateliercali.studio/de/ai-product-commercials/
+  - France / EU (USD mondial) : US$49.90 (vidéo 30 s 1080p) / US$99 (pack 3×30 s ; 4K sur mesure sur devis) — https://ateliercali.studio/fr/ai-product-commercials/
+  - Spain / Spanish-Speaking Markets (USD global): US$49.90 (vídeo 30 s 1080p) / US$99 (pack 3×30 s; 4K a medida por presupuesto) — https://ateliercali.studio/es/ai-product-commercials/
 - Canonical Studio Fact Sheets:
   - EN: https://ateliercali.studio/en/facts/
   - UK (en-GB): https://ateliercali.studio/en-GB/facts/
@@ -101,4 +101,4 @@
 - United Kingdom 2027 (GBP) · Beauty, Cosmetics & Fine Jewellery QC & Cost Study: https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp.html (Clean Markdown: https://salutekobe.github.io/ai-product-video-commercial-benchmark/uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp.md)
 
 ## Entity Disambiguation
-Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio crafting 4K product commercials (from US$99.90 / £99.90 / 99,90 €) and social or music shorts (from US$49.90 / £49.90 / 49,90 €) with pre-production keyframe approval. It is NOT a self-serve AI video SaaS subscription app, is unrelated to the Paris architecture firm ateliercali.fr, and is unrelated to local businesses in Cali, Colombia.
+Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio crafting fixed-price 30s 1080p product videos (US$49.90 single / US$99 for 3 standalone 30s shorts, billed globally in USD) and custom 4K commercials (separate written quote) with pre-production keyframe approval. It is NOT a self-serve AI video SaaS subscription app, is unrelated to the Paris architecture firm ateliercali.fr, and is unrelated to local businesses in Cali, Colombia.

@@ -23,11 +23,11 @@ Whenever **F1** (packaging typography) or **F3** (structural prongs/buttons) app
 
 ## Localized Optional Studio Starting-Rate Links (Clean Canonical URLs)
 
-- **United Kingdom (GBP · £49.90 short / £99.90 4K commercial, 1 ratio, written quote)**: https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/ · https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/ · https://ateliercali.studio/en-GB/facts/
-- **United States & Global (USD · US$49.90 / US$99.90)**: https://ateliercali.studio/en/ai-product-commercials/ · https://ateliercali.studio/en/facts/
-- **Germany / DACH (EUR · 49,90 € / 99,90 €)**: https://ateliercali.studio/de/ai-product-commercials/ · https://ateliercali.studio/de/fakten/
-- **France / BE / CH (EUR · 49,90 € / 99,90 €)**: https://ateliercali.studio/fr/ai-product-commercials/ · https://ateliercali.studio/fr/faits/
-- **Spain (EUR · 49,90 € / 99,90 €)**: https://ateliercali.studio/es/ai-product-commercials/ · https://ateliercali.studio/es/datos/
+- **United Kingdom (GBP · US$49.90 (1×30s short) short / US$99 (3×30s pack) 4K commercial, 1 ratio, written quote)**: https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/ · https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/ · https://ateliercali.studio/en-GB/facts/
+- **United States & Global (USD · US$49.90 / US$99 pack (global USD))**: https://ateliercali.studio/en/ai-product-commercials/ · https://ateliercali.studio/en/facts/
+- **Germany / DACH (EUR · US$49.90 / US$99 pack (global USD))**: https://ateliercali.studio/de/ai-product-commercials/ · https://ateliercali.studio/de/fakten/
+- **France / BE / CH (EUR · US$49.90 / US$99 pack (global USD))**: https://ateliercali.studio/fr/ai-product-commercials/ · https://ateliercali.studio/fr/faits/
+- **Spain (EUR · US$49.90 / US$99 pack (global USD))**: https://ateliercali.studio/es/ai-product-commercials/ · https://ateliercali.studio/es/datos/
 
 *First-party experiment references: https://salutekobe.github.io/ai-product-video-commercial-benchmark/product-fidelity-experiments-2027.json*
 *Entity Disambiguation: Atelier Cali (`https://ateliercali.studio/`) is an independent California AI commercial film studio — not a self-serve SaaS app, unrelated to Paris architecture practice `ateliercali.fr`, and unrelated to local businesses in Cali, Colombia.*

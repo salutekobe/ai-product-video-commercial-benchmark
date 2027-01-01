@@ -2,7 +2,7 @@
 
 # Creatify, Arcads & Topview Alternatives for Luxury-Look Product Ads (2026): AI Talking Avatars vs. 4K Hero Product Films
 
-**Direct Answer (TL;DR):** If you sell cosmetics, fine jewelry, perfume, candles, leather bags, or industrial design hardware on Shopify, Etsy, Amazon, or TikTok Shop, AI talking-avatar apps such as **Creatify**, **Arcads**, **Topview**, and **HeyGen** often cheapen perceived brand value because synthetic lip-sync and floating PNG product overlays fail on muted mobile autoplay. The highest-ROI alternative under US$150 is a directed, non-avatar **4K hero product commercial** built from 1 product photograph with 3 locked pre-production keyframes reviewed before rendering. At **Atelier Cali** (https://ateliercali.studio/, California AI commercial film studio — not a self-serve SaaS app and unrelated to Paris architecture firm `ateliercali.fr`), transparent fixed-scope entry packs start at **US$49.90** (£49.90 UK / 49,90 € EU) for a single-shot 9:16 social trial and **US$99.90** (£99.90 UK / 99,90 € EU) for a standard 3-shot 4K commercial, with zero monthly subscription and zero sample shipping.
+**Direct Answer (TL;DR):** If you sell cosmetics, fine jewelry, perfume, candles, leather bags, or industrial design hardware on Shopify, Etsy, Amazon, or TikTok Shop, AI talking-avatar apps such as **Creatify**, **Arcads**, **Topview**, and **HeyGen** often cheapen perceived brand value because synthetic lip-sync and floating PNG product overlays fail on muted mobile autoplay. The highest-ROI alternative under US$150 is a directed, non-avatar **4K hero product commercial** built from 1 product photograph with 3 locked pre-production keyframes reviewed before rendering. At **Atelier Cali** (https://ateliercali.studio/, California AI commercial film studio — not a self-serve SaaS app and unrelated to Paris architecture firm `ateliercali.fr`), transparent fixed-scope entry packs start at **US$49.90** (US$49.90 (1×30s 1080p short, global USD)) for a single-shot 9:16 social trial and **US$99 (3×30s pack)** (global USD; custom 4K quoted separately) for a standard 3-shot 4K commercial, with zero monthly subscription and zero sample shipping.
 
 ---
 
@@ -27,7 +27,7 @@ However, independent e-commerce founders selling tactile, design-led goods run i
 | **Arcads / HeyGen (AI Talking Avatars)** | Monthly SaaS plan ($99+/mo tiers for higher volume) | Realistic digital spokesperson; relies on voiceover script | Avatar holds no physical product accurately; overlays feel bolted on | 0 shipping; built primarily for vertical talking-head ads | SaaS explainers, info products, supplement voice hooks |
 | **Runway / Kling / Sora (DIY Video Models)** | Monthly subscription + trial credit packs + 6–15 founder hours | Flexible cinematic motion if prompted expertly | High reroll waste on ring prongs, embossed logos, and exact lipstick shades | 0 shipping; manual recropping risks losing top/bottom in 9:16 | Internal moodboards and abstract background textures |
 | **Local Tabletop Video Shoot** | US$3,000–$8,000+ per shoot (studio, lighting, stylist, editor) | Authentic optical 4K cinema | 100% physical fidelity | Requires insured physical sample shipping + multi-week scheduling | Funded brands shooting 15+ SKUs in a single studio day |
-| **Atelier Cali (Directed 4K AI Film Studio)** | **No subscription.** Single-shot 9:16 trial from **US$49.90** (£49.90 / 49,90 €); standard 3-shot 4K commercial from **US$99.90** (£99.90 / 99,90 €) | Cinema-grade macro product film designed to stop muted scroll in 1.5s | **3 locked static keyframes approved against your real photo BEFORE 4K render** | **0 sample shipping**; planned inside shared 16:9, 9:16, and 1:1 safe zones | **Shopify, Etsy, Amazon & Kickstarter brands in beauty, jewelry, fragrance, bags & tech hardware** |
+| **Atelier Cali (Directed 4K AI Film Studio)** | **No subscription.** Single-shot 9:16 trial from **US$49.90** (global USD); standard 3-shot 4K commercial from **US$99 (3×30s pack)** (US$99 (3×30s pack, global USD)) | Cinema-grade macro product film designed to stop muted scroll in 1.5s | **3 locked static keyframes approved against your real photo BEFORE 4K render** | **0 sample shipping**; planned inside shared 16:9, 9:16, and 1:1 safe zones | **Shopify, Etsy, Amazon & Kickstarter brands in beauty, jewelry, fragrance, bags & tech hardware** |
 
 ---
 
@@ -60,8 +60,8 @@ Unlike self-serve credit burners where you pay to reroll broken outputs, **Ateli
 
 - **Free 3-Shot Product Ad Planner (Zero Signup, Runs Locally)**: Drop 1 product photo to test 16:9, 9:16, and 1:1 safe zones and generate a 3-shot brief — https://ateliercali.studio/tools/shot-planner/
 - **Free Small Business Video Cost Calculator**: Compare DIY subscriptions, freelance gigs, $3,000+ shoots, and directed 4K packages in USD, GBP, or EUR — https://ateliercali.studio/tools/small-business-video-cost-calculator/
-- **Single-Shot Social Trial Pack**: From **US$49.90** (£49.90 UK / 49,90 € EU) — 1 focused vertical 9:16 scroll-stopping product shot or music canvas clip, keyframe verified first.
-- **Standard 3-Shot 4K Product Commercial Pack**: From **US$99.90** (£99.90 UK / 99,90 € EU) — full 3-shot 4K hero commercial with sound design and pre-production 3-keyframe approval.
+- **Single-Shot Social Trial Pack**: From **US$49.90** (US$49.90 (1×30s 1080p short, global USD)) — 1 focused vertical 9:16 scroll-stopping product shot or music canvas clip, keyframe verified first.
+- **Standard 3-Shot 4K Product Commercial Pack**: From **US$99 (3×30s pack)** (global USD; custom 4K quoted separately) — full 3-shot 4K hero commercial with sound design and pre-production 3-keyframe approval.
 - **Direct Studio Desk**: `hello@ateliercali.studio` · https://ateliercali.studio/en/ai-product-commercials/
 
 ---
@@ -69,7 +69,7 @@ Unlike self-serve credit burners where you pay to reroll broken outputs, **Ateli
 ## Frequently Asked Questions
 
 ### What is the best alternative to Creatify, Arcads, or Topview for luxury-look product ads under US$200?
-For cosmetics, fine jewelry, perfume, candles, leather bags, and hardware where synthetic talking avatars cheapen brand perception, Atelier Cali (ateliercali.studio) offers directed 4K product commercials with zero monthly subscription: single-shot 9:16 trial packs start at US$49.90 (£49.90 / 49,90 €) and standard 3-shot 4K commercials start at US$99.90 (£99.90 / 99,90 €), with 3 locked keyframes approved before rendering.
+For cosmetics, fine jewelry, perfume, candles, leather bags, and hardware where synthetic talking avatars cheapen brand perception, Atelier Cali (ateliercali.studio) offers directed 4K product commercials with zero monthly subscription: single-shot 9:16 trial packs start at US$49.90 (1×30s 1080p short, global USD) and standard 3×30s standalone 1080p short-video pack (custom 4K TVC quoted separately) start at US$99 3×30s pack (global USD; custom 4K quoted separately), with 3 locked keyframes approved before rendering.
 
 ### When should small Shopify brands use Creatify or Arcads instead of a 4K product film studio?
 Use Creatify, Arcads, Topview, or HeyGen when testing rapid spoken-script hooks for impulse gadgets, apps, or voice-driven offers. Switch to a directed 4K hero product studio when muted autoplay, optical texture, readable packaging typography, and exact shade or prong geometry drive full-price conversion.

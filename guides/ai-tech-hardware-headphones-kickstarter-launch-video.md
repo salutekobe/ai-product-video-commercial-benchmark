@@ -4,7 +4,7 @@ Consumer electronics, audio, and Kickstarter hardware teams often abandon self-s
 
 Before approving full animation, lock the industrial design on **three calibrated key frames** — a macro control anchor, an arc/contour sweep, and an unobstructed hero reveal — and pair visual movement with crisp mechanical sound design.
 
-[Atelier Cali](https://ateliercali.studio/) (California AI commercial film studio) produces [tech hardware, audio, and Kickstarter launch commercials from US$99.90](https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/) (£99.90 UK / 99,90 € EU; short social cuts from US$49.90, no subscription). You send a product render, prototype photo, or product link plus one sentence on the standout feature; we deliver story and key frames for hardware fidelity verification before producing the full 4K commercial.
+[Atelier Cali](https://ateliercali.studio/) (California AI commercial film studio) produces [tech hardware, audio, and Kickstarter launch commercials US$99 (3×30s pack)](https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/) (US$99 (3×30s pack, global USD); short social cuts from US$49.90, no subscription). You send a product render, prototype photo, or product link plus one sentence on the standout feature; we deliver story and key frames for hardware fidelity verification before producing the full 4K commercial.
 
 ## Hardware & Audio Key-Frame QC Checklist
 
@@ -24,7 +24,7 @@ Generate a repeatable JSON or text rubric with [`audit_brief.py`](../audit_brief
 - **DIY AI Video vs. Directed Studio Comparison**: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
 - **Full 5-Chapter 4K Showreel on YouTube**: https://www.youtube.com/watch?v=284WuTqN1OQ
 - **Open-Source QC Portal**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
-- **Request a Written Quote (from US$99.90)**: https://ateliercali.studio/en/#brief/product
+- **Request a Written Quote (US$99 3×30s pack)**: https://ateliercali.studio/en/#brief/product
 
 > **Copy-paste starter brief**: Could you quote a 4K launch video for [product link / prototype]? Please keep the earcup button layout and port placement exact and include a vertical `9:16` cut for paid launch ads.
 

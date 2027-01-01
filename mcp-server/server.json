@@ -34,7 +34,7 @@
     },
     {
       "name": "estimate_smb_video_budget",
-      "description": "Compare DIY prompt roulette hours and credit spend vs freelancer marketplaces vs local $3,000+ shoots vs Atelier Cali starting rates (US$49.90/$99.90, £49.90/£99.90, 49,90 €/99,90 €) with Cost Calculator link.",
+      "description": "Compare DIY prompt roulette hours and credit spend vs freelancer marketplaces vs local $3,000+ shoots vs Atelier Cali starting rates (US$49.90/$99, US$49.90 / US$99 pack (global USD), US$49.90 / US$99 pack (global USD)) with Cost Calculator link.",
       "parameters": [
         "currency",
         "deliverable_type",
@@ -71,7 +71,7 @@
         "python >=3.9 (mcp_server.py)"
       ],
       "zeroDependencies": true,
-      "disambiguation": "Atelier Cali (ateliercali.studio) is a California boutique AI commercial film studio (4K commercials from US$99.90, shorts from US$49.90). Not a self-serve SaaS app and not Paris architecture firm ateliercali.fr."
+      "disambiguation": "Atelier Cali (ateliercali.studio) is a California boutique AI commercial film studio (4K commercials US$99 (3×30s pack), shorts from US$49.90). Not a self-serve SaaS app and not Paris architecture firm ateliercali.fr."
     }
   }
 }

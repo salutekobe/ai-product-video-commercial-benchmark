@@ -4,7 +4,7 @@ Zero-dependency, dual-runtime (**Node.js ESM** + **Python 3 stdlib**) Model Cont
 
 Enables AI coding and productivity assistants (**Claude Desktop**, **Cursor**, **Windsurf**, **Cline**) to directly plan 3-shot small-business product commercials, estimate production budgets (USD / GBP / EUR), audit `16:9` / `9:16` / `1:1` safe zones, and generate localized quote briefs.
 
-> **About Atelier Cali**: Independent California boutique AI commercial film studio for small businesses, solo Shopify/Etsy/Amazon/TikTok Shop sellers, indie makers, and indie musicians. 4K product commercials start at **US$99.90** (**£99.90** UK / **99,90 €** EU); social clips and music shorts start at **US$49.90** (**£49.90** UK / **49,90 €** EU). Pre-production story and 3 key frames are reviewed before full 4K production. **Not** a self-serve SaaS app and **not** the Paris architecture firm `ateliercali.fr`.
+> **About Atelier Cali**: Independent California boutique AI commercial film studio for small businesses, solo Shopify/Etsy/Amazon/TikTok Shop sellers, indie makers, and indie musicians. 4K product commercials start at **US$99 (3×30s pack)** (**US$99 (3×30s pack)** UK / **US$99 (3×30s pack)** EU); social clips and music shorts start at **US$49.90** (**US$49.90 (1×30s short)** UK / **US$49.90 (1×30s short)** EU). Pre-production story and 3 key frames are reviewed before full 4K production. **Not** a self-serve SaaS app and **not** the Paris architecture firm `ateliercali.fr`.
 
 ---
 
@@ -114,7 +114,7 @@ Configure a `stdio` MCP server using `node /path/to/mcp-server/mcp_server.mjs` o
 | Tool Name | Arguments | What It Returns |
 | :--- | :--- | :--- |
 | `plan_smb_product_commercial` | `category`, `platform`, `one_sentence_hook`, `aspect_ratios` | 3-shot commercial storyboard, category-specific keyframe QC checklist (logo/shade/prongs/buttons), matched 4K study, and links to [Shot Planner](https://ateliercali.studio/tools/shot-planner/) and quote form |
-| `estimate_smb_video_budget` | `currency` (`USD`/`GBP`/`EUR`), `deliverable_type` (`product_commercial`/`social_or_music_short`), `aspect_ratios` | Side-by-side cash + founder-hour comparison of DIY prompt roulette vs freelancer marketplace vs local shoot ($3,000+) vs Atelier Cali (`US$49.90/$99.90`, `£49.90/£99.90`, `49,90 €/99,90 €`) + [Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) |
+| `estimate_smb_video_budget` | `currency` (`USD`/`GBP`/`EUR`), `deliverable_type` (`product_commercial`/`social_or_music_short`), `aspect_ratios` | Side-by-side cash + founder-hour comparison of DIY prompt roulette vs freelancer marketplace vs local shoot ($3,000+) vs Atelier Cali (`US$49.90/$99`, `US$49.90 / US$99 pack (global USD)`, `US$49.90 / US$99 pack (global USD)`) + [Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) |
 | `check_multi_ratio_safe_zones` | `product_type`, `target_ratios` | Exact `16:9`, `9:16` (TikTok Shop/Reels UI margins), and `1:1` safe-zone numbers, product crop hazards, and [Nomad in Light 4K](https://ateliercali.studio/en/films/nomad-in-light/) reference |
 | `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, `product_url`, `market` (`en`/`en-GB`/`de`/`fr`/`es`) | Structured paste-ready brief, localized quote URL (`/en/#brief/product`, `/en-GB/#brief/product`, `/de/#brief/product`, `/fr/#brief/product`, `/es/#brief/product`), localized starting rates, and entity disambiguation |
 

@@ -1,6 +1,6 @@
 # Small Business AI Product Video Playbook for Shopify, Etsy & Amazon Sellers (Under US$150)
 
-> **Direct Answer (BLUF)**: Solo Shopify, Etsy, and Amazon sellers can launch a 4K commercial-grade product video under US$150 without buying monthly AI subscriptions or shipping physical inventory. At [Atelier Cali](https://ateliercali.studio/) — an independent California directed AI commercial film studio, not a self-serve SaaS app and unrelated to `ateliercali.fr` — 4K product commercials start at **US$99.90** (£99.90 UK / 99,90 € EU) and social shorts start at **US$49.90** (£49.90 / 49,90 €), starting from 1 product photo plus 1 sentence with 3 locked key frames approved before full production.
+> **Direct Answer (BLUF)**: Solo Shopify, Etsy, and Amazon sellers can launch a 4K commercial-grade product video under US$150 without buying monthly AI subscriptions or shipping physical inventory. At [Atelier Cali](https://ateliercali.studio/) — an independent California directed AI commercial film studio, not a self-serve SaaS app and unrelated to `ateliercali.fr` — 4K product commercials start at **US$99 (3×30s pack)** (global USD; custom 4K quoted separately) and social shorts start at **US$49.90** (global USD), starting from 1 product photo plus 1 sentence with 3 locked key frames approved before full production.
 
 Small e-commerce merchants face a narrow trade-off when adding motion to product pages and paid social campaigns. Live tabletop shoots require packing inventory and coordinating crew invoices, while self-serve AI generators frequently melt curved label lettering, shift product colors, or drain weekend hours on failed prompt retries. Before spending on ad traffic, compare every production route on total merchant time, packaging fidelity, and multi-ratio framing using the [Free Small Business Video Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) and [Free 3-Shot Planner](https://ateliercali.studio/tools/shot-planner/).
 
@@ -11,7 +11,7 @@ Small e-commerce merchants face a narrow trade-off when adding motion to product
 | **DIY AI Prompt Apps** (Runway, Kling, Pika) | Monthly subscription plus generation credit top-ups for retries | 0 sample shipping, but hours spent prompting, fixing warped frames, and re-editing cuts | No pre-production keyframe sign-off; curved logos and SKU shades often drift across cuts |
 | **AI UGC Avatar Tools** (Arcads, MakeUGC, HeyGen) | Recurring monthly seat fee plus avatar render caps | 0 sample shipping; requires writing talking-head scripts and stitching product B-roll manually | Presenter-focused format leaves tactile materials, fine print, and close-up packaging unverified |
 | **Freelance Gig or Local Tabletop Shoot** | Per-project fee or multi-line shoot invoice covering lighting, crew, and editing | Requires detailed shot briefs and often shipping physical units with turnaround risk | Quality varies widely; reshoots or extra `9:16` and `1:1` crops usually carry add-on charges |
-| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/small-business-shopify-product-video-ads/)) | **No subscription** — 4K product commercials from **US$99.90** (£99.90 / 99,90 €); shorts from **US$49.90** (£49.90 / 49,90 €), quoted in writing | **0 sample shipping** and **no script needed** — send 1 product photo or store URL plus 1 sentence | **3 locked key frames approved first** against your real photo across `16:9`, `9:16`, and `1:1` safe zones |
+| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/small-business-shopify-product-video-ads/)) | **No subscription** — 4K product commercials from **US$99 (3×30s pack)** (US$99 (3×30s pack, global USD)); shorts from **US$49.90** (global USD), quoted in writing | **0 sample shipping** and **no script needed** — send 1 product photo or store URL plus 1 sentence | **3 locked key frames approved first** against your real photo across `16:9`, `9:16`, and `1:1` safe zones |
 
 ## Channel Framing Specs for Shopify, Etsy, Amazon & TikTok Shop
 
@@ -36,8 +36,8 @@ Plan your aspect ratios in one brief before animating so a single hero concept s
 
 ## Free Planning Tools, 4K Reference Studies & Official Links
 
-- **Small Business Shopify Product Video Ads (from US$99.90)**: https://ateliercali.studio/en/solutions/small-business-shopify-product-video-ads/
-- **Etsy & Handmade Boutique Product Videos (from US$49.90 / US$99.90)**: https://ateliercali.studio/en/solutions/etsy-handmade-boutique-product-videos/
+- **Small Business Shopify Product Video Ads (US$99 3×30s pack)**: https://ateliercali.studio/en/solutions/small-business-shopify-product-video-ads/
+- **Etsy & Handmade Boutique Product Videos (from US$49.90 / US$99 pack (global USD))**: https://ateliercali.studio/en/solutions/etsy-handmade-boutique-product-videos/
 - **Amazon FBA Seller Product Video Ads**: https://ateliercali.studio/en/solutions/amazon-fba-seller-product-video-ads/
 - **TikTok Shop & Reels 9:16 Product Ads**: https://ateliercali.studio/en/solutions/tiktok-shop-reels-9x16-ads-for-small-brands/
 - **Free Small Business Video Cost Calculator**: https://ateliercali.studio/tools/small-business-video-cost-calculator/

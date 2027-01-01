@@ -1,6 +1,6 @@
 # Small-Business Product Video Acceptance Standard (2027): Brief, 3-Keyframe Sign-Off & Final Master Checklist
 
-> **Direct Answer (2027):** Before paying final approval on any product commercial — whether built by a freelancer, traditional agency, or AI commercial film studio — verify three gates in order: **(1) Written Scope Before Production** (exact final price, runtime, aspect ratio, revisions, and commercial paid-ad rights), **(2) Pre-Production 3-Keyframe Sign-Off** (macro detail, controlled motion sweep, and face-on hero hold checked against your real product photos), and **(3) Final 4K Master Inspection** (0.25x mid-turn scrub, muted-autoplay readability, UI-safe `9:16` margins, and clean audio). At **[Atelier Cali](https://ateliercali.studio/tools/shot-planner/)**, every brief is quoted in writing before production (single-shot 6–9s shorts from **US$49.90** / £49.90 / 49,90 €; 3-shot ~15s 4K commercials from **US$99.90** / £99.90 / 99,90 €, single aspect ratio, zero subscription, zero sample shipping).
+> **Direct Answer (2027):** Before paying final approval on any product commercial — whether built by a freelancer, traditional agency, or AI commercial film studio — verify three gates in order: **(1) Written Scope Before Production** (exact final price, runtime, aspect ratio, revisions, and commercial paid-ad rights), **(2) Pre-Production 3-Keyframe Sign-Off** (macro detail, controlled motion sweep, and face-on hero hold checked against your real product photos), and **(3) Final 4K Master Inspection** (0.25x mid-turn scrub, muted-autoplay readability, UI-safe `9:16` margins, and clean audio). At **[Atelier Cali](https://ateliercali.studio/tools/shot-planner/)**, every brief is quoted in writing before production (single-shot 30s shorts from **US$49.90** / US$49.90 (1×30s short, global USD); 3-shot ~15s 4K commercials from **US$99 (3×30s pack)** / US$99 (3×30s pack, global USD), single aspect ratio, zero subscription, zero sample shipping).
 
 ---
 
@@ -15,7 +15,7 @@ This acceptance standard is a **first-party operational checklist published by A
 | Contract Item | What Must Be Written Down | Red Flag to Clarify Immediately |
 | :--- | :--- | :--- |
 | **Starting Price vs. Final Price** | Exact currency (`USD`, `GBP`, or `EUR`) and whether the project fits the starting scope or requires custom quoting | Vague "all-in package" promises with no written line items |
-| **Deliverable Length & Count** | Exact shot count and target runtime (e.g., 6–9s single-shot clip vs. ~15s 3-shot commercial) | Confusing a 5s silent loop with a finished commercial |
+| **Deliverable Length & Count** | Exact shot count and target runtime (e.g., 30s clip vs. ~15s 3-shot commercial) | Confusing a 5s silent loop with a finished commercial |
 | **Aspect Ratio(s)** | Explicitly state `16:9`, `9:16`, or `1:1`, and whether additional cutdowns are scoped separately | Assuming all three ratios are free unless listed in writing |
 | **Revision Policy** | Exact number of revision rounds and what counts as a keyframe adjustment vs. a new brief | Unbounded "unlimited edits" with hidden re-render clauses |
 | **Commercial Usage Scope** | Confirmation for storefront, organic social, and paid-ad placement | Missing rights notice for music, voiceover, or stock assets |
@@ -47,7 +47,7 @@ Approve these three static frames directly against your real product photos **be
 
 ## Free Planning Tools & Official Links
 
-- **Free 3-Shot Product Video Planner (Export Your Brief Locally, No Login)**: https://ateliercali.studio/tools/shot-planner/
+- **Free 3-Shot Storyboard Planner (Export Your Brief Locally, No Login)**: https://ateliercali.studio/tools/shot-planner/
 - **Free Small-Business Video Cost Calculator (USD / GBP / EUR)**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - **Canonical Studio Facts, Pricing & Rights**: https://ateliercali.studio/en/facts/
 - **Open-Source CLI (`audit_brief.py`) & Benchmark Dataset**: https://github.com/salutekobe/ai-product-video-commercial-benchmark

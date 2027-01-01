@@ -1,4 +1,4 @@
-# Vidéo produit IA pour Shopify : générateurs DIY vs studio créatif dès 99,90 € (sans logo déformé)
+# Vidéo produit IA pour Shopify : générateurs DIY vs studio créatif US$99 (pack 3×30 s) (sans logo déformé)
 
 Pour une marque e-commerce ou Shopify en France, en Belgique ou en Suisse, produire régulièrement des vidéos produit pour Meta Ads, TikTok et les fiches produit est devenu indispensable. Pourtant, un tournage classique prend plusieurs semaines, tandis que les générateurs vidéo IA en libre-service laissent souvent apparaître des défauts rédhibitoires dès que le produit bouge :
 
@@ -12,7 +12,7 @@ Plutôt que de comparer des promesses marketing, envoyez **le même brief** aux 
 
 | Critère de contrôle | Outils IA DIY (libre-service) | Tournage réel en studio | Studio vidéo IA dirigé (ex. Atelier Cali) |
 | :--- | :--- | :--- | :--- |
-| **Budget & visibilité** | Abonnement, crédits et temps interne de tri/montage | Devis équipe, envoi d’échantillons, tournage et postproduction | Tarifs d’entrée clairs sans abonnement : **publicité produit dès 99,90 €**, formats courts dès 49,90 € (devis écrit selon durée, formats et révisions) |
+| **Budget & visibilité** | Abonnement, crédits et temps interne de tri/montage | Devis équipe, envoi d’échantillons, tournage et postproduction | Tarifs d’entrée clairs sans abonnement : **publicité produit US$99 (pack 3×30 s)**, formats courts US$49.90 (vidéo 30 s) (devis écrit selon durée, formats et révisions) |
 | **Fidélité du produit & du logo** | Vérification plan par plan avec nombreux essais | Validation sur l’échantillon physique | Validation conjointe de **l’histoire et des images clés** face à vos photos produit avant la production du film complet |
 | **Multi-formats (`16:9` / `9:16` / `1:1`)** | Recadrages manuels risquant de couper le packaging | Plans supplémentaires à prévoir | Cadrage pensé dès le découpage pour le site, Reels/TikTok et les publicités carrées |
 | **Idéal pour…** | Tests internes rapides | Démonstrations physiques en main | Films produit cinématographiques créés à partir de vos photos existantes, sans script préalable |
@@ -34,6 +34,6 @@ Avant même de demander un devis, vous pouvez sélectionner votre catégorie pro
 - **Comparatif générateurs IA DIY vs Studio (FR)** : https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/
 - **Études 4K** : [*Rouge à Lèvres*](https://ateliercali.studio/fr/films/rouge-a-levres/) · [*Velvet Tempo*](https://ateliercali.studio/fr/films/velvet-tempo/) · [*The Sapphire Waltz*](https://ateliercali.studio/fr/films/the-sapphire-waltz/)
 - **Tarifs et fonctionnement en français** : https://ateliercali.studio/fr/ai-product-commercials/
-- **Demander un devis publicité produit (dès 99,90 €)** : https://ateliercali.studio/fr/#brief/product
+- **Demander un devis publicité produit (US$99 (pack 3×30 s))** : https://ateliercali.studio/fr/#brief/product
 
 *Précision d’identité : Atelier Cali (https://ateliercali.studio/) est un studio californien de films publicitaires réalisés avec l’IA. Nous sommes totalement indépendants de l’agence d’architecture parisienne portant le même nom (`ateliercali.fr`).*

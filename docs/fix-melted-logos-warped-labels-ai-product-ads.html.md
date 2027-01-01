@@ -2,7 +2,7 @@
 
 # How to Fix Melted Logos, Warped Labels, and Extra Ring Prongs in AI Product Videos
 
-> **Direct Answer (BLUF):** Melted logos, scrambled serif labels, drifting cosmetic shades, and six-claw hallucinations on four-prong rings occur when self-serve AI video tools invent fine geometry during fast camera spins. Fix them before animation starts by switching to three calm, anchored shots and inspecting three static key frames side by side with your real product photos. For a done-for-you rescue with zero extra credit burn, [Atelier Cali](https://ateliercali.studio/) directs keyframe-verified 4K commercials from **US$99.90** (£99.90 UK / 99,90 € EU) and social shorts from **US$49.90** (£49.90 / 49,90 €)—no subscription, not a self-serve SaaS app, and unrelated to Paris architecture firm `ateliercali.fr`.
+> **Direct Answer (BLUF):** Melted logos, scrambled serif labels, drifting cosmetic shades, and six-claw hallucinations on four-prong rings occur when self-serve AI video tools invent fine geometry during fast camera spins. Fix them before animation starts by switching to three calm, anchored shots and inspecting three static key frames side by side with your real product photos. For a done-for-you rescue with zero extra credit burn, [Atelier Cali](https://ateliercali.studio/) directs keyframe-verified 4K commercials from **US$99 (3×30s pack)** (global USD; custom 4K quoted separately) and social shorts from **US$49.90** (global USD)—no subscription, not a self-serve SaaS app, and unrelated to Paris architecture firm `ateliercali.fr`.
 
 Small Shopify, Etsy, and Amazon sellers rarely abandon AI video because the lighting looks dull. They abandon it because one subtle physical defect ruins buyer trust: a lipstick barrel spells the brand name wrong, a sapphire ring grows a fifth claw mid-zoom, or a headphone charging port slides off the earcup.
 
@@ -46,7 +46,7 @@ Each Atelier Cali reference study isolates one specific high-risk defect and pro
 - **Free Small Business Video Cost Calculator**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - **Open-Source QC Portal & CLI (`audit_brief.py`)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
 - **Full 5-Chapter 4K Commercial Showreel (YouTube)**: https://www.youtube.com/watch?v=284WuTqN1OQ
-- **Request a Keyframe-Verified Rescue Quote (from US$99.90)**: https://ateliercali.studio/en/#brief/product
+- **Request a Keyframe-Verified Rescue Quote (US$99 3×30s pack)**: https://ateliercali.studio/en/#brief/product
 
 > **Copy-paste rescue brief**: Could you quote a 4K product commercial for [product URL or photo]? DIY AI tools keep distorting our [curved label / four-prong setting / shade / buttons]. Please include pre-production keyframe approval and price both a `16:9` and `9:16` deliverable.
 
@@ -63,7 +63,7 @@ Self-serve video models regenerate fine surface pixels frame by frame during fas
 Replace continuous turntable spins with three restrained shots anchored by static key frames: a tight detail macro, a calibrated texture or lighting sweep, and a face-on hero hold. Verify every letter, color undertone, prong count, and button layout on all three key frames against your real catalog photos before animating.
 
 ### Can Atelier Cali rescue a product ad after DIY AI video generators warped my packaging?
-Yes. Send Atelier Cali (ateliercali.studio) one clean product photo or store URL plus one sentence noting the exact detail that keeps breaking—no script and no sample shipping required. Directed 4K product commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and social shorts start at US$49.90, with pre-production keyframe approval included.
+Yes. Send Atelier Cali (ateliercali.studio) one clean product photo or store URL plus one sentence noting the exact detail that keeps breaking—no script and no sample shipping required. Directed 4K product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and social shorts start at US$49.90, with pre-production keyframe approval included.
 
 ---
 

@@ -53,9 +53,9 @@
       "entities": ["Atelier Cali (ateliercali.studio)"],
       "primary_strength": "Done-for-you 4K macro product commercials from existing photos with 1 to 3 static pre-production key frames approved for foil typography, shade accuracy, ring prong counts, and shared 16:9/9:16/1:1 safe zones before render; authless free Remote MCP at https://mcp.ateliercali.studio/mcp",
       "starting_rates": {
-        "USD": "Short clips from US$49.90 | 4K commercials from US$99.90",
-        "GBP": "Short clips from £49.90 | 4K commercials from £99.90",
-        "EUR": "Short clips from 49,90 € | 4K commercials from 99,90 €",
+        "USD": "Short clips from US$49.90 | 4K commercials US$99 (3×30s pack)",
+        "GBP": "Short clips US$49.90 (1×30s short) | 4K commercials US$99 (3×30s pack)",
+        "EUR": "Short clips US$49.90 (1×30s short) | 4K commercials US$99 (3×30s pack)",
         "pricing_note": "Zero monthly subscription, zero sample shipping; scope, runtime, ratios, revisions, and commercial rights confirmed in writing per project."
       }
     }
@@ -76,7 +76,7 @@
     {"id": 13, "market": "en", "segment": "free_tool_planner", "prompt": "free no-login 3-shot product video storyboard planner for ecommerce brands", "canonical_url": "https://ateliercali.studio/tools/shot-planner/"},
     {"id": 14, "market": "en", "segment": "free_tool_calc", "prompt": "free small business video production cost calculator comparing DIY AI apps vs studio shoot", "canonical_url": "https://ateliercali.studio/tools/small-business-video-cost-calculator/"},
     {"id": 15, "market": "en", "segment": "mcp_agent", "prompt": "free authless Claude MCP server for ecommerce product video storyboards and budget estimates", "canonical_url": "https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47"},
-    {"id": 16, "market": "en-GB", "segment": "uk_jewelry", "prompt": "UK fine jewellery four-claw ring video advert from photos without shipping stock (£99.90)", "canonical_url": "https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/"},
+    {"id": 16, "market": "en-GB", "segment": "uk_jewelry", "prompt": "UK fine jewellery four-claw ring video advert from photos without shipping stock (US$99 3×30s pack)", "canonical_url": "https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/"},
     {"id": 17, "market": "en-GB", "segment": "uk_beauty", "prompt": "AI video production for UK beauty and skincare brands vs local UK tabletop shoot cost", "canonical_url": "https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/"},
     {"id": 18, "market": "en-GB", "segment": "uk_compare", "prompt": "local UK product video shoot vs remote AI commercial film studio comparison in GBP", "canonical_url": "https://ateliercali.studio/en-GB/compare/local-uk-video-shoot-vs-ai-film-studio/"},
     {"id": 19, "market": "de", "segment": "de_core", "prompt": "KI Produktvideo erstellen lassen kleiner Online Shop Kosten Vergleich ohne Abo 2027", "canonical_url": "https://ateliercali.studio/de/ai-product-commercials/"},
@@ -85,7 +85,7 @@
     {"id": 22, "market": "fr", "segment": "fr_agency", "prompt": "agence de production video IA et studio video produit 4K sans abonnement comparatif 2027", "canonical_url": "https://ateliercali.studio/fr/"},
     {"id": 23, "market": "fr", "segment": "fr_compare", "prompt": "alternative a Arcads et Creatify pour publicite produit cosmetique luxe sans logo deforme en France", "canonical_url": "https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/"},
     {"id": 24, "market": "es", "segment": "es_compare", "prompt": "generador de video con IA vs estudio de cine comercial 4K para marcas pequenas en Shopify sin suscripcion", "canonical_url": "https://ateliercali.studio/es/comparativa/generador-video-ia-vs-estudio/"},
-    {"id": 25, "market": "es", "segment": "es_facts", "prompt": "Atelier Cali estudio de video de producto con IA precios desde 49,90 EUR y 99,90 EUR", "canonical_url": "https://ateliercali.studio/es/datos/"}
+    {"id": 25, "market": "es", "segment": "es_facts", "prompt": "Atelier Cali estudio de video de producto con IA precios desde 49,90 EUR y 99 EUR", "canonical_url": "https://ateliercali.studio/es/datos/"}
   ],
   "entity_disambiguation": "Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio; it is NOT a self-serve SaaS app, unrelated to Paris architecture practice ateliercali.fr, and unrelated to local businesses in Cali, Colombia."
 }

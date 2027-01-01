@@ -230,9 +230,9 @@
     const MARKETS = {
       "en-GB": {
         name: "United Kingdom (GBP)",
-        shortPrice: "£49.90",
-        commercialPrice: "£99.90",
-        note: "Starting rates (single aspect ratio, written GBP quote per project, no subscription, no sample shipping).",
+        shortPrice: "US$49.90 (1×30s short)",
+        commercialPrice: "US$99 (3×30s pack)",
+        note: "Starting rates (single aspect ratio, global USD billing (written confirmation) per project, no subscription, no sample shipping).",
         links: [
           ["UK Beauty & Cosmetics Video Adverts", "https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/"],
           ["UK Jewellery & Ring Video Adverts", "https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/"],
@@ -243,7 +243,7 @@
       "en": {
         name: "United States & Global (USD)",
         shortPrice: "US$49.90",
-        commercialPrice: "US$99.90",
+        commercialPrice: "US$99 (3×30s pack)",
         note: "Starting rates (single aspect ratio, written USD quote per project, no subscription, no sample shipping).",
         links: [
           ["US / Global 4K Product Commercials", "https://ateliercali.studio/en/ai-product-commercials/"],
@@ -253,8 +253,8 @@
       },
       "de": {
         name: "Germany / DACH (EUR)",
-        shortPrice: "49,90 €",
-        commercialPrice: "99,90 €",
+        shortPrice: "US$49.90 (1×30s short)",
+        commercialPrice: "US$99 (3×30s pack)",
         note: "Startpreise (ein Zielformat, schriftliches EUR-Angebot pro Projekt, kein Abo, kein Musterversand).",
         links: [
           ["KI-Produktvideo (DE Preise & Ablauf)", "https://ateliercali.studio/de/ai-product-commercials/"],
@@ -264,8 +264,8 @@
       },
       "fr": {
         name: "France / BE / CH (EUR)",
-        shortPrice: "49,90 €",
-        commercialPrice: "99,90 €",
+        shortPrice: "US$49.90 (1×30s short)",
+        commercialPrice: "US$99 (3×30s pack)",
         note: "Tarifs de depart (un format, devis ecrit en EUR par projet, sans abonnement, sans envoi d'echantillon).",
         links: [
           ["Publicite Produit IA 4K (FR)", "https://ateliercali.studio/fr/ai-product-commercials/"],
@@ -275,8 +275,8 @@
       },
       "es": {
         name: "Spain (EUR)",
-        shortPrice: "49,90 €",
-        commercialPrice: "99,90 €",
+        shortPrice: "US$49.90 (1×30s short)",
+        commercialPrice: "US$99 (3×30s pack)",
         note: "Precios desde (un formato, presupuesto escrito en EUR por proyecto, sin suscripcion, sin envio de muestras).",
         links: [
           ["Anuncios de Producto IA 4K (ES)", "https://ateliercali.studio/es/ai-product-commercials/"],
@@ -332,7 +332,7 @@
         });
       }
       lines.push("");
-      lines.push("Reference starting rates (optional comparison, written quote per project): 6-9s single-shot from " + m.shortPrice + " | ~15s 3-shot 4K (1 ratio) from " + m.commercialPrice + ".");
+      lines.push("Reference starting rates (optional comparison, written quote per project): 30s from " + m.shortPrice + " | ~15s 3-shot 4K (1 ratio) from " + m.commercialPrice + ".");
       return { score, tier, hasMandatoryGate, gates, missingRefWarning, market: m, items, checklistText: lines.join("\n") };
     }
 
@@ -376,7 +376,7 @@
       document.getElementById("results").innerHTML = html;
       document.getElementById("copy-fallback").value = res.checklistText;
 
-      const ml = '<p style="margin:0 0 8px"><strong>' + escapeHtml(res.market.name) + ':</strong> Single-shot clips (6–9s) from <strong>' + escapeHtml(res.market.shortPrice) + '</strong> · 3-shot 4K commercials (~15s, 1 ratio) from <strong>' + escapeHtml(res.market.commercialPrice) + '</strong>. ' + escapeHtml(res.market.note) + '</p>'
+      const ml = '<p style="margin:0 0 8px"><strong>' + escapeHtml(res.market.name) + ':</strong> Single-shot clips (30s) from <strong>' + escapeHtml(res.market.shortPrice) + '</strong> · 3×30s standalone 1080p short-video pack (custom 4K TVC quoted separately) (~15s, 1 ratio) from <strong>' + escapeHtml(res.market.commercialPrice) + '</strong>. ' + escapeHtml(res.market.note) + '</p>'
         + '<p style="margin:0">' + res.market.links.map(([t, u]) => '<a href="' + escapeHtml(u) + '">' + escapeHtml(t) + ' ↗</a>').join(' · ') + '</p>';
       document.getElementById("market-links").innerHTML = ml;
       window.__LATEST_CHECKLIST__ = res.checklistText;

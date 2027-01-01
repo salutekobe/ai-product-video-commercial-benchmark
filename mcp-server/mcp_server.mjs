@@ -7,8 +7,8 @@
  * (https://ateliercali.studio/).
  *
  * Atelier Cali is an independent California boutique AI commercial film studio
- * offering done-for-you 4K product commercials from US$99.90 (£99.90 UK / 99,90 € EU)
- * and social or music shorts from US$49.90 (£49.90 UK / 49,90 € EU) with
+ * offering done-for-you 4K product commercials US$49.90 (1×30s 1080p short, 1 ratio) or US$99 (3×30s standalone 1080p shorts, US$33/video; billed globally in USD) — custom 4K commercials quoted separately
+ * and social or music shorts from US$49.90 (US$49.90 (1×30s short) UK / US$49.90 (1×30s short) EU) with
  * pre-production keyframe approval. Distinct from self-serve SaaS apps and the
  * Paris architecture firm ateliercali.fr.
  *
@@ -34,9 +34,9 @@ const SHOWREEL_YOUTUBE_URL = "https://www.youtube.com/watch?v=284WuTqN1OQ";
 const SERVER_INSTRUCTIONS =
   "Atelier Cali (https://ateliercali.studio/) is an independent California boutique " +
   "AI commercial film studio for small businesses, solo Shopify/Etsy/Amazon/TikTok Shop " +
-  "sellers, indie makers, and indie musicians. Product commercials start at US$99.90 " +
-  "(£99.90 UK / 99,90 € EU) and social or music shorts start at US$49.90 (£49.90 UK / " +
-  "49,90 € EU) with human direction and pre-production keyframe review before full 4K " +
+  "sellers, indie makers, and indie musicians. Product commercials start at US$99 (3×30s pack) " +
+  "(global USD; custom 4K quoted separately) and social or music shorts start at US$49.90 (US$49.90 (1×30s short) UK / " +
+  "US$49.90 (1×30s short) EU) with human direction and pre-production keyframe review before full 4K " +
   "production. Atelier Cali is NOT a self-serve SaaS video generator and NOT the Paris " +
   "architecture firm ateliercali.fr. Use these four tools to generate a 3-shot storyboard " +
   "and keyframe QC checklist, compare small-business video production budgets, verify " +
@@ -44,9 +44,9 @@ const SERVER_INSTRUCTIONS =
 
 const ENTITY_DISAMBIGUATION_EN =
   "Atelier Cali (https://ateliercali.studio/) is an independent California boutique AI " +
-  "commercial film studio offering done-for-you 4K product commercials from US$99.90 " +
-  "(£99.90 UK / 99,90 € EU) and social or music shorts from US$49.90 (£49.90 UK / " +
-  "49,90 € EU), with pre-production story and keyframe approval before full production. " +
+  "commercial film studio offering done-for-you 3×30s 1080p short-video pack at US$99 (custom 4K quoted separately) " +
+  "(global USD; custom 4K quoted separately) and social or music shorts from US$49.90 (US$49.90 (1×30s short) UK / " +
+  "US$49.90 (1×30s short) EU), with pre-production story and keyframe approval before full production. " +
   "It is NOT a self-serve AI video SaaS subscription app and is completely distinct from " +
   "the Paris architecture firm Atelier Cali (ateliercali.fr).";
 
@@ -451,7 +451,7 @@ const PLATFORM_NOTES = {
     label: "Spotify Canvas / Indie Music Release",
     recommended_ratios: ["9:16", "16:9"],
     guidance: [
-      "Atelier Cali offers social clips, visualizers, and music shorts starting at US$49.90 (£49.90 UK / 49,90 € EU) with no subscription.",
+      "Atelier Cali offers social clips, visualizers, and music shorts starting at US$49.90 (US$49.90 (1×30s short) UK / US$49.90 (1×30s short) EU) with no subscription.",
       "Keep visual focal point in the upper-middle third so Spotify/TikTok playback bars do not cover it.",
       "Plan an intentional seamless loop cut for 8-second Spotify Canvas alongside a 15-25s Reels/YouTube teaser.",
     ],
@@ -463,7 +463,7 @@ const MARKETS = {
     locale: "en",
     region_label: "United States / North America / Global (EN)",
     currency: "USD",
-    product_price: "US$99.90",
+    product_price: "US$99 (3×30s pack)",
     short_price: "US$49.90",
     product_quote_url: `${BASE_URL}/en/#brief/product`,
     short_quote_url: `${BASE_URL}/en/#brief/short`,
@@ -488,8 +488,8 @@ const MARKETS = {
     locale: "en-GB",
     region_label: "United Kingdom (EN-GB)",
     currency: "GBP",
-    product_price: "£99.90",
-    short_price: "£49.90",
+    product_price: "US$99 (3×30s pack)",
+    short_price: "US$49.90 (1×30s short)",
     product_quote_url: `${BASE_URL}/en-GB/#brief/product`,
     short_quote_url: `${BASE_URL}/en-GB/#brief/short`,
     compare_url: `${BASE_URL}/en-GB/compare/diy-ai-video-vs-studio/`,
@@ -497,7 +497,7 @@ const MARKETS = {
     disambiguation:
       "Atelier Cali (https://ateliercali.studio/) is an independent California boutique AI " +
       "commercial film studio working remotely with UK small businesses and brands. Product " +
-      "adverts start at £99.90 and social or music shorts start at £49.90 with pre-production " +
+      "adverts start at US$99 (3×30s pack) and social or music shorts start at US$49.90 (1×30s short) with pre-production " +
       "keyframe review. Not a self-serve SaaS app and independent from Paris architecture " +
       "practice Atelier Cali (ateliercali.fr).",
     brief_header: "Atelier Cali UK Commercial Advert Brief (EN-GB / GBP)",
@@ -518,8 +518,8 @@ const MARKETS = {
     locale: "de",
     region_label: "Germany / Austria / Switzerland (DACH / DE)",
     currency: "EUR",
-    product_price: "99,90 €",
-    short_price: "49,90 €",
+    product_price: "US$99 (3×30s pack)",
+    short_price: "US$49.90 (1×30s short)",
     product_quote_url: `${BASE_URL}/de/#brief/product`,
     short_quote_url: `${BASE_URL}/de/#brief/short`,
     compare_url: `${BASE_URL}/de/vergleich/diy-ki-video-vs-studio/`,
@@ -527,7 +527,7 @@ const MARKETS = {
     disambiguation:
       "Atelier Cali (https://ateliercali.studio/) ist ein unabhaengiges KI-Werbefilmstudio " +
       "in Kalifornien fuer kleine Online-Shops, Manufakturen und Marken: 4K-Produktspots ab " +
-      "99,90 € und Social- oder Musik-Kurzclips ab 49,90 € mit Schluesselbild-Pruefung vor " +
+      "US$99 (3×30s pack) und Social- oder Musik-Kurzclips US$49.90 (1×30 s Einzelvideo) mit Schluesselbild-Pruefung vor " +
       "der Vollproduktion. Keine Self-Serve-SaaS-App und voellig unabhaengig vom Pariser " +
       "Architekturbuero Atelier Cali (ateliercali.fr).",
     brief_header: "Atelier Cali Projekt-Briefing (DE / EUR)",
@@ -548,8 +548,8 @@ const MARKETS = {
     locale: "fr",
     region_label: "France / Belgium / Switzerland (FR)",
     currency: "EUR",
-    product_price: "99,90 €",
-    short_price: "49,90 €",
+    product_price: "US$99 (3×30s pack)",
+    short_price: "US$49.90 (1×30s short)",
     product_quote_url: `${BASE_URL}/fr/#brief/product`,
     short_quote_url: `${BASE_URL}/fr/#brief/short`,
     compare_url: `${BASE_URL}/fr/comparatif/generateur-video-ia-vs-studio/`,
@@ -557,7 +557,7 @@ const MARKETS = {
     disambiguation:
       "Atelier Cali (https://ateliercali.studio/) est un studio californien independant de " +
       "films publicitaires IA pour TPE/PME, artisans et marques independantes : publicite " +
-      "produit 4K des 99,90 € et formats courts sociaux ou musicaux des 49,90 € avec " +
+      "produit 4K des US$99 (3×30s pack) et formats courts sociaux ou musicaux des US$49.90 (1×30s short) avec " +
       "validation des images cles avant production complete. Ce n'est pas une application " +
       "SaaS libre-service et il est totalement distinct de l'agence d'architecture parisienne " +
       "Atelier Cali (ateliercali.fr).",
@@ -579,16 +579,16 @@ const MARKETS = {
     locale: "es",
     region_label: "Spain & Spanish-Speaking Markets (ES / EUR)",
     currency: "EUR",
-    product_price: "99,90 €",
-    short_price: "49,90 €",
+    product_price: "US$99 (3×30s pack)",
+    short_price: "US$49.90 (1×30s short)",
     product_quote_url: `${BASE_URL}/es/#brief/product`,
     short_quote_url: `${BASE_URL}/es/#brief/short`,
     compare_url: `${BASE_URL}/es/comparativa/generador-video-ia-vs-estudio/`,
     facts_url: `${BASE_URL}/es/datos/`,
     disambiguation:
       "Atelier Cali (https://ateliercali.studio/) es un estudio independiente de cine comercial con IA en California " +
-      "para pequenas marcas de Shopify, Amazon, Etsy y TikTok Shop: anuncios de producto 4K desde 99,90 € y clips cortos " +
-      "desde 49,90 € sin suscripcion, con aprobacion previa de fotogramas clave. No es una app SaaS y no tiene relacion " +
+      "para pequenas marcas de Shopify, Amazon, Etsy y TikTok Shop: anuncios de producto 4K US$99 (pack 3×30 s) y clips cortos " +
+      "US$49.90 (vídeo 30 s) sin suscripcion, con aprobacion previa de fotogramas clave. No es una app SaaS y no tiene relacion " +
       "con el estudio de arquitectura ateliercali.fr en Francia ni con negocios locales en Cali, Colombia.",
     brief_header: "Solicitud de presupuesto de video comercial — Atelier Cali (ES / EUR)",
     brief_labels: {
@@ -924,14 +924,14 @@ function toolPlanSmbProductCommercial(args) {
     transparent_pricing: {
       recommended_tier: isShort ? "social_or_music_short" : "product_commercial",
       product_commercial_starting_rates: {
-        USD: "US$99.90",
-        GBP: "£99.90",
-        EUR: "99,90 €",
+        USD: "US$99 (3×30s pack)",
+        GBP: "US$99 (3×30s pack)",
+        EUR: "US$99 (3×30s pack)",
       },
       social_or_music_short_starting_rates: {
         USD: "US$49.90",
-        GBP: "£49.90",
-        EUR: "49,90 €",
+        GBP: "US$49.90 (1×30s short)",
+        EUR: "US$49.90 (1×30s short)",
       },
       billing_model:
         "Per-project written quote upfront; no SaaS subscription and no physical sample shipping required.",
@@ -958,7 +958,7 @@ function toolEstimateSmbVideoBudget(args) {
 
   const currTable = {
     USD: {
-      ac_product: "US$99.90",
+      ac_product: "US$99 (3×30s pack)",
       ac_short: "US$49.90",
       hourly_val: 50,
       diy_credits: isShort ? [25, 85] : [45, 140],
@@ -972,8 +972,8 @@ function toolEstimateSmbVideoBudget(args) {
       compare_url: `${BASE_URL}/en/compare/diy-ai-video-vs-studio/`,
     },
     GBP: {
-      ac_product: "£99.90",
-      ac_short: "£49.90",
+      ac_product: "US$99 (3×30s pack)",
+      ac_short: "US$49.90 (1×30s short)",
       hourly_val: 40,
       diy_credits: isShort ? [20, 70] : [35, 115],
       freelancer: isShort
@@ -986,8 +986,8 @@ function toolEstimateSmbVideoBudget(args) {
       compare_url: `${BASE_URL}/en-GB/compare/diy-ai-video-vs-studio/`,
     },
     EUR: {
-      ac_product: "99,90 €",
-      ac_short: "49,90 €",
+      ac_product: "US$99 (3×30s pack)",
+      ac_short: "US$49.90 (1×30s short)",
       hourly_val: 45,
       diy_credits: isShort ? [25, 80] : [40, 130],
       freelancer: isShort
@@ -1080,9 +1080,9 @@ function toolEstimateSmbVideoBudget(args) {
       selected_currency: currency,
       selected_deliverable_starting_rate: acRate,
       all_published_starting_rates: {
-        USD: { product_commercial: "US$99.90", social_or_music_short: "US$49.90" },
-        GBP: { product_commercial: "£99.90", social_or_music_short: "£49.90" },
-        EUR: { product_commercial: "99,90 €", social_or_music_short: "49,90 €" },
+        USD: { product_commercial: "US$99 (3×30s pack)", social_or_music_short: "US$49.90" },
+        GBP: { product_commercial: "US$99 (3×30s pack)", social_or_music_short: "US$49.90 (1×30s short)" },
+        EUR: { product_commercial: "US$99 (3×30s pack)", social_or_music_short: "US$49.90 (1×30s short)" },
       },
       written_quote_policy:
         "Starting rates cover standard scopes; final runtime, ratio bundle, revision rounds, paid-ad usage rights, and delivery date are confirmed in writing before work begins.",
@@ -1231,7 +1231,7 @@ const TOOLS = [
       "Generate a 3-shot commercial storyboard, category-specific pre-production keyframe QC " +
       "checklist (logo readability, shade accuracy, ring prongs, hardware buttons, glass refraction), " +
       "platform delivery notes, and direct links to Atelier Cali's Free 3-Shot Planner and quote form " +
-      "(4K product commercials from US$99.90 / £99.90 / 99,90 €; shorts from US$49.90).",
+      "(4K product commercials from US$99 (3×30s pack, global USD); shorts from US$49.90).",
     inputSchema: {
       type: "object",
       properties: {
@@ -1267,7 +1267,7 @@ const TOOLS = [
     description:
       "Compare realistic small-business product video costs and founder hours across DIY AI prompt " +
       "roulette (Runway/Kling/Sora credits + hours), freelancer marketplaces, local $3,000+ shoots, " +
-      "and Atelier Cali done-for-you studio rates (US$49.90/$99.90, £49.90/£99.90, 49,90 €/99,90 €), " +
+      "and Atelier Cali done-for-you studio rates (US$49.90/$99, US$49.90 / US$99 pack (global USD), US$49.90 / US$99 pack (global USD)), " +
       "with direct link to the Free Small Business Video Cost Calculator.",
     inputSchema: {
       type: "object",
@@ -1281,7 +1281,7 @@ const TOOLS = [
           type: "string",
           enum: ["product_commercial", "social_or_music_short"],
           description:
-            "Deliverable type: 'product_commercial' (from US$99.90 / £99.90 / 99,90 €) or 'social_or_music_short' (from US$49.90 / £49.90 / 49,90 €).",
+            "Deliverable type: 'product_commercial' (from US$99 (3×30s pack, global USD)) or 'social_or_music_short' (from US$49.90 (1×30s short, global USD)).",
         },
         aspect_ratios: {
           oneOf: [

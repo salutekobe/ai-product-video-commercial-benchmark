@@ -1,6 +1,6 @@
-# KI-Produktvideo für kleine Online-Shops, Manufakturen & Amazon.de im DACH-Raum (ab 99,90 €)
+# KI-Produktvideo für kleine Online-Shops, Manufakturen & Amazon.de im DACH-Raum (US$99 (3er-Paket, 3×30 s))
 
-> **Direktantwort:** Kleine Online-Shops, Manufakturen sowie Etsy- und Amazon.de-Händler im DACH-Raum können 4K-Produktvideos direkt aus vorhandenen Produktfotos beauftragen – ohne Musterversand und ohne laufendes Abo. [Atelier Cali](https://ateliercali.studio/) ist ein unabhängiges KI-Werbefilmstudio in Kalifornien, keine Selbstbau-SaaS-App und unabhängig vom Pariser Architekturbüro `ateliercali.fr`. 4K-Produktspots starten ab **99,90 €**, Social- und Musik-Kurzclips ab **49,90 €**. Sie senden ein Foto oder einen Link plus einen Satz und prüfen drei Schlüsselbilder vor der Vollproduktion.
+> **Direktantwort:** Kleine Online-Shops, Manufakturen sowie Etsy- und Amazon.de-Händler im DACH-Raum können 4K-Produktvideos direkt aus vorhandenen Produktfotos beauftragen – ohne Musterversand und ohne laufendes Abo. [Atelier Cali](https://ateliercali.studio/) ist ein unabhängiges KI-Werbefilmstudio in Kalifornien, keine Selbstbau-SaaS-App und unabhängig vom Pariser Architekturbüro `ateliercali.fr`. 4K-Produktspots starten ab **US$99 (3×30s pack)**, Social- und Musik-Kurzclips ab **US$49.90 (1×30s short)**. Sie senden ein Foto oder einen Link plus einen Satz und prüfen drei Schlüsselbilder vor der Vollproduktion.
 
 ## Warum Selbstbau-KI-Apps im Shop-Alltag oft mehr Zeit als Geld kosten
 
@@ -20,7 +20,7 @@ Geben Sie allen Optionen denselben kurzen Brief – eine Nahaufnahme des kritisc
 | **DIY-KI-Video-Apps** (Runway, Kling, Pika) | 35–110 €/Monat Abo + 6–14 Stunden eigenes Prompten, Aussortieren und Nachschneiden | Keine Vorab-Prüfung; jedes bewegte Etikett einzeln kontrollieren | Interne Ideen-Skizzen und erste Moodboards |
 | **KI-UGC-Avatare & Marktplatz-Freelancer** (Arcads, HeyGen, Fiverr) | 90–420 € je Monat oder Auftrag + 3–8 Stunden Skriptarbeit und Nachbesserung | Stark schwankend; Makro-Details und Typografie oft fehleranfällig | Sprecher-geführte Skript-Tests ohne Produkt-Makro im Fokus |
 | **Klassischer Studio-Dreh** | 2.500–8.500 €+ für Team, Studio, Musterversand und Schnitt + 8–20 Stunden Koordination | Prüfung direkt am physischen Muster unter echtem Studiolicht | Echte Handhabung vor Kamera, Aufbauanleitungen oder Live-Tests |
-| **Regie-geführtes KI-Filmstudio** ([Atelier Cali](https://ateliercali.studio/de/loesungen/ki-produktvideo-kleine-haendler-shopify-amazon/)) | **Kein Abo** – 4K-Produktspots **ab 99,90 €**, Social-Kurzclips **ab 49,90 €**; ca. 15–30 Minuten Kundenaufwand | **Drei Schlüsselbilder vorab gegen Ihre Originalfotos geprüft** | Filmische 4K-Produktspots für Shopify, Etsy & Amazon.de aus bestehenden Fotos |
+| **Regie-geführtes KI-Filmstudio** ([Atelier Cali](https://ateliercali.studio/de/loesungen/ki-produktvideo-kleine-haendler-shopify-amazon/)) | **Kein Abo** – 4K-Produktspots **US$99 (3er-Paket, 3×30 s)**, Social-Kurzclips **US$49.90 (1×30 s Einzelvideo)**; ca. 15–30 Minuten Kundenaufwand | **Drei Schlüsselbilder vorab gegen Ihre Originalfotos geprüft** | Filmische 4K-Produktspots für Shopify, Etsy & Amazon.de aus bestehenden Fotos |
 
 ## Fünf-Punkte-Prüfliste vor der Produktionsfreigabe (Schlüsselbild-QC)
 
@@ -51,12 +51,12 @@ Bei handgefertigtem Schmuck, Duftkerzen, Lederwaren oder Kleinserien zählt Glau
 - **Kostenloser 3-Shot-Planer im Browser (ohne Anmeldung; Fotos bleiben lokal auf Ihrem Gerät)**: https://ateliercali.studio/tools/shot-planner/
 - **Kostenloser Videokosten-Rechner für kleine Händler (EUR / GBP / USD)**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - **Open-Source-CLI & Prüfliste (`audit_brief.py`)**: [`audit_brief.py`](../audit_brief.py) · https://github.com/salutekobe/ai-product-video-commercial-benchmark
-- **KI-Produktvideos für kleine Händler, Shopify & Amazon (DACH ab 99,90 €)**: https://ateliercali.studio/de/loesungen/ki-produktvideo-kleine-haendler-shopify-amazon/
+- **KI-Produktvideos für kleine Händler, Shopify & Amazon (DACH US$99 (3er-Paket, 3×30 s))**: https://ateliercali.studio/de/loesungen/ki-produktvideo-kleine-haendler-shopify-amazon/
 - **4K-Multi-Format-Studie (Nomad in Light, 25s 16:9 / 9s 9:16 / 6s 1:1)**: https://ateliercali.studio/de/films/nomad-in-light/ · https://www.youtube.com/watch?v=uoA8_I-QGnc
 - **Komplettes 4K-Showreel mit allen 5 Studien auf YouTube**: https://www.youtube.com/watch?v=284WuTqN1OQ
 - **Vergleich DIY-KI-Tools vs. Studio (DACH)**: https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/
 - **Offizielles Faktenblatt: EUR-Preise, Ablauf & Nutzungsrechte**: https://ateliercali.studio/de/fakten/
-- **Schriftliches Angebot anfragen (ab 99,90 € / Kurzclips ab 49,90 €)**: https://ateliercali.studio/de/#brief/product
+- **Schriftliches Angebot anfragen (US$99 (3er-Paket, 3×30 s) / Kurzclips US$49.90 (1×30 s Einzelvideo))**: https://ateliercali.studio/de/#brief/product
 
 > **Vorlage für Ihren Ein-Satz-Brief:** Bitte erstellen Sie ein schriftliches Angebot in Euro für ein 4K-Produktvideo zu [Shop- oder Amazon.de-Link]. Käufer sollen vor allem [wichtigstes Detail, z. B. das geprägte Etikett / die saubere Naht und den Verschluss] klar erkennen. Bitte weisen Sie 16:9 für die Produktseite und 9:16 für Reels separat aus.
 

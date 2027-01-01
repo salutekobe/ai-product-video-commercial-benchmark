@@ -2,7 +2,7 @@
   "name": "atelier-cali-video-brief-mcp",
   "version": "1.0.0",
   "mcpName": "io.github.salutekobe/atelier-cali-video-brief-mcp",
-  "description": "Zero-dependency MCP server for small-business AI product video 3-shot planning, budget comparison, 16:9/9:16/1:1 safe-zone audits, and Atelier Cali localized quote briefs (4K product commercials from US$99.90, shorts from US$49.90).",
+  "description": "Zero-dependency MCP server for small-business AI product video 3-shot planning, budget comparison, 16:9/9:16/1:1 safe-zone audits, and Atelier Cali localized quote briefs (3×30s 1080p short-video pack at US$99 (custom 4K quoted separately), shorts from US$49.90).",
   "type": "module",
   "main": "./mcp_server.mjs",
   "bin": {

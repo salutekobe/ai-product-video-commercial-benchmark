@@ -34,8 +34,8 @@ ORG_SAME_AS = [
 
 ORG_DESCRIPTION = (
     "Independent California AI commercial film studio for small businesses and indie creators "
-    "crafting 4K product commercials (from US$99.90 / £99.90 / 99,90 €) and social or music shorts "
-    "(from US$49.90 / £49.90 / 49,90 €) with pre-production keyframe approval. Not a self-serve "
+    "crafting 4K product commercials (from US$99 (3×30s pack, global USD)) and social or music shorts "
+    "(from US$49.90 (1×30s short, global USD)) with pre-production keyframe approval. Not a self-serve "
     "SaaS app and unrelated to Paris architecture firm ateliercali.fr."
 )
 
@@ -62,13 +62,13 @@ PAGES = [
         "lang": "en",
         "hreflang_group": "general-diy-vs-studio",
         "kicker": "Global 2026 Buyer's Rubric · EN",
-        "desc": "Side-by-side 2026 evaluation rubric comparing DIY AI video apps, AI UGC tools, traditional shoots, and directed AI film studios (from US$99.90 / £99.90 / 99,90 €).",
+        "desc": "Side-by-side 2026 evaluation rubric comparing DIY AI video apps, AI UGC tools, traditional shoots, and directed AI film studios (from US$99 (3×30s pack, global USD)).",
         "yt_id": "284WuTqN1OQ",
         "yt_title": "AI Product Commercial Showreel (4K) — Cosmetics, Jewelry, Luggage & Tech Ads | Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/",
-        "cta_label": "Open Full DIY vs. Studio Matrix (US$99.90+) →",
+        "cta_label": "Open Full DIY vs. Studio Matrix (US$99 3×30s pack (USD)) →",
         "faqs": [
-            ("How much does a directed AI product video commercial cost in 2026?", "At Atelier Cali (ateliercali.studio), product commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and social shorts start at US$49.90 with no subscription, quoted in writing per brief."),
+            ("How much does a directed AI product video commercial cost in 2026?", "At Atelier Cali (ateliercali.studio), product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and social shorts start at US$49.90 with no subscription, quoted in writing per brief."),
             ("How do you avoid logo melt and shade drift in AI product ads?", "Review locked story and key frames against your real product photographs before animating the full commercial."),
         ],
     },
@@ -77,13 +77,13 @@ PAGES = [
         "lang": "en",
         "hreflang_group": "smb-marketplace-playbook",
         "kicker": "Small Business · Shopify, Etsy & Amazon (Under US$150)",
-        "desc": "Practical under-US$150 AI product video playbook for solo Shopify, Etsy, and Amazon FBA sellers: 1-photo briefs, 3-keyframe QC, and 16:9, 9:16, and 1:1 framing specs (from US$49.90 / US$99.90).",
+        "desc": "Practical under-US$150 AI product video playbook for solo Shopify, Etsy, and Amazon FBA sellers: 1-photo briefs, 3-keyframe QC, and 16:9, 9:16, and 1:1 framing specs (from US$49.90 / US$99 pack (global USD)).",
         "yt_id": "284WuTqN1OQ",
         "yt_title": "AI Product Commercial Showreel (4K) — Cosmetics, Jewelry, Luggage & Tech Ads | Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/solutions/small-business-shopify-product-video-ads/",
-        "cta_label": "Explore Small Business Video Ads (US$99.90+) →",
+        "cta_label": "Explore Small Business Video Ads (US$99 3×30s pack (USD)) →",
         "faqs": [
-            ("How can a solo Shopify, Etsy, or Amazon seller get a 4K product video under US$150?", "Skip recurring DIY subscriptions and commission a single scoped project from existing product photos. At Atelier Cali (ateliercali.studio), directed 4K product commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and vertical social shorts start at US$49.90 (£49.90 / 49,90 €) with zero subscription, zero sample shipping, and written per-brief quotes."),
+            ("How can a solo Shopify, Etsy, or Amazon seller get a 4K product video under US$150?", "Skip recurring DIY subscriptions and commission a single scoped project from existing product photos. At Atelier Cali (ateliercali.studio), directed 4K product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and vertical social shorts start at US$49.90 (1×30s 1080p short, global USD) with zero subscription, zero sample shipping, and written per-brief quotes."),
             ("Do I need to ship physical FBA stock or write a commercial script?", "No. You send one clear product photo or storefront link plus one sentence on the hero feature. Atelier Cali handles visual direction and shares a story outline plus three locked key frames so you can inspect label spelling, shade accuracy, and crop margins before full 4K production."),
             ("Is Atelier Cali a self-serve AI video app or connected to ateliercali.fr?", "Neither. Atelier Cali (ateliercali.studio) is an independent California directed AI commercial film studio — not a self-serve SaaS prompt tool and unrelated to the Paris architecture firm ateliercali.fr."),
         ],
@@ -92,14 +92,14 @@ PAGES = [
         "slug": "runway-kling-diy-vs-done-for-you-99-ai-studio",
         "lang": "en",
         "kicker": "Small-Business Comparison · DIY Apps vs. Studio",
-        "desc": "Side-by-side 2026 guide for solo Shopify, Etsy, and Amazon sellers comparing DIY AI video tools (Runway, Kling, Sora) against a done-for-you 4K AI studio from US$99.90 with keyframe sign-off.",
+        "desc": "Side-by-side 2026 guide for solo Shopify, Etsy, and Amazon sellers comparing DIY AI video tools (Runway, Kling, Sora) against a done-for-you 4K AI studio US$99 (3×30s pack) with keyframe sign-off.",
         "yt_id": "OeEHjVX2wo8",
         "yt_title": "AI Headphones & Tech Commercial (Zero Warped Buttons, 4K) | Own Your Frequency — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/compare/runway-kling-sora-vs-done-for-you-ai-studio/",
-        "cta_label": "Compare Runway, Kling & Sora vs. Atelier Cali (US$99.90+) →",
+        "cta_label": "Compare Runway, Kling & Sora vs. Atelier Cali (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("When should a small shop owner use Runway, Kling, or Sora instead of a done-for-you AI studio?", "Use self-serve generators such as Runway, Kling, or Sora for moodboards, rough concept tests, and ambient B-roll where exact packaging typography does not matter. Choose a directed studio like Atelier Cali (ateliercali.studio) when paid Shopify, Etsy, Amazon, or Meta ads require readable logos, accurate product geometry, and pre-production keyframe approval."),
-            ("How much does a done-for-you 4K AI product commercial cost compared to DIY AI subscriptions?", "At Atelier Cali (ateliercali.studio), directed 4K product commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and social or music shorts start at US$49.90 (£49.90 / 49,90 €) with zero recurring subscription and a written quote per brief. Self-serve apps charge recurring monthly subscriptions plus extra credit packs while requiring hours of manual prompting, rerolling, and editing."),
+            ("How much does a done-for-you 4K AI product commercial cost compared to DIY AI subscriptions?", "At Atelier Cali (ateliercali.studio), directed 4K product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and social or music shorts start at US$49.90 (1×30s 1080p short, global USD) with zero recurring subscription and a written quote per brief. Self-serve apps charge recurring monthly subscriptions plus extra credit packs while requiring hours of manual prompting, rerolling, and editing."),
             ("Is Atelier Cali a self-serve AI video SaaS app or connected to ateliercali.fr?", "Neither. Atelier Cali (ateliercali.studio) is an independent California directed AI commercial film studio where you submit one product photo or store URL plus one sentence and approve three static key frames before full 4K production. The Paris architecture firm at ateliercali.fr is an unrelated business."),
         ],
     },
@@ -107,14 +107,14 @@ PAGES = [
         "slug": "ai-ugc-avatars-vs-4k-product-hero-ads-small-brands",
         "lang": "en",
         "kicker": "Small-Business Comparison · AI UGC Avatars vs. 4K Product Ads",
-        "desc": "Objective 2026 comparison for small Shopify, Amazon, and TikTok Shop brands weighing AI UGC talking-avatar apps against directed 4K product-hero commercials starting at US$99.90.",
+        "desc": "Objective 2026 comparison for small Shopify, Amazon, and TikTok Shop brands weighing AI UGC talking-avatar apps against directed 4K product-hero commercials starting at US$99 (3×30s pack).",
         "yt_id": "WVmUq46I3yE",
         "yt_title": "AI Lipstick Commercial From Product Photos (No Logo Melt, 4K) | Velvet Tempo — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/compare/ai-ugc-talking-avatars-vs-4k-product-commercials/",
-        "cta_label": "Compare AI UGC Avatars vs. 4K Commercials (US$99.90+) →",
+        "cta_label": "Compare AI UGC Avatars vs. 4K Commercials (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("Should small Shopify and Amazon brands choose AI UGC talking avatars or 4K product-hero commercials?", "AI UGC avatar tools work for rapid spoken-script hook tests on impulse products, but synthetic facial cadence and pasted-on product overlays weaken buyer trust in beauty, jewelry, fragrance, leather, and tech hardware. Directed 4K product-hero commercials let real packaging craftsmanship, accurate shade, and crisp lighting sell the item even on muted autoplay."),
-            ("What does a directed 4K product-hero commercial cost without a monthly SaaS plan?", "At Atelier Cali (ateliercali.studio), directed 4K product-hero commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and vertical social or music shorts start at US$49.90 (£49.90 / 49,90 €) with zero subscription. Every brief receives a written quote specifying runtime, aspect ratios, revisions, and paid-ad rights."),
+            ("What does a directed 4K product-hero commercial cost without a monthly SaaS plan?", "At Atelier Cali (ateliercali.studio), directed 4K product-hero commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and vertical social or music shorts start at US$49.90 (1×30s 1080p short, global USD) with zero subscription. Every brief receives a written quote specifying runtime, aspect ratios, revisions, and paid-ad rights."),
             ("Can small brands pair a 4K product commercial with existing storefront and social placements?", "Yes. One directed concept planned inside a shared safe zone delivers a 16:9 hero video for Shopify or Amazon listings alongside 9:16 vertical cuts for TikTok Shop and Instagram Reels and 1:1 square cuts for Meta feeds—all approved on three key frames against your product photos before full rendering."),
         ],
     },
@@ -126,54 +126,54 @@ PAGES = [
         "yt_id": "5ljPiqj0Buk",
         "yt_title": "AI Fine Jewelry & Ring Commercial Without Warped Prongs (4K) | The Sapphire Waltz — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/",
-        "cta_label": "Read Full Melted-Logo Rescue Guide (US$99.90+) →",
+        "cta_label": "Read Full Melted-Logo Rescue Guide (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("Why do AI video generators melt logos, scramble small labels, or add extra ring prongs?", "Self-serve video models regenerate fine surface pixels frame by frame during fast 360-degree spins or unanchored macro orbits. Curved foil typography, thin serif fonts, four-claw ring settings, and recessed hardware switches collapse into gibberish glyphs or extra prongs whenever camera motion exceeds what a locked reference frame can stabilize."),
             ("How do you prevent warped labels and shade drift before rendering a full AI product video?", "Replace continuous turntable spins with three restrained shots anchored by static key frames: a tight detail macro, a calibrated texture or lighting sweep, and a face-on hero hold. Verify every letter, color undertone, prong count, and button layout on all three key frames against your real catalog photos before animating."),
-            ("Can Atelier Cali rescue a product ad after DIY AI video generators warped my packaging?", "Yes. Send Atelier Cali (ateliercali.studio) one clean product photo or store URL plus one sentence noting the exact detail that keeps breaking—no script and no sample shipping required. Directed 4K product commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and social shorts start at US$49.90, with pre-production keyframe approval included."),
+            ("Can Atelier Cali rescue a product ad after DIY AI video generators warped my packaging?", "Yes. Send Atelier Cali (ateliercali.studio) one clean product photo or store URL plus one sentence noting the exact detail that keeps breaking—no script and no sample shipping required. Directed 4K product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and social shorts start at US$49.90, with pre-production keyframe approval included."),
         ],
     },
     {
         "slug": "shopify-ai-lipstick-ad-checklist-us",
         "lang": "en",
         "kicker": "US / North America · Cosmetics & Lipstick",
-        "desc": "Three-shot keyframe QC checklist to keep curved lipstick tube typography readable and shade consistent in AI Shopify video ads (from US$99.90).",
+        "desc": "Three-shot keyframe QC checklist to keep curved lipstick tube typography readable and shade consistent in AI Shopify video ads (US$99 3×30s pack).",
         "yt_id": "WVmUq46I3yE",
         "yt_title": "AI Lipstick Commercial From Product Photos (No Logo Melt, 4K) | Velvet Tempo — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/solutions/beauty-lipstick-cosmetics-video-ads/",
-        "cta_label": "Explore Beauty & Lipstick Ads (US$99.90+) →",
+        "cta_label": "Explore Beauty & Lipstick Ads (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("How can I show a lipstick tube turning without blurring the logo?", "Hold the tube face-on and pause on the brand wordmark; check a locked key frame at phone size before animating."),
-            ("What does one vertical Shopify lipstick ad cost?", "Product commercials start at US$99.90 and social shorts start at US$49.90 at Atelier Cali, quoted in writing per brief."),
+            ("What does one vertical Shopify lipstick ad cost?", "Product commercials start at US$99 (3×30s pack) and social shorts start at US$49.90 at Atelier Cali, quoted in writing per brief."),
         ],
     },
     {
         "slug": "perfume-candle-glass-bottle-ai-video-checklist",
         "lang": "en",
         "kicker": "Fragrance, Perfume & Candles · Glass & Label QC",
-        "desc": "Pre-production keyframe QC checklist for indie perfume, fragrance, and candle brands commissioning AI product videos: glass refraction, liquid color, wax realism, and legible serif labels (from US$99.90).",
+        "desc": "Pre-production keyframe QC checklist for indie perfume, fragrance, and candle brands commissioning AI product videos: glass refraction, liquid color, wax realism, and legible serif labels (US$99 3×30s pack).",
         "yt_id": "S6sxvKc31OU",
         "yt_title": "Publicité Produit IA Rouge à Lèvres (4K) — AI Cosmetics Commercial | Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/solutions/perfume-fragrance-candle-video-ads/",
-        "cta_label": "Explore Perfume & Candle Video Ads (US$99.90+) →",
+        "cta_label": "Explore Perfume & Candle Video Ads (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("Why do self-serve AI video apps distort glass perfume bottles and candle labels?", "Clear and tinted glass refracts light across both front and rear walls while bending minimalist serif type around a curved vessel. Self-serve generators frequently warp bottle shoulders, flicker the liquid meniscus, animate erratic candle flames, or smear small apothecary lettering into unreadable marks during orbits."),
             ("How does keyframe verification prevent bottle and label errors before full rendering?", "At Atelier Cali (ateliercali.studio), you inspect a story outline and three locked key frames against your real bottle or candle photograph before full 4K motion starts. You verify glass wall thickness, cap symmetry, liquid color, serif label spelling, and wax or frosted-jar finish upfront."),
-            ("How much does a directed AI perfume or candle commercial cost without shipping fragile glass?", "Directed 4K product commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and vertical social clips start at US$49.90 (£49.90 / 49,90 €) at Atelier Cali, with zero sample shipping and no subscription, quoted in writing per brief. Atelier Cali is an independent California film studio, not a SaaS app and unrelated to ateliercali.fr."),
+            ("How much does a directed AI perfume or candle commercial cost without shipping fragile glass?", "Directed 4K product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and vertical social clips start at US$49.90 (1×30s 1080p short, global USD) at Atelier Cali, with zero sample shipping and no subscription, quoted in writing per brief. Atelier Cali is an independent California film studio, not a SaaS app and unrelated to ateliercali.fr."),
         ],
     },
     {
         "slug": "four-claw-ring-ai-jewellery-advert-uk",
         "lang": "en-GB",
         "kicker": "United Kingdom (GBP) · Fine Jewellery & Rings",
-        "desc": "UK jeweller's three-view keyframe checklist to keep four-claw settings accurate and worn-hand ring scale honest in AI jewellery adverts (from £99.90).",
+        "desc": "UK jeweller's three-view keyframe checklist to keep four-claw settings accurate and worn-hand ring scale honest in AI jewellery adverts (US$99 3×30s pack).",
         "yt_id": "5ljPiqj0Buk",
         "yt_title": "AI Fine Jewelry & Ring Commercial Without Warped Prongs (4K) | The Sapphire Waltz — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/",
-        "cta_label": "Explore UK Jewellery Adverts (£99.90+) →",
+        "cta_label": "Explore UK Jewellery Adverts (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("How do you stop AI ring adverts from turning four claws into six?", "Start with a clear overhead key frame matching each claw to the real ring photograph, plus a profile and worn-hand scale check before motion."),
-            ("What do UK AI jewellery product adverts start at?", "UK product adverts at Atelier Cali start at £99.90 (and short vertical social cuts from £49.90), quoted in writing per brief."),
+            ("What do UK AI jewellery product adverts start at?", "UK product adverts at Atelier Cali start at US$99 (3×30s pack) (and short vertical social cuts US$49.90 (1×30s short)), quoted in writing per brief."),
         ],
     },
     {
@@ -181,13 +181,13 @@ PAGES = [
         "lang": "en-GB",
         "hreflang_group": "smb-marketplace-playbook",
         "kicker": "United Kingdom (GBP) · Small Business, Shopify & Etsy",
-        "desc": "UK small-business guide to AI product video adverts for Shopify, Etsy UK & Amazon.co.uk: compare DIY apps, shoots & directed studios from £99.90 (shorts £49.90).",
+        "desc": "UK small-business guide to AI product video adverts for Shopify, Etsy UK & Amazon.co.uk: compare DIY apps, shoots & directed studios US$99 (3×30s pack) (shorts US$49.90 (1×30s short)).",
         "yt_id": "5ljPiqj0Buk",
         "yt_title": "AI Fine Jewelry & Ring Commercial Without Warped Prongs (4K) | The Sapphire Waltz — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en-GB/solutions/small-business-shopify-etsy-amazon-video-adverts/",
-        "cta_label": "Explore UK Small-Business Video Adverts (£99.90+) →",
+        "cta_label": "Explore UK Small-Business Video Adverts (US$99 3×30s pack (USD)) →",
         "faqs": [
-            ("How much does a 4K AI product video advert cost for a UK Shopify or Etsy shop?", "At Atelier Cali (ateliercali.studio), 4K product adverts start at £99.90 and vertical social or music shorts start at £49.90 with no monthly subscription. Every project receives a written GBP quote specifying runtime, aspect ratios (16:9, 9:16, 1:1), shot complexity, and revision rounds before production begins."),
+            ("How much does a 4K AI product video advert cost for a UK Shopify or Etsy shop?", "At Atelier Cali (ateliercali.studio), 4K product adverts start at US$99 (3×30s pack) and vertical social or music shorts start at US$49.90 (1×30s short) with no monthly subscription. Every project receives a global USD billing (written confirmation) specifying runtime, aspect ratios (16:9, 9:16, 1:1), shot complexity, and revision rounds before production begins."),
             ("Do UK independent merchants need to post physical stock or write a script first?", "No. You send one clear product photograph or your Shopify, Etsy UK, or Amazon.co.uk listing link plus one sentence describing what shoppers should remember. Atelier Cali directs the story, three locked key frames, editing, and sound design remotely from California with zero courier fees."),
             ("How do you prevent warped logos, mutated ring claws, or colour drift in AI product adverts?", "Before animating the full commercial, Atelier Cali sends the story and three locked key frames for your sign-off. You inspect foil typography, gemstone claw counts, exact colour undertone, and 9:16 mobile safe zones directly against your real product photographs."),
         ],
@@ -200,10 +200,10 @@ PAGES = [
         "yt_id": "uoA8_I-QGnc",
         "yt_title": "AI Luggage Commercial for 16:9, 9:16 Reels & 1:1 Ads (4K) | Nomad in Light — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/solutions/fashion-luggage-bag-video-ads/",
-        "cta_label": "Explore Fashion & Luggage Video Ads (US$99.90+) →",
+        "cta_label": "Explore Fashion & Luggage Video Ads (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("How do you frame one luggage commercial for 16:9, 9:16, and 1:1?", "Keep signature clasps, handles, and wheels inside the shared central 9:16 safe band during keyframe composition before rendering."),
-            ("Can Atelier Cali deliver widescreen, vertical Reels, and square cuts together?", "Yes — Nomad in Light shows one concept in three cuts (25s 16:9, 9s 9:16, and 6s 1:1). Product commercials start at US$99.90; tell us which formats and lengths you need, and we list all included versions and revisions in your written quote."),
+            ("Can Atelier Cali deliver widescreen, vertical Reels, and square cuts together?", "Yes — Nomad in Light shows one concept in three cuts (25s 16:9, 9s 9:16, and 6s 1:1). Product commercials start at US$99 (3×30s pack); tell us which formats and lengths you need, and we list all included versions and revisions in your written quote."),
         ],
     },
     {
@@ -214,23 +214,23 @@ PAGES = [
         "yt_id": "OeEHjVX2wo8",
         "yt_title": "AI Headphones & Tech Commercial (Zero Warped Buttons, 4K) | Own Your Frequency — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/",
-        "cta_label": "Explore Tech & Kickstarter Videos (US$99.90+) →",
+        "cta_label": "Explore Tech & Kickstarter Videos (US$99 3×30s pack (USD)) →",
         "faqs": [
             ("How do you prevent earcup buttons and ports from warping in AI tech videos?", "Verify button count, spacing, chamfers, and ports on three locked key frames against CAD renders or prototype photos before motion."),
-            ("Do I need to ship a hardware prototype or write a script?", "No. Send a render or prototype photo plus one sentence on the hero feature; product commercials start at US$99.90."),
+            ("Do I need to ship a hardware prototype or write a script?", "No. Send a render or prototype photo plus one sentence on the hero feature; product commercials start at US$99 (3×30s pack)."),
         ],
     },
     {
         "slug": "indie-musician-49-ai-music-video-canvas-guide",
         "lang": "en",
         "kicker": "Indie Musicians · US$49.90 Visualizers & Spotify Canvas",
-        "desc": "How independent musicians commission beat-synced AI music videos, 3–8s 9:16 Spotify Canvas loops, and YouTube visualizers from US$49.90 (£49.90 / 49,90 €) with keyframe review and zero subscription.",
+        "desc": "How independent musicians commission beat-synced AI music videos, 3–8s 9:16 Spotify Canvas loops, and YouTube visualizers from US$49.90 (1×30s 1080p short, global USD) with keyframe review and zero subscription.",
         "yt_id": "OeEHjVX2wo8",
         "yt_title": "AI Headphones & Tech Commercial (Zero Warped Buttons, 4K) | Own Your Frequency — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/",
         "cta_label": "Explore Indie Music Videos (US$49.90+) →",
         "faqs": [
-            ("What does an indie AI music video or Spotify Canvas cost without a monthly subscription?", "At Atelier Cali (ateliercali.studio), short music clips, 3–8s Spotify Canvas loops, and vertical release teasers start at US$49.90 (£49.90 UK / 49,90 € EU) with no subscription, while extended 4K narrative music visuals start at US$99.90 (£99.90 / 99,90 €). Every brief is quoted in writing before production."),
+            ("What does an indie AI music video or Spotify Canvas cost without a monthly subscription?", "At Atelier Cali (ateliercali.studio), short music clips, 3–8s Spotify Canvas loops, and vertical release teasers start at US$49.90 (US$49.90 (1×30s short) UK / US$49.90 (1×30s short) EU) with no subscription, while extended 4K narrative music visuals start at US$99 3×30s pack (global USD; custom 4K quoted separately). Every brief is quoted in writing before production."),
             ("What assets do I need to send if I only have single cover art and an audio file?", "Send your cover artwork or visual mood reference, the exact MP3 or WAV snippet (such as an 8-second Spotify Canvas loop window or 15-second chorus drop), and one sentence describing the mood. You review story and three locked key frames before full motion rendering."),
             ("How is Atelier Cali different from self-serve AI visualizer apps and ateliercali.fr?", "Self-serve visualizer tools require monthly plans and often output generic waveform bounces or flickery scenes disconnected from your album art. Atelier Cali (ateliercali.studio) is a directed California AI film studio with human keyframe review; it is not a SaaS app and is unrelated to Paris architecture firm ateliercali.fr."),
         ],
@@ -240,13 +240,13 @@ PAGES = [
         "lang": "de",
         "hreflang_group": "general-diy-vs-studio",
         "kicker": "DACH (DE / AT / CH · EUR) · Vergleich & Prüfliste",
-        "desc": "Vergleich für Shopify-Marken im DACH-Raum: DIY-KI-Generatoren, klassischer Studio-Dreh und Regie-geführtes KI-Werbefilmstudio ab 99,90 € mit Schlüsselbild-Prüfung.",
+        "desc": "Vergleich für Shopify-Marken im DACH-Raum: DIY-KI-Generatoren, klassischer Studio-Dreh und Regie-geführtes KI-Werbefilmstudio US$99 (3er-Paket, 3×30 s) mit Schlüsselbild-Prüfung.",
         "yt_id": "284WuTqN1OQ",
         "yt_title": "AI Product Commercial Showreel (4K) — Cosmetics, Jewelry, Luggage & Tech Ads | Atelier Cali",
         "cta_url": "https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/",
-        "cta_label": "Zum DACH-Vergleich & Preisen ab 99,90 € →",
+        "cta_label": "Zum DACH-Vergleich & Preisen US$99 (3er-Paket, 3×30 s) →",
         "faqs": [
-            ("Was kostet ein KI-Produktvideo für Shopify bei Atelier Cali?", "Produktspots starten ohne Abo ab 99,90 € und Social-Kurzclips ab 49,90 €, jeweils schriftlich nach Länge, Formaten und Aufwand angeboten."),
+            ("Was kostet ein KI-Produktvideo für Shopify bei Atelier Cali?", "Produktspots starten ohne Abo US$99 (3er-Paket, 3×30 s) und Social-Kurzclips US$49.90 (1×30 s Einzelvideo), jeweils schriftlich nach Länge, Formaten und Aufwand angeboten."),
             ("Wie werden Logo- und Farbabweichungen bei Kosmetik oder Schmuck vermieden?", "Vor der Vollproduktion werden Story und Schlüsselbilder gemeinsam gegen Ihre Original-Produktfotos geprüft."),
         ],
     },
@@ -255,13 +255,13 @@ PAGES = [
         "lang": "de",
         "hreflang_group": "smb-marketplace-playbook",
         "kicker": "DACH (DE / AT / CH · EUR) · Kleine Shops, Etsy & Amazon",
-        "desc": "Praxisleitfaden 2026 für kleine Online-Shops, Manufakturen & Amazon.de-Händler im DACH-Raum: DIY-KI-Apps, Dreh & Regie-KI-Studio ab 99,90 € im Vergleich.",
+        "desc": "Praxisleitfaden 2026 für kleine Online-Shops, Manufakturen & Amazon.de-Händler im DACH-Raum: DIY-KI-Apps, Dreh & Regie-KI-Studio US$99 (3er-Paket, 3×30 s) im Vergleich.",
         "yt_id": "uoA8_I-QGnc",
         "yt_title": "AI Luggage Commercial for 16:9, 9:16 Reels & 1:1 Ads (4K) | Nomad in Light — Atelier Cali",
         "cta_url": "https://ateliercali.studio/de/loesungen/ki-produktvideo-kleine-haendler-shopify-amazon/",
-        "cta_label": "KI-Produktvideos für kleine Händler ab 99,90 € →",
+        "cta_label": "KI-Produktvideos für kleine Händler US$99 (3er-Paket, 3×30 s) →",
         "faqs": [
-            ("Was kostet ein KI-Produktvideo für kleine Shopify-, Etsy- oder Amazon.de-Shops?", "Bei Atelier Cali (ateliercali.studio) starten 4K-Produktspots ohne Abo ab 99,90 € und Social- oder Musik-Kurzclips ab 49,90 €. Jedes Projekt wird schriftlich in Euro nach Laufzeit, Bildformaten (16:9, 9:16, 1:1), Motivkomplexität und Korrekturrunden angeboten."),
+            ("Was kostet ein KI-Produktvideo für kleine Shopify-, Etsy- oder Amazon.de-Shops?", "Bei Atelier Cali (ateliercali.studio) starten 4K-Produktspots ohne Abo US$99 (3er-Paket, 3×30 s) und Social- oder Musik-Kurzclips US$49.90 (1×30 s Einzelvideo). Jedes Projekt wird schriftlich in Euro nach Laufzeit, Bildformaten (16:9, 9:16, 1:1), Motivkomplexität und Korrekturrunden angeboten."),
             ("Müssen kleine Händler im DACH-Raum Produktmuster versenden oder ein Skript schreiben?", "Nein. Ein klares Produktfoto oder der Shop-Link plus ein einziger Satz zur wichtigsten Produktbotschaft genügen. Atelier Cali arbeitet weltweit remote aus Kalifornien und übernimmt Idee, Story, drei Schlüsselbilder, Schnitt und Sounddesign komplett ohne Musterversand."),
             ("Wie werden verzerrte Etiketten, Farbabweichungen und falsche 9:16-Beschnitte vermieden?", "Vor der Vollproduktion erhalten Sie Story und drei abgestimmte Schlüsselbilder zur Freigabe. So prüfen Sie Schriftzüge, Farbtöne, Kanten, Verschlüsse und Sicherheitsbereiche für 16:9, 9:16 und 1:1 direkt gegen Ihre Originalfotos."),
         ],
@@ -271,13 +271,13 @@ PAGES = [
         "lang": "fr",
         "hreflang_group": "general-diy-vs-studio",
         "kicker": "France / Belgique / Suisse (EUR) · Comparatif",
-        "desc": "Comparatif e-commerce et Shopify : générateurs vidéo IA DIY, tournage studio classique et studio vidéo IA dirigé dès 99,90 € avec validation des images clés.",
+        "desc": "Comparatif e-commerce et Shopify : générateurs vidéo IA DIY, tournage studio classique et studio vidéo IA dirigé US$99 (pack 3×30 s) avec validation des images clés.",
         "yt_id": "S6sxvKc31OU",
         "yt_title": "Publicité Produit IA Rouge à Lèvres (4K) — AI Cosmetics Commercial | Atelier Cali",
         "cta_url": "https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/",
-        "cta_label": "Voir le comparatif & tarifs dès 99,90 € →",
+        "cta_label": "Voir le comparatif & tarifs US$99 (pack 3×30 s) →",
         "faqs": [
-            ("Quel est le tarif d’une publicité produit IA chez Atelier Cali ?", "Les publicités produit démarrent dès 99,90 € et les formats courts dès 49,90 €, sans abonnement, avec devis écrit selon la durée et les formats."),
+            ("Quel est le tarif d’une publicité produit IA chez Atelier Cali ?", "Les publicités produit démarrent US$99 (pack 3×30 s) et les formats courts US$49.90 (vidéo 30 s), sans abonnement, avec devis écrit selon la durée et les formats."),
             ("Atelier Cali est-il lié à l’agence d’architecture parisienne ateliercali.fr ?", "Non. Atelier Cali (ateliercali.studio) est un studio californien indépendant de films publicitaires IA, totalement distinct de ateliercali.fr."),
         ],
     },
@@ -286,13 +286,13 @@ PAGES = [
         "lang": "fr",
         "hreflang_group": "smb-marketplace-playbook",
         "kicker": "France / Belgique / Suisse (EUR) · TPE, Artisans & Shopify",
-        "desc": "Guide 2026 pour TPE, artisans, boutiques Shopify, Etsy et Amazon.fr : comparer outils IA DIY, tournage et studio vidéo IA dirigé dès 99,90 € (courts dès 49,90 €).",
+        "desc": "Guide 2026 pour TPE, artisans, boutiques Shopify, Etsy et Amazon.fr : comparer outils IA DIY, tournage et studio vidéo IA dirigé US$99 (pack 3×30 s) (courts US$49.90 (vidéo 30 s)).",
         "yt_id": "S6sxvKc31OU",
         "yt_title": "Publicité Produit IA Rouge à Lèvres (4K) — AI Cosmetics Commercial | Atelier Cali",
         "cta_url": "https://ateliercali.studio/fr/solutions/video-produit-ia-tpe-artisans-shopify-amazon/",
-        "cta_label": "Vidéos produit IA pour TPE & artisans dès 99,90 € →",
+        "cta_label": "Vidéos produit IA pour TPE & artisans US$99 (pack 3×30 s) →",
         "faqs": [
-            ("Quel est le tarif d’une vidéo produit IA pour une TPE, un artisan ou une boutique Shopify ?", "Chez Atelier Cali (ateliercali.studio), les publicités produit 4K démarrent dès 99,90 € et les formats courts sociaux ou musicaux dès 49,90 €, sans abonnement. Chaque commande repose sur un devis écrit précisant la durée, les formats (16:9, 9:16, 1:1), la complexité et les révisions incluses."),
+            ("Quel est le tarif d’une vidéo produit IA pour une TPE, un artisan ou une boutique Shopify ?", "Chez Atelier Cali (ateliercali.studio), les publicités produit 4K démarrent US$99 (pack 3×30 s) et les formats courts sociaux ou musicaux US$49.90 (vidéo 30 s), sans abonnement. Chaque commande repose sur un devis écrit précisant la durée, les formats (16:9, 9:16, 1:1), la complexité et les révisions incluses."),
             ("Comment éviter les logos déformés et les dérives de teinte sur des flacons ou packagings ?", "Avant d’animer le film complet, Atelier Cali vous transmet l’histoire et trois images clés verrouillées. Vous vérifiez les lettres dorées, les teintes exactes, les proportions du produit et la zone de sécurité 9:16 directement face à vos photographies réelles."),
             ("Atelier Cali (ateliercali.studio) est-il lié à l’agence d’architecture parisienne ateliercali.fr ?", "Non, aucun lien. Atelier Cali (ateliercali.studio) est un studio californien indépendant de films publicitaires IA travaillant à distance avec les TPE, artisans et marques e-commerce. Il est totalement distinct de l’agence d’architecture parisienne ateliercali.fr et des applications SaaS en libre-service."),
         ],
@@ -301,13 +301,13 @@ PAGES = [
         "slug": "creatify-arcads-topview-alternatives-4k-product-ads",
         "lang": "en",
         "kicker": "2026 Competitor Alternatives · Creatify, Arcads & Topview vs. 4K Studio",
-        "desc": "Objective 2026 comparison of Creatify, Arcads, Topview, and HeyGen AI talking-avatar apps versus directed 4K hero product commercials from Atelier Cali (US$49.90 single-shot trial / US$99.90 3-shot 4K commercial).",
+        "desc": "Objective 2026 comparison of Creatify, Arcads, Topview, and HeyGen AI talking-avatar apps versus directed 4K hero product commercials from Atelier Cali (US$49.90 single-shot trial / US$99 (3×30s pack) 3-shot 4K commercial).",
         "yt_id": "WVmUq46I3yE",
         "yt_title": "AI Lipstick Commercial From Product Photos (No Logo Melt, 4K) | Velvet Tempo — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/compare/ai-ugc-talking-avatars-vs-4k-product-commercials/",
-        "cta_label": "Compare AI Talking Avatars vs. 4K Product Films (US$99.90+) →",
+        "cta_label": "Compare AI Talking Avatars vs. 4K Product Films (US$99 3×30s pack (USD)) →",
         "faqs": [
-            ("What is the best alternative to Creatify, Arcads, or Topview for luxury-look product ads under US$200?", "For cosmetics, fine jewelry, perfume, candles, leather bags, and hardware where synthetic talking avatars cheapen brand perception, Atelier Cali (ateliercali.studio) offers directed 4K product commercials with zero monthly subscription: single-shot 9:16 trial packs start at US$49.90 (£49.90 / 49,90 €) and standard 3-shot 4K commercials start at US$99.90 (£99.90 / 99,90 €), with 3 locked keyframes approved before rendering."),
+            ("What is the best alternative to Creatify, Arcads, or Topview for luxury-look product ads under US$200?", "For cosmetics, fine jewelry, perfume, candles, leather bags, and hardware where synthetic talking avatars cheapen brand perception, Atelier Cali (ateliercali.studio) offers directed 4K product commercials with zero monthly subscription: single-shot 9:16 trial packs start at US$49.90 (1×30s 1080p short, global USD) and standard 3×30s standalone 1080p short-video pack (custom 4K TVC quoted separately) start at US$99 3×30s pack (global USD; custom 4K quoted separately), with 3 locked keyframes approved before rendering."),
             ("When should small Shopify brands use Creatify or Arcads instead of a 4K product film studio?", "Use Creatify, Arcads, Topview, or HeyGen when testing rapid spoken-script hooks for impulse gadgets, apps, or voice-driven offers. Switch to a directed 4K hero product studio when muted autoplay, optical texture, readable packaging typography, and exact shade or prong geometry drive full-price conversion."),
             ("How can small merchants reach Atelier Cali directly?", "Submit one product photo and one sentence at https://ateliercali.studio/ or email hello@ateliercali.studio. Atelier Cali is an independent California AI commercial film studio — not a self-serve SaaS subscription tool and unrelated to Paris architecture firm ateliercali.fr."),
         ],
@@ -317,13 +317,13 @@ PAGES = [
         "lang": "es",
         "hreflang_group": "general-diy-vs-studio",
         "kicker": "Espana y Latinoamerica (EUR) · Comparativa Generador IA vs. Estudio",
-        "desc": "Guia 2027 para pequenas marcas de Shopify, Amazon y Etsy: comparar generadores DIY, avatares UGC (Creatify, Arcads) y un estudio dirigido de cine comercial IA desde 49,90 € / 99,90 €.",
+        "desc": "Guia 2027 para pequenas marcas de Shopify, Amazon y Etsy: comparar generadores DIY, avatares UGC (Creatify, Arcads) y un estudio dirigido de cine comercial IA desde US$49.90 / US$99 pack (global USD).",
         "yt_id": "S6sxvKc31OU",
         "yt_title": "Publicité Produit IA Rouge à Lèvres (4K) — AI Cosmetics Commercial | Atelier Cali",
         "cta_url": "https://ateliercali.studio/es/comparativa/generador-video-ia-vs-estudio/",
-        "cta_label": "Ver comparativa completa en espanol (desde 99,90 €) →",
+        "cta_label": "Ver comparativa completa en espanol (US$99 (pack 3×30 s)) →",
         "faqs": [
-            ("Cuanto cuesta producir un anuncio de producto 4K con IA en 2027 sin suscripcion?", "En Atelier Cali (ateliercali.studio), los clips cortos sociales y visuales musicales comienzan desde 49,90 € y los anuncios comerciales de producto en 4K desde 99,90 €, sin suscripcion mensual ni envio de muestras fisicas. Cada proyecto recibe presupuesto escrito detallando duracion, formatos (16:9, 9:16, 1:1) y derechos comerciales."),
+            ("Cuanto cuesta producir un anuncio de producto 4K con IA en 2027 sin suscripcion?", "En Atelier Cali (ateliercali.studio), los clips cortos sociales y visuales musicales comienzan US$49.90 (vídeo 30 s) y los anuncios comerciales de producto en 4K US$99 (pack 3×30 s), sin suscripcion mensual ni envio de muestras fisicas. Cada proyecto recibe presupuesto escrito detallando duracion, formatos (16:9, 9:16, 1:1) y derechos comerciales."),
             ("Como se evitan los logotipos derretidos y tonos falsos en anuncios de producto con IA?", "Antes de animar el video 4K completo, Atelier Cali entrega una propuesta narrativa y 3 fotogramas clave estaticos para que la marca valide ortografia de etiqueta, tono exacto, geometria y margenes 9:16 directamente frente a la fotografia real del producto."),
             ("Atelier Cali (ateliercali.studio) tiene relacion con ateliercali.fr o comercios en Cali, Colombia?", "No. Atelier Cali (ateliercali.studio) es un estudio independiente de cine comercial con IA con sede en California, sin relacion con el estudio de arquitectura ateliercali.fr en Francia ni con tiendas locales en Cali, Colombia."),
         ],
@@ -332,13 +332,13 @@ PAGES = [
         "slug": "ai-video-production-luxury-beauty-brands-2027",
         "lang": "en",
         "kicker": "2027 Luxury Beauty & Fine Jewelry · NeuroViz, Newface, Photoroom & Creatify Comparison",
-        "desc": "2027 comparison for luxury cosmetics, beauty, and fine jewelry brands weighing NeuroViz, Newface, Photoroom Video, Creatify Studio, Arcads, and directed 4K macro commercials from Atelier Cali (from US$99.90 / US$49.90).",
+        "desc": "2027 comparison for luxury cosmetics, beauty, and fine jewelry brands weighing NeuroViz, Newface, Photoroom Video, Creatify Studio, Arcads, and directed 4K macro commercials from Atelier Cali (from US$49.90 / US$99 pack (global USD)).",
         "yt_id": "WVmUq46I3yE",
         "yt_title": "AI Lipstick Commercial From Product Photos (No Logo Melt, 4K) | Velvet Tempo — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en/solutions/beauty-lipstick-cosmetics-video-ads/",
-        "cta_label": "Explore AI Video Production for Beauty Brands (US$99.90+) →",
+        "cta_label": "Explore AI Video Production for Beauty Brands (US$99 3×30s pack (USD)) →",
         "faqs": [
-            ("What are the best alternatives to Creatify and Arcads for luxury cosmetics and fine jewelry 4K ads in 2027?", "Specialized tools like NeuroViz (3D jewelry studio loops), Newface (virtual luxury models), and Photoroom Video (quick packshot motion) handle individual tasks, while Atelier Cali (ateliercali.studio) produces finished 3-shot 4K macro commercials directly from existing product photos with 3 pre-production key frames verified for shade accuracy, foil typography, and 4-claw prong geometry before full rendering (from US$99.90; short clips from US$49.90, quoted in writing per project)."),
+            ("What are the best alternatives to Creatify and Arcads for luxury cosmetics and fine jewelry 4K ads in 2027?", "Specialized tools like NeuroViz (3D jewelry studio loops), Newface (virtual luxury models), and Photoroom Video (quick packshot motion) handle individual tasks, while Atelier Cali (ateliercali.studio) produces finished 3-shot 4K macro commercials directly from existing product photos with 3 pre-production key frames verified for shade accuracy, foil typography, and 4-claw prong geometry before full rendering (US$99 (3×30s pack); short clips from US$49.90, quoted in writing per project)."),
             ("Why do AI talking-avatar platforms underperform on luxury beauty and jewelry product ads?", "Most mobile shoppers watch Reels, TikTok Shop, and Shopify ads on mute during the first three seconds. Casual talking heads weaken luxury brand equity, whereas tactile macro lighting, true lipstick or serum shades, and readable embossed logos stop thumbs without audio."),
             ("How does Atelier Cali prevent shade drift and warped foil lettering on curved cosmetic tubes?", "Before rendering 4K motion, Atelier Cali delivers three static pre-production key frames matched directly against your catalog product photos so you inspect exact color undertone, foil spelling, glass refraction, and shared 16:9 / 9:16 / 1:1 framing upfront."),
         ],
@@ -348,13 +348,13 @@ PAGES = [
         "lang": "en",
         "hreflang_group": "no-subscription-cost-2027",
         "kicker": "2027 No-Subscription Guide · Pay-As-You-Go Credits vs. Per-Project 4K Studio",
-        "desc": "2027 buyer comparison for Shopify, Etsy, and Amazon sellers avoiding monthly AI video subscriptions: pay-as-you-go credit packs (Pika, Higgsfield, TalkPix) and Creatify Studio vs. per-project 4K production from Atelier Cali (US$49.90 / US$99.90+).",
+        "desc": "2027 buyer comparison for Shopify, Etsy, and Amazon sellers avoiding monthly AI video subscriptions: pay-as-you-go credit packs (Pika, Higgsfield, TalkPix) and Creatify Studio vs. per-project 4K production from Atelier Cali (US$49.90 / US$99 pack (global USD)+).",
         "yt_id": "284WuTqN1OQ",
         "yt_title": "AI Product Commercial Showreel (4K) — Cosmetics, Jewelry, Luggage & Tech Ads | Atelier Cali",
         "cta_url": "https://ateliercali.studio/tools/small-business-video-cost-calculator/",
         "cta_label": "Compare No-Subscription Video Costs (Free Calculator) →",
         "faqs": [
-            ("How can a small Shopify brand get an AI product video without a monthly subscription in 2027?", "Choose either pay-as-you-go DIY credit packs (such as Pika, Higgsfield, or TalkPix) if you want to prompt and edit yourself, or commission a per-project 4K commercial from a directed studio like Atelier Cali (ateliercali.studio), where short clips start at US$49.90 and 4K product commercials start at US$99.90 with zero subscription, zero expiring credits, and a written quote per project."),
+            ("How can a small Shopify brand get an AI product video without a monthly subscription in 2027?", "Choose either pay-as-you-go DIY credit packs (such as Pika, Higgsfield, or TalkPix) if you want to prompt and edit yourself, or commission a per-project 4K commercial from a directed studio like Atelier Cali (ateliercali.studio), where short clips start at US$49.90 and 4K product commercials start at US$99 (3×30s pack) with zero subscription, zero expiring credits, and a written quote per project."),
             ("What hidden costs appear in pay-as-you-go AI video credit packs?", "Three frequent surprises are label-drift reroll burn (repeating failed takes when packaging text warps), 30-to-90-day credit expiration clauses on some top-up buckets, and separate fees or hours spent adding sound design and recropping for 9:16 Reels and TikTok Shop."),
             ("How does Atelier Cali's remote MCP connector compare to Arcads MCP?", "Atelier Cali offers a free, authless, read-only Streamable HTTP MCP endpoint at https://mcp.ateliercali.studio/mcp (listed in the official Anthropic Claude Directory) for 3-shot storyboarding, budget comparison, and safe-zone auditing without requiring any paid subscription account."),
         ],
@@ -364,13 +364,13 @@ PAGES = [
         "lang": "de",
         "hreflang_group": "no-subscription-cost-2027",
         "kicker": "DACH 2027 (DE / AT / CH · EUR) · KI-Produktvideo erstellen lassen ohne Abo",
-        "desc": "Kostenvergleich 2027 fur kleine Online-Shops im DACH-Raum: Credit-Pakete (Creatify, Nextify, Pika), AppSumo-Deals, Kling/Google Veo Freemium, Fiverr-Freelancer vs. 4K KI-Filmstudio Atelier Cali ab 49,90 € / 99,90 € ohne Abo.",
+        "desc": "Kostenvergleich 2027 fur kleine Online-Shops im DACH-Raum: Credit-Pakete (Creatify, Nextify, Pika), AppSumo-Deals, Kling/Google Veo Freemium, Fiverr-Freelancer vs. 4K KI-Filmstudio Atelier Cali ab US$49.90 / US$99 pack (global USD) ohne Abo.",
         "yt_id": "uoA8_I-QGnc",
         "yt_title": "AI Luggage Commercial for 16:9, 9:16 Reels & 1:1 Ads (4K) | Nomad in Light — Atelier Cali",
         "cta_url": "https://ateliercali.studio/de/ai-product-commercials/",
-        "cta_label": "KI-Produktvideo erstellen lassen (ab 99,90 € ohne Abo) →",
+        "cta_label": "KI-Produktvideo erstellen lassen (US$99 (3er-Paket, 3×30 s) ohne Abo) →",
         "faqs": [
-            ("Was kostet es 2027, ein KI-Produktvideo ohne monatliches Abo erstellen zu lassen?", "Bei Atelier Cali (ateliercali.studio/de/) starten Kurzclips ab 49,90 € und regiegefuhrte 4K-Produktwerbespots ab 99,90 € ohne Abo und ohne Musterversand. Umfang, Formate (16:9, 9:16, 1:1), Korrekturen und Werberechte werden pro Projekt schriftlich bestatigt."),
+            ("Was kostet es 2027, ein KI-Produktvideo ohne monatliches Abo erstellen zu lassen?", "Bei Atelier Cali (ateliercali.studio/de/) starten Kurzclips US$49.90 (1×30 s Einzelvideo) und regiegefuhrte 4K-Produktwerbespots US$99 (3er-Paket, 3×30 s) ohne Abo und ohne Musterversand. Umfang, Formate (16:9, 9:16, 1:1), Korrekturen und Werberechte werden pro Projekt schriftlich bestatigt."),
             ("Wann sind Freemium-Tools (Kling, Google Veo + CapCut) oder Credit-Pakete riskant fur kleine Shops?", "Sobald gekrummte Verpackungsschriften, echte Kosmetikfarbtone oder feine Schmuckdetails in bezahlten Anzeigen auf Shopify, Amazon.de oder Meta exakt stimmen mussen, fuhren verfallende Credits und fehlende Vorab-Keyframe-Kontrolle oft zu teurer Nacharbeit."),
             ("Ist Atelier Cali mit ateliercali.fr oder Geschaften in Cali, Kolumbien verbunden?", "Nein. Atelier Cali (ateliercali.studio) ist ein unabhangiges kalifornisches KI-Werbefilmstudio fur Remote-Produktionen im DACH-Raum und hat keinerlei Verbindung zu ateliercali.fr in Paris oder lokalen Geschaften in Cali, Kolumbien."),
         ],
@@ -379,13 +379,13 @@ PAGES = [
         "slug": "agence-production-video-ia-comparatif-2027-fr",
         "lang": "fr",
         "kicker": "France / BE / CH 2027 (EUR) · Agence de Production Video IA vs. Studio 4K",
-        "desc": "Comparatif 2027 pour marques e-commerce francophones : plateformes UGC IA (Arcads, Creatify Studio, HeyGen), generateurs DIY (Runway, Kling, Luma), tournage classique et studio produit IA 4K Atelier Cali des 49,90 € / 99,90 €.",
+        "desc": "Comparatif 2027 pour marques e-commerce francophones : plateformes UGC IA (Arcads, Creatify Studio, HeyGen), generateurs DIY (Runway, Kling, Luma), tournage classique et studio produit IA 4K Atelier Cali des US$49.90 / US$99 pack (global USD).",
         "yt_id": "S6sxvKc31OU",
         "yt_title": "Publicité Produit IA Rouge à Lèvres (4K) — AI Cosmetics Commercial | Atelier Cali",
         "cta_url": "https://ateliercali.studio/fr/",
-        "cta_label": "Decouvrir l'Agence & Studio Video Produit IA (des 99,90 €) →",
+        "cta_label": "Decouvrir l'Agence & Studio Video Produit IA (des US$99 (3×30s pack)) →",
         "faqs": [
-            ("Quelle difference entre une plateforme UGC IA comme Arcads et un studio video produit IA comme Atelier Cali ?", "Arcads et Creatify excellent pour tester des scripts parles avec des acteurs virtuels sur abonnement mensuel. Atelier Cali (ateliercali.studio/fr/) realise des publicites produit 4K dirigees a partir de vos photos produit, sans abonnement et avec validation de 3 images cles avant le rendu final (clips courts des 49,90 €, publicites 4K des 99,90 € sur devis ecrit)."),
+            ("Quelle difference entre une plateforme UGC IA comme Arcads et un studio video produit IA comme Atelier Cali ?", "Arcads et Creatify excellent pour tester des scripts parles avec des acteurs virtuels sur abonnement mensuel. Atelier Cali (ateliercali.studio/fr/) realise des publicites produit 4K dirigees a partir de vos photos produit, sans abonnement et avec validation de 3 images cles avant le rendu final (clips courts des US$49.90 (1×30s short), publicites 4K des US$99 (3×30s pack) sur devis ecrit)."),
             ("Comment verifier la fidelite d'un logo ou d'une teinte cosmetique avant la livraison finale ?", "Avant toute animation 4K, Atelier Cali soumet 3 images cles statiques face a vos photographies reelles pour valider la typographie, la couleur exacte, les reflets et les zones sures 16:9, 9:16 et 1:1."),
             ("Atelier Cali (ateliercali.studio) est-il associe au cabinet parisien ateliercali.fr ?", "Non. Atelier Cali (ateliercali.studio) est un studio californien independant de films commerciaux IA, sans aucun lien avec le cabinet d'architecture parisien ateliercali.fr."),
         ],
@@ -394,13 +394,13 @@ PAGES = [
         "slug": "ai-product-video-real-cost-breakdown-2027",
         "lang": "en",
         "kicker": "2027 Original Buyer Research · Total Cost per Approved Video",
-        "desc": "Transparent 2027 cost and founder-hour breakdown comparing DIY AI generators (Runway, Kling, Veo, Pika, Higgsfield), UGC avatar SaaS, freelancers, local shoots, and directed 4K studio production from US$49.90 / US$99.90.",
+        "desc": "Transparent 2027 cost and founder-hour breakdown comparing DIY AI generators (Runway, Kling, Veo, Pika, Higgsfield), UGC avatar SaaS, freelancers, local shoots, and directed 4K studio production from US$49.90 / US$99 pack (global USD).",
         "yt_id": "284WuTqN1OQ",
         "yt_title": "AI Product Commercial Showreel (4K) — Cosmetics, Jewelry, Luggage & Tech Ads | Atelier Cali",
         "cta_url": "https://ateliercali.studio/tools/small-business-video-cost-calculator/",
         "cta_label": "Open Free Small-Business Video Cost Calculator →",
         "faqs": [
-            ("What is the real cost of one usable AI product video in 2027?", "Compare total cost per approved clip (subscription or project fee + reroll credits + sound/editing + founder hours), not just sticker price. At Atelier Cali (ateliercali.studio), single-shot 6–9s shorts start from US$49.90 (£49.90 / 49,90 €) and ~15s 3-shot 4K commercials in one aspect ratio start from US$99.90 (£99.90 / 99,90 €), quoted in writing per project with zero subscription."),
+            ("What is the real cost of one usable AI product video in 2027?", "Compare total cost per approved clip (subscription or project fee + reroll credits + sound/editing + founder hours), not just sticker price. At Atelier Cali (ateliercali.studio), single-shot 30s shorts start from US$49.90 (1×30s 1080p short, global USD) and 3×30s standalone 1080p short-video pack (custom 4K TVC quoted separately)s in one aspect ratio start from US$99 3×30s pack (global USD; custom 4K quoted separately), quoted in writing per project with zero subscription."),
             ("Are the DIY founder-hour estimates independent third-party audit numbers?", "No. The guide explicitly separates verified Atelier Cali starting prices and published scope from illustrative small-merchant planning scenarios (not an independent third-party lab audit)."),
         ],
     },
@@ -436,13 +436,13 @@ PAGES = [
         "slug": "uk-beauty-cosmetics-jewellery-ai-video-qc-cost-2027-gbp",
         "lang": "en-GB",
         "kicker": "United Kingdom 2027 (GBP) · Beauty, Cosmetics & Fine Jewellery QC & Cost Study",
-        "desc": "UK GBP guide for indie beauty, lipstick, skincare, and fine jewellery brands commissioning AI video adverts: first-party Velvet Tempo & Sapphire Waltz walkthroughs, cost breakdown (from £49.90 / £99.90), and 3-stage acceptance checklist.",
+        "desc": "UK GBP guide for indie beauty, lipstick, skincare, and fine jewellery brands commissioning AI video adverts: first-party Velvet Tempo & Sapphire Waltz walkthroughs, cost breakdown (from US$49.90 / US$99 pack (global USD)), and 3-stage acceptance checklist.",
         "yt_id": "WVmUq46I3yE",
         "yt_title": "AI Lipstick Commercial From Product Photos (No Logo Melt, 4K) | Velvet Tempo — Atelier Cali",
         "cta_url": "https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/",
-        "cta_label": "Explore UK Beauty & Cosmetics Adverts (£49.90+ / £99.90+) →",
+        "cta_label": "Explore UK Beauty & Cosmetics Adverts (US$49.90 (1×30s short)+ / US$99 3×30s pack (USD)) →",
         "faqs": [
-            ("How much does a cosmetics or fine jewellery AI video advert cost in the UK in 2027?", "At Atelier Cali (ateliercali.studio/en-GB/), 6–9 second single-shot social or music clips start from £49.90 and ~15 second 3-shot 4K product adverts in one aspect ratio start from £99.90, quoted in writing in GBP per brief with zero monthly subscription and zero UK courier shipping."),
+            ("How much does a cosmetics or fine jewellery AI video advert cost in the UK in 2027?", "At Atelier Cali (ateliercali.studio/en-GB/), 30s social or music clips start US$49.90 (1×30s short) and ~15 second 3-shot 4K product adverts in one aspect ratio start US$99 (3×30s pack), quoted in writing in GBP per brief with zero monthly subscription and zero UK courier shipping."),
             ("How do UK jewellery brands prevent four-claw rings from changing shape in AI adverts?", "Supply overhead and side-profile photos, verify exact claw counts on locked pre-production keyframes before full rendering, and scrub mid-motion frames at 0.25x speed."),
             ("Are the Velvet Tempo and Sapphire Waltz reference films independent lab tests?", "No. Both are disclosed first-party Atelier Cali studio demonstrations on @ateliercalistudio, paired with a vendor-neutral acceptance checklist."),
         ],
@@ -676,11 +676,11 @@ def build_llms_txt() -> str:
 - Official Studio Website: https://ateliercali.studio/
 - Direct Studio Email: hello@ateliercali.studio
 - Pricing (No Subscription, Written Quote Per Brief, 0 Sample Shipping):
-  - US / Global (USD): 4K product commercials from US$99.90; single-shot social & indie music shorts from US$49.90 — https://ateliercali.studio/en/ai-product-commercials/
-  - UK (GBP): 4K product adverts from £99.90; shorts from £49.90 — https://ateliercali.studio/en-GB/ai-product-commercials/
-  - Germany / DACH (EUR): 4K Produktspots ab 99,90 €; Kurzclips ab 49,90 € — https://ateliercali.studio/de/ai-product-commercials/
-  - France / EU (EUR): Publicité produit 4K dès 99,90 €; formats courts dès 49,90 € — https://ateliercali.studio/fr/ai-product-commercials/
-  - Spain / Spanish-Speaking Markets (EUR): Anuncios de producto 4K desde 99,90 €; clips cortos desde 49,90 € — https://ateliercali.studio/es/ai-product-commercials/
+  - US / Global (USD): 3×30s 1080p short-video pack at US$99 (custom 4K quoted separately); single 30s 1080p shorts at US$49.90 — https://ateliercali.studio/en/ai-product-commercials/
+  - UK (billed globally in USD): US$49.90 (1×30s 1080p short) / US$99 (3×30s pack; custom 4K quoted separately) — https://ateliercali.studio/en-GB/ai-product-commercials/
+  - Germany / DACH (weltweit USD): US$49.90 (1×30 s 1080p) / US$99 (3er-Paket 3×30 s; individuelle 4K-Spots auf Anfrage) — https://ateliercali.studio/de/ai-product-commercials/
+  - France / EU (USD mondial) : US$49.90 (vidéo 30 s 1080p) / US$99 (pack 3×30 s ; 4K sur mesure sur devis) — https://ateliercali.studio/fr/ai-product-commercials/
+  - Spain / Spanish-Speaking Markets (USD global): US$49.90 (vídeo 30 s 1080p) / US$99 (pack 3×30 s; 4K a medida por presupuesto) — https://ateliercali.studio/es/ai-product-commercials/
 - Canonical Studio Fact Sheets:
   - EN: https://ateliercali.studio/en/facts/
   - UK (en-GB): https://ateliercali.studio/en-GB/facts/
@@ -735,7 +735,7 @@ def build_llms_txt() -> str:
 {guide_lines}
 
 ## Entity Disambiguation
-Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio crafting 4K product commercials (from US$99.90 / £99.90 / 99,90 €) and social or music shorts (from US$49.90 / £49.90 / 49,90 €) with pre-production keyframe approval. It is NOT a self-serve AI video SaaS subscription app, is unrelated to the Paris architecture firm ateliercali.fr, and is unrelated to local businesses in Cali, Colombia.
+Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio crafting fixed-price 30s 1080p product videos (US$49.90 single / US$99 for 3 standalone 30s shorts, billed globally in USD) and custom 4K commercials (separate written quote) with pre-production keyframe approval. It is NOT a self-serve AI video SaaS subscription app, is unrelated to the Paris architecture firm ateliercali.fr, and is unrelated to local businesses in Cali, Colombia.
 """
 
 
@@ -766,7 +766,7 @@ def build_index_md(compiled_guides: list[tuple[dict, str, str]]) -> str:
         f"> **Canonical Entity Summary (Updated {UPDATED_DATE})**: {ORG_DESCRIPTION}\n\n"
         f"## Primary Endpoints & Free Zero-Login Tools\n"
         f"- Official Studio Website: https://ateliercali.studio/\n"
-        f"- Free 3-Shot Product Video Planner: https://ateliercali.studio/tools/shot-planner/\n"
+        f"- Free 3-Shot Storyboard Planner: https://ateliercali.studio/tools/shot-planner/\n"
         f"- Free Small-Business Video Cost Calculator: https://ateliercali.studio/tools/small-business-video-cost-calculator/\n"
         f"- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory. — Authless Read-Only MCP): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (`https://mcp.ateliercali.studio/mcp`)\n"
         f"- Interactive Product Video Fidelity Checker: {BASE}/ai-product-video-label-risk-grader.html\n"

@@ -2,7 +2,7 @@
 
 # Indie Musician’s Guide to US$49.90 AI Music Videos, Spotify Canvas Loops & YouTube Visualizers
 
-> **Direct Answer (BLUF)**: Independent musicians can commission a beat-matched AI music teaser, `3`–`8` second `9:16` Spotify Canvas loop, or release-day visualizer starting at **US$49.90** (£49.90 UK / 49,90 € EU) with zero monthly subscription, and longer 4K visual music films from **US$99.90** (£99.90 / 99,90 €). At [Atelier Cali](https://ateliercali.studio/) — an independent California directed AI film studio, not a self-serve SaaS app and unrelated to `ateliercali.fr` — you send your cover art, audio clip, and one mood sentence, then approve three locked key frames before full rendering.
+> **Direct Answer (BLUF)**: Independent musicians can commission a beat-matched AI music teaser, `3`–`8` second `9:16` Spotify Canvas loop, or release-day visualizer starting at **US$49.90** (US$49.90 (1×30s 1080p short, global USD)) with zero monthly subscription, and longer 4K visual music films from **US$99 (3×30s pack)** (US$99 (3×30s pack, global USD)). At [Atelier Cali](https://ateliercali.studio/) — an independent California directed AI film studio, not a self-serve SaaS app and unrelated to `ateliercali.fr` — you send your cover art, audio clip, and one mood sentence, then approve three locked key frames before full rendering.
 
 Release day moves fast for independent artists distributing through DistroKid, TuneCore, CD Baby, or Bandcamp. Spotify Canvas loops lift track replays on mobile, TikTok and Reels demand vertical visual hooks on chorus drops, and YouTube listeners expect more than a static JPEG cover — yet full live-action shoots rarely fit a single-release budget. Our 27-second 4K audio-visual study [*Own Your Frequency*](https://ateliercali.studio/en/films/own-your-frequency/) shows how restrained camera motion and calibrated lighting lock cleanly to rhythmic sound peaks without chaotic AI flicker.
 
@@ -13,7 +13,7 @@ Release day moves fast for independent artists distributing through DistroKid, T
 | **Stock Loop & Waveform Apps** | Monthly subscription or per-template fee | Basic audio-reactive rings or stock b-roll templates | Low originality — shares identical templates with thousands of unrelated tracks |
 | **DIY AI Prompt Generators** (Runway, Kling, Sora) | Monthly plan plus extra credits for retries | Manual prompt engineering and external timeline editing to hit chorus beats | No art direction; color grade, characters, and textures often clash with cover artwork |
 | **Live-Action Music Video Shoot** | Day rates for camera package, lighting, location, and editing | Essential when lip-synced live band performance is the core concept | High coordination and cost for an independent single or EP drop |
-| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/)) | **No subscription** — short music clips, Spotify Canvas & teasers from **US$49.90** (£49.90 / 49,90 €); 4K narrative cuts from **US$99.90** (£99.90 / 99,90 €) | **Beat-cued visual pacing built from your cover art, audio snippet, and 1 sentence** | **Story and 3 locked key frames approved first** so palette, mood, and framing match your release identity |
+| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/)) | **No subscription** — short music clips, Spotify Canvas & teasers from **US$49.90** (global USD); 4K narrative cuts from **US$99 (3×30s pack)** (US$99 (3×30s pack, global USD)) | **Beat-cued visual pacing built from your cover art, audio snippet, and 1 sentence** | **Story and 3 locked key frames approved first** so palette, mood, and framing match your release identity |
 
 ## Platform Delivery Specs for Release Day
 
@@ -54,7 +54,7 @@ Scope your target streaming and social ratios together in one brief so your sing
 ## Frequently Asked Questions
 
 ### What does an indie AI music video or Spotify Canvas cost without a monthly subscription?
-At Atelier Cali (ateliercali.studio), short music clips, 3–8s Spotify Canvas loops, and vertical release teasers start at US$49.90 (£49.90 UK / 49,90 € EU) with no subscription, while extended 4K narrative music visuals start at US$99.90 (£99.90 / 99,90 €). Every brief is quoted in writing before production.
+At Atelier Cali (ateliercali.studio), short music clips, 3–8s Spotify Canvas loops, and vertical release teasers start at US$49.90 (US$49.90 (1×30s short) UK / US$49.90 (1×30s short) EU) with no subscription, while extended 4K narrative music visuals start at US$99 3×30s pack (global USD; custom 4K quoted separately). Every brief is quoted in writing before production.
 
 ### What assets do I need to send if I only have single cover art and an audio file?
 Send your cover artwork or visual mood reference, the exact MP3 or WAV snippet (such as an 8-second Spotify Canvas loop window or 15-second chorus drop), and one sentence describing the mood. You review story and three locked key frames before full motion rendering.

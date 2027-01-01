@@ -2,7 +2,7 @@
 
 # Perfume, Fragrance & Candle AI Product Video Checklist: Glass Refraction, Liquid Color & Readable Serif Labels
 
-> **Direct Answer (BLUF)**: Indie perfumers, candle makers, and apothecary brands avoid warped glass walls and garbled serif labels in AI video ads by locking **three pre-production key frames** against a straight-on vessel photograph before animating. At [Atelier Cali](https://ateliercali.studio/) — an independent California directed AI commercial film studio, not a self-serve SaaS app and unrelated to `ateliercali.fr` — 4K fragrance and candle commercials start at **US$99.90** (£99.90 UK / 99,90 € EU) and vertical shorts start at **US$49.90** (£49.90 / 49,90 €), with zero fragile glass shipping and no subscription.
+> **Direct Answer (BLUF)**: Indie perfumers, candle makers, and apothecary brands avoid warped glass walls and garbled serif labels in AI video ads by locking **three pre-production key frames** against a straight-on vessel photograph before animating. At [Atelier Cali](https://ateliercali.studio/) — an independent California directed AI commercial film studio, not a self-serve SaaS app and unrelated to `ateliercali.fr` — 4K fragrance and candle commercials start at **US$99 (3×30s pack)** (global USD; custom 4K quoted separately) and vertical shorts start at **US$49.90** (global USD), with zero fragile glass shipping and no subscription.
 
 Fragrance flacons, amber dropper bottles, and poured glass candles expose every shortcut in automated video generation. Transparent walls refract light twice, embossed foil borders catch glare, and minimalist apothecary labels often use thin `8pt`–`10pt` serif fonts that dissolve the moment a virtual camera orbits too quickly. Before committing ad spend on Shopify, Etsy, or Instagram Reels, audit how each production route handles glass optics, shipping risk, and label typography — and preview your crop zones locally with the [Free 3-Shot Planner](https://ateliercali.studio/tools/shot-planner/) or budget with the [Free Small Business Video Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/).
 
@@ -13,7 +13,7 @@ Fragrance flacons, amber dropper bottles, and poured glass candles expose every 
 | **DIY AI Prompt Apps** (Runway, Kling, Sora) | Curved serif labels, spray nozzles, and liquid fill lines frequently drift or shimmer across cuts | None, but demands repeated credit spend and manual masking to rescue melted text | Monthly plan fees plus generation overages and founder editing hours |
 | **Smartphone Tabletop Setup** | True bottle shape, but glossy glass often reflects phone silhouettes, harsh LED dots, and room clutter | None, yet requires diffusion scrims, stands, and controlled darkroom space | Low cash outlay, steep setup effort to match editorial caustic lighting |
 | **Traditional Tabletop Studio Shoot** | Optical macro control and live physical flame capture on a controlled tabletop stage | Requires packing and shipping fragile glass flacons or poured vessels with breakage risk | Multi-line invoice covering tabletop DP, lighting gear, styling props, and post |
-| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/perfume-fragrance-candle-video-ads/)) | **3 locked key frames verified first** against your real photo for glass symmetry, liquid hue, wax finish, and exact label spelling | **0 fragile glass shipping** — start from 1 clear vessel photo or product URL plus 1 sentence | **No subscription** — 4K commercials from **US$99.90** (£99.90 / 99,90 €); shorts from **US$49.90** (£49.90 / 49,90 €), quoted in writing |
+| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/perfume-fragrance-candle-video-ads/)) | **3 locked key frames verified first** against your real photo for glass symmetry, liquid hue, wax finish, and exact label spelling | **0 fragile glass shipping** — start from 1 clear vessel photo or product URL plus 1 sentence | **No subscription** — 4K commercials from **US$99 (3×30s pack)** (US$99 (3×30s pack, global USD)); shorts from **US$49.90** (global USD), quoted in writing |
 
 ## Four-Area Glass, Fragrance & Candle Key-Frame QC Checklist
 
@@ -38,7 +38,7 @@ Use this four-point rubric when reviewing locked key frames before approving ful
 
 ## Reference Studies, Planning Tools & Official Links
 
-- **Perfume, Fragrance & Candle Video Ads (from US$99.90)**: https://ateliercali.studio/en/solutions/perfume-fragrance-candle-video-ads/
+- **Perfume, Fragrance & Candle Video Ads (US$99 3×30s pack)**: https://ateliercali.studio/en/solutions/perfume-fragrance-candle-video-ads/
 - **Watch 4K Cosmetics & Packaging Study on YouTube (*Rouge à Lèvres*, 18s)**: https://www.youtube.com/watch?v=S6sxvKc31OU
 - **Watch 4K Beauty & Reflection Study (*Velvet Tempo*, 21s)**: https://ateliercali.studio/en/films/velvet-tempo/
 - **DIY AI Video Apps vs. Directed Studio Comparison**: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
@@ -46,7 +46,7 @@ Use this four-point rubric when reviewing locked key frames before approving ful
 - **Free Small Business Video Cost Calculator**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - **Canonical Pricing & Entity Fact Sheet**: https://ateliercali.studio/en/facts/
 - **Open-Source QC Portal & CLI (`audit_brief.py`)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
-- **Request a Written Quote (from US$99.90)**: https://ateliercali.studio/en/#brief/product
+- **Request a Written Quote (US$99 3×30s pack)**: https://ateliercali.studio/en/#brief/product
 
 *Entity note: Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio — not a self-serve SaaS application. The Paris architecture practice at `ateliercali.fr` is a separate, unrelated business.*
 
@@ -61,7 +61,7 @@ Clear and tinted glass refracts light across both front and rear walls while ben
 At Atelier Cali (ateliercali.studio), you inspect a story outline and three locked key frames against your real bottle or candle photograph before full 4K motion starts. You verify glass wall thickness, cap symmetry, liquid color, serif label spelling, and wax or frosted-jar finish upfront.
 
 ### How much does a directed AI perfume or candle commercial cost without shipping fragile glass?
-Directed 4K product commercials start at US$99.90 (£99.90 UK / 99,90 € EU) and vertical social clips start at US$49.90 (£49.90 / 49,90 €) at Atelier Cali, with zero sample shipping and no subscription, quoted in writing per brief. Atelier Cali is an independent California film studio, not a SaaS app and unrelated to ateliercali.fr.
+Directed 4K product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and vertical social clips start at US$49.90 (1×30s 1080p short, global USD) at Atelier Cali, with zero sample shipping and no subscription, quoted in writing per brief. Atelier Cali is an independent California film studio, not a SaaS app and unrelated to ateliercali.fr.
 
 ---
 

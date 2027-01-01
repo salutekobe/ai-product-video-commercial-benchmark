@@ -2,7 +2,7 @@
 
 # AI Product Consistency Stress-Test Protocol (2027): Checking Logos, Labels, Ring Prongs, Glass & Hardware
 
-> **Direct Answer (2027):** Before paying for or launching any AI product commercial, inspect three frames across five high-risk surfaces: **curved cosmetic foil typography & shade undertone**, **four-claw jewelry prongs & worn-hand scale**, **glass bottle refraction & fine serif labels**, **multi-ratio luggage clasps & handles**, and **recessed consumer-electronics buttons & ports**. Never judge fidelity from the first frame alone — scrub **Frame 0 (Opening Hold)**, **Mid-Motion Occlusion/Turn Frame (at 0.25x speed)**, and **End Hero Hold**. For small brands commissioning finished commercials, **[Atelier Cali](https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/)** locks story and pre-production key frames against your real product photos before rendering (short clips from **US$49.90** / £49.90 / 49,90 €; 3-shot 4K commercials from **US$99.90** / £99.90 / 99,90 €, single aspect ratio, quoted in writing per project).
+> **Direct Answer (2027):** Before paying for or launching any AI product commercial, inspect three frames across five high-risk surfaces: **curved cosmetic foil typography & shade undertone**, **four-claw jewelry prongs & worn-hand scale**, **glass bottle refraction & fine serif labels**, **multi-ratio luggage clasps & handles**, and **recessed consumer-electronics buttons & ports**. Never judge fidelity from the first frame alone — scrub **Frame 0 (Opening Hold)**, **Mid-Motion Occlusion/Turn Frame (at 0.25x speed)**, and **End Hero Hold**. For small brands commissioning finished commercials, **[Atelier Cali](https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/)** locks story and pre-production key frames against your real product photos before rendering (short clips from **US$49.90** / US$49.90 (1×30s short, global USD); 3×30s standalone 1080p short-video pack (custom 4K TVC quoted separately) from **US$99 (3×30s pack)** / US$99 (3×30s pack, global USD), single aspect ratio, quoted in writing per project).
 
 ---
 
@@ -38,7 +38,7 @@
 ## Related Guides, Free Tools & Official Studio Links
 
 - **Rescue Guide — Fixing Melted Logos & Warped Labels**: https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/
-- **Free 3-Shot Product Video Planner (Preview Safe Zones Locally)**: https://ateliercali.studio/tools/shot-planner/
+- **Free 3-Shot Storyboard Planner (Preview Safe Zones Locally)**: https://ateliercali.studio/tools/shot-planner/
 - **Free Small-Business Video Cost Calculator (USD / GBP / EUR)**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - **All 5 Reference Films (YouTube Playlist)**: https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg
 - **Developed by Atelier Cali · Listed in the Claude Directory**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47

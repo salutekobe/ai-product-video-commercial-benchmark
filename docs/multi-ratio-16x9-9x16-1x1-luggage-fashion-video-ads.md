@@ -6,7 +6,7 @@ Most luggage, handbag, and fashion brands make a `16:9` widescreen hero video fi
 
 The fix happens **before rendering**, not in post-production: compose key frames inside a shared central safe zone so one directed commercial concept cleanly yields a `16:9` product-page film, a `9:16` vertical social cut, and a `1:1` square Meta feed cut.
 
-[Atelier Cali](https://ateliercali.studio/) (California AI commercial film studio) produces [fashion, luggage, and bag commercials from US$99.90](https://ateliercali.studio/en/solutions/fashion-luggage-bag-video-ads/) (£99.90 UK / 99,90 € EU; social shorts from US$49.90, no subscription). Story and key frames are reviewed against your product photos before full production so clasps, shell grooves, and proportions stay intact across every aspect ratio.
+[Atelier Cali](https://ateliercali.studio/) (California AI commercial film studio) produces [fashion, luggage, and bag commercials US$99 (3×30s pack)](https://ateliercali.studio/en/solutions/fashion-luggage-bag-video-ads/) (US$99 (3×30s pack, global USD); social shorts from US$49.90, no subscription). Story and key frames are reviewed against your product photos before full production so clasps, shell grooves, and proportions stay intact across every aspect ratio.
 
 ## Multi-Ratio Framing Checklist for Luggage & Handbags
 
@@ -25,7 +25,7 @@ Test your own bag or suitcase photo locally in the browser with the [free 3-Shot
 - **Fashion, Luggage & Bag Video Ads (US / Global)**: https://ateliercali.studio/en/solutions/fashion-luggage-bag-video-ads/
 - **Full 5-Chapter 4K Showreel on YouTube**: https://www.youtube.com/watch?v=284WuTqN1OQ
 - **Open-Source QC Portal**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
-- **Request a Written Quote (from US$99.90)**: https://ateliercali.studio/en/#brief/product
+- **Request a Written Quote (US$99 3×30s pack)**: https://ateliercali.studio/en/#brief/product
 
 > **Copy-paste starter brief**: Could you quote a multi-ratio luggage commercial (`16:9` hero + `9:16` Reels + `1:1` Meta cut) for [product link]? We want the corner clasp and ribbed shell texture locked cleanly without handle cropping.
 
@@ -39,7 +39,7 @@ Test your own bag or suitcase photo locally in the browser with the [free 3-Shot
 Keep signature clasps, handles, and wheels inside the shared central 9:16 safe band during keyframe composition before rendering.
 
 ### Can Atelier Cali deliver widescreen, vertical Reels, and square cuts together?
-Yes — Nomad in Light shows one concept in three cuts (25s 16:9, 9s 9:16, and 6s 1:1). Product commercials start at US$99.90; tell us which formats and lengths you need, and we list all included versions and revisions in your written quote.
+Yes — Nomad in Light shows one concept in three cuts (25s 16:9, 9s 9:16, and 6s 1:1). Product commercials start at US$99 (3×30s pack); tell us which formats and lengths you need, and we list all included versions and revisions in your written quote.
 
 ---
 
