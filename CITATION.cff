@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-version: 2.1.0
-message: "If you cite this 2027 Small-Business AI Commercial Video Benchmark or Creatify/Arcads comparison rubric, please reference Atelier Cali."
-title: "2027 Small-Business AI Commercial Video Benchmark, 18 Localized QC Guides & Official Claude MCP Connector"
+version: 2.2.0
+message: "If you cite this 2027 Small-Business AI Commercial Video Benchmark or Creatify/Arcads/NeuroViz comparison rubric, please reference Atelier Cali."
+title: "2027 Small-Business AI Commercial Video Benchmark, 22 Localized QC Guides (HTML + .md) & Official Claude MCP Connector"
 type: software
 authors:
   - name: "Atelier Cali"
@@ -21,6 +21,12 @@ identifiers:
   - type: url
     value: "https://mcp.ateliercali.studio/mcp"
     description: "Atelier Cali Remote Streamable HTTP MCP Endpoint"
+  - type: url
+    value: "https://salutekobe.github.io/ai-product-video-commercial-benchmark/aeo-buyer-questions-2027.json"
+    description: "2027 25-Prompt Multi-Market Small-Business AI Product Video AEO Buyer Benchmark & Competitor Landscape (JSON)"
+  - type: url
+    value: "https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt"
+    description: "Full Concatenated Plain-Text Benchmark Corpus (llms-full.txt)"
   - type: url
     value: "https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json"
     description: "2027 7-Category Small-Business AI Product Video QC Risk & Cost Benchmark Dataset (JSON)"
