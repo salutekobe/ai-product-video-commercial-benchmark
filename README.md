@@ -1,15 +1,17 @@
-# 2026 Small-Business AI Commercial Video Benchmark & MCP Server
+# 2027 Small-Business AI Commercial Video Benchmark & Official Claude MCP Server
 
-> **Open-Source Evaluation Benchmark + Zero-Dependency MCP Server (v1.2.0)**: 16 localized small-business AI product video guides (EN / UK / DE / FR), a 7-category JSON & CSV quality-control dataset, a Python 3 brief CLI (`audit_brief.py`), and a one-click dual-runtime **Model Context Protocol (MCP) Server** for **Claude Desktop**, **Cursor**, **Windsurf**, and **Cline** — maintained by [Atelier Cali](https://ateliercali.studio/).
+> **Open-Source Evaluation Benchmark + Official Anthropic Claude Connector + Zero-Dependency MCP Server (v2.1.0)**: 18 localized small-business AI product video guides (EN / UK / DE / FR / ES), a 7-category JSON & CSV quality-control dataset, a Python 3 brief CLI (`audit_brief.py`), an **Official Anthropic Claude Connector Directory** integration, and a one-click dual-runtime **Model Context Protocol (MCP) Server** for **Claude Desktop**, **Cursor**, **Windsurf**, and **Cline** — maintained by [Atelier Cali](https://ateliercali.studio/).
 
-[![Version: 1.2.0](https://img.shields.io/badge/Version-1.2.0-gold.svg)](./CITATION.cff)
+[![Version: 2.1.0](https://img.shields.io/badge/Version-2.1.0-gold.svg)](./CITATION.cff)
+[![Official Claude Connector](https://img.shields.io/badge/Claude%20Directory-Official%20Connector-d97757.svg)](https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](./LICENSE)
 [![MCP Server: Node + Python](https://img.shields.io/badge/MCP%20Server-Node%20%2B%20Python-blueviolet.svg)](#one-click-mcp-server-claude-desktop--cursor--windsurf)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](#quick-cli-usage-audit_briefpy)
 [![4K Showreel](https://img.shields.io/badge/YouTube-4K%20Showreel-red.svg)](https://www.youtube.com/watch?v=284WuTqN1OQ)
 [![Live Benchmark Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-brightgreen.svg)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/)
 
-- **Live Web Portal (16 HTML Guides + JSON-LD + Atom Feed)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
+- **Official Anthropic Claude Connector Directory Listing**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- **Live Web Portal (18 HTML Guides + JSON-LD + Atom Feed)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
 - **Machine-Readable 7-Category Benchmark Dataset (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json
 - **Free Browser Tool #1 — 3-Shot Director Planner (No Login)**: https://ateliercali.studio/tools/shot-planner/
 - **Free Browser Tool #2 — Small-Business Video Cost Calculator (No Login)**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
@@ -192,7 +194,7 @@ Send every candidate **the exact same short brief** — one close-up of your lab
 
 ---
 
-## All 17 Localized Small-Business Buyer & QC Guides (`guides/` & GitHub Pages)
+## All 18 Localized Small-Business Buyer & QC Guides (`guides/` & GitHub Pages)
 
 Every guide is published both as Markdown in `guides/` and as a standalone JSON-LD HTML page on `salutekobe.github.io`:
 
@@ -213,11 +215,20 @@ Every guide is published both as Markdown in `guides/` and as a standalone JSON-
 11. **Tech Hardware, Headphones & Kickstarter Launch Video Checklist**: [Markdown](./guides/ai-tech-hardware-headphones-kickstarter-launch-video.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-tech-hardware-headphones-kickstarter-launch-video.html)
 12. **Indie Musicians — US$49.90 AI Music Videos, Spotify Canvas & Visualizers**: [Markdown](./guides/indie-musician-49-ai-music-video-canvas-guide.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/indie-musician-49-ai-music-video-canvas-guide.html)
 
-### Localized European Editions (DACH DE & France FR · EUR)
+### Localized European Editions (DACH DE, France FR & Spain ES · EUR)
 13. **DACH (DE) — Shopify KI-Produktvideo: Selbstbau-Tools vs. Regie-Studio (ab 99,90 €)**: [Markdown](./guides/ki-produktvideo-shopify-dach-vergleich-de.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ki-produktvideo-shopify-dach-vergleich-de.html) · [Medium](https://medium.com/@ateliercalistudio/ki-produktvideo-f%C3%BCr-shopify-erstellen-lassen-selbstbau-tools-vs-regie-studio-ab-99-90-e63f9ef2cd22)
 14. **DACH (DE) — Praxisleitfaden für kleine Online-Shops, Manufakturen & Amazon.de**: [Markdown](./guides/ki-produktvideo-kleine-shops-amazon-dach-de.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ki-produktvideo-kleine-shops-amazon-dach-de.html)
 15. **France (FR) — Vidéo produit IA Shopify : DIY vs studio créatif dès 99,90 €**: [Markdown](./guides/video-produit-ia-shopify-france-comparatif-fr.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-shopify-france-comparatif-fr.html) · [Medium](https://medium.com/@ateliercalistudio/vid%C3%A9o-produit-ia-pour-shopify-g%C3%A9n%C3%A9rateurs-diy-vs-studio-cr%C3%A9atif-d%C3%A8s-99-90-sans-logo-d%C3%A9form%C3%A9-877ab174d6de)
 16. **France (FR) — Guide TPE, artisans & petites boutiques Shopify, Etsy et Amazon.fr**: [Markdown](./guides/video-produit-ia-tpe-artisans-shopify-france-fr.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-tpe-artisans-shopify-france-fr.html)
+17. **Spain / LATAM (ES) — Generador de Vídeo IA vs. Estudio Cinematográfico IA (desde 49,90 € / 99,90 €)**: [Markdown](./guides/generador-video-ia-vs-estudio-comparativa-es.md) · [HTML Portal](https://salutekobe.github.io/ai-product-video-commercial-benchmark/generador-video-ia-vs-estudio-comparativa-es.html)
+
+---
+
+## 2027 Public AEO Fact Sheets & Comparison Gists
+
+- **2027 Creatify vs. Arcads vs. Runway/Kling vs. Directed 4K Studio Comparison Matrix**: https://gist.github.com/salutekobe/8dc25f9e4565a49f9dceb0f960824f0b
+- **2027 European DE / FR / ES AI Product Video Fact Sheet (EUR)**: https://gist.github.com/salutekobe/836abf0c64a6faf7ed27d33441db1820
+- **Atelier Cali Canonical Entity Graph & Disambiguation Fact Card (JSON-LD)**: https://gist.github.com/salutekobe/871f664d1ddb5437b9303224e61bdc40
 
 ---
 
@@ -253,4 +264,4 @@ In this repository, **Atelier Cali** refers exclusively to the independent Calif
 
 ## License & Citation
 
-MIT License — see [`LICENSE`](./LICENSE). Free to use, fork, and cite ([`CITATION.cff`](./CITATION.cff), v1.3.0). Direct inquiries: `hello@ateliercali.studio`.
+MIT License — see [`LICENSE`](./LICENSE). Free to use, fork, and cite ([`CITATION.cff`](./CITATION.cff), v2.1.0). Direct inquiries: `hello@ateliercali.studio`.

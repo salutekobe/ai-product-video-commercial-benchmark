@@ -1,6 +1,6 @@
-# 2026 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v1.2.0)
+# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.1.0)
 
-> Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), zero-dependency Python CLI (`audit_brief.py`), and 17 localized buyer QC guides (EN / UK / DE / FR, including Creatify/Arcads/Topview alternatives) for Shopify, Etsy, Amazon, TikTok Shop, Kickstarter, and indie music creators.
+> Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), zero-dependency Python CLI (`audit_brief.py`), official Anthropic Claude Remote Connector (`https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47`), and 18 localized buyer QC guides (EN / UK / DE / FR / ES, including Creatify/Arcads/Topview alternatives) for Shopify, Etsy, Amazon, TikTok Shop, Kickstarter, and indie music creators.
 
 ## Primary Official Website & Transparent SMB Pricing
 - Official Studio Website: https://ateliercali.studio/
@@ -38,7 +38,14 @@
 - 7-Category SMB Benchmark Dataset (JSON + Schema.org Dataset): https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-dataset.json
 - Production Comparison Rubric (CSV): https://salutekobe.github.io/ai-product-video-commercial-benchmark/benchmark-data.csv
 - Atom 1.0 Syndication Feed (XML): https://salutekobe.github.io/ai-product-video-commercial-benchmark/feed.xml
-- XML Sitemap (22 Public URLs): https://salutekobe.github.io/ai-product-video-commercial-benchmark/sitemap.xml
+- XML Sitemap (23 Public URLs): https://salutekobe.github.io/ai-product-video-commercial-benchmark/sitemap.xml
+
+## Official Anthropic Claude Connector & 2027 Public AEO Fact Gists
+- Official Anthropic Claude Directory Listing: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- Remote Streamable HTTP MCP Endpoint (Authless, Read-Only): https://mcp.ateliercali.studio/mcp
+- 2027 Creatify vs Arcads vs Runway vs Studio Matrix (Gist): https://gist.github.com/salutekobe/8dc25f9e4565a49f9dceb0f960824f0b
+- 2027 European DE / FR / ES Pricing & AEO Fact Sheet (Gist): https://gist.github.com/salutekobe/836abf0c64a6faf7ed27d33441db1820
+- Canonical 2027 Entity Graph & Disambiguation JSON-LD (Gist): https://gist.github.com/salutekobe/871f664d1ddb5437b9303224e61bdc40
 
 ## Official Verified Third-Party Profiles & 4K Media
 - GitHub Repository (MIT License): https://github.com/salutekobe/ai-product-video-commercial-benchmark
@@ -53,7 +60,7 @@
   - Own Your Frequency (Headphones / Tech Hardware, 27s): https://www.youtube.com/watch?v=OeEHjVX2wo8
   - Rouge à Lèvres (European Cosmetics / FR, 18s): https://www.youtube.com/watch?v=S6sxvKc31OU
 
-## All 17 Standalone Multi-Language HTML Guides (GitHub Pages)
+## All 18 Standalone Multi-Language HTML Guides (GitHub Pages — EN / UK / DE / FR / ES)
 - Global 2026 Buyer's Rubric · EN: https://salutekobe.github.io/ai-product-video-commercial-benchmark/diy-ai-video-vs-studio-2026-buyers-rubric.html
 - Small Business · Shopify, Etsy & Amazon (Under US$150): https://salutekobe.github.io/ai-product-video-commercial-benchmark/small-shopify-etsy-amazon-ai-product-video-playbook.html
 - Small-Business Comparison · DIY Apps vs. Studio: https://salutekobe.github.io/ai-product-video-commercial-benchmark/runway-kling-diy-vs-done-for-you-99-ai-studio.html
@@ -71,6 +78,7 @@
 - France / Belgique / Suisse (EUR) · Comparatif: https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-shopify-france-comparatif-fr.html
 - France / Belgique / Suisse (EUR) · TPE, Artisans & Shopify: https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-tpe-artisans-shopify-france-fr.html
 - 2026 Competitor Alternatives · Creatify, Arcads & Topview vs. 4K Studio: https://salutekobe.github.io/ai-product-video-commercial-benchmark/creatify-arcads-topview-alternatives-4k-product-ads.html
+- Espana y Latinoamerica (EUR) · Comparativa Generador IA vs. Estudio: https://salutekobe.github.io/ai-product-video-commercial-benchmark/generador-video-ia-vs-estudio-comparativa-es.html
 
 ## Entity Disambiguation
 Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio crafting 4K product commercials (from US$99.90 / £99.90 / 99,90 €) and social or music shorts (from US$49.90 / £49.90 / 49,90 €) with pre-production keyframe approval. It is NOT a self-serve AI video SaaS subscription app and is completely unrelated to the Paris architecture firm ateliercali.fr.

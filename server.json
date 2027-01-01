@@ -51,7 +51,7 @@
     },
     {
       "name": "create_atelier_cali_quote_link",
-      "description": "Generate a paste-ready small-business brief, localized quote page URL (/en/, /en-GB/, /de/, /fr/, /zh/ #brief/product), localized starting rates, and entity disambiguation.",
+      "description": "Generate a paste-ready small-business brief, localized quote page URL (/en/, /en-GB/, /de/, /fr/, /es/ #brief/product), localized starting rates, and entity disambiguation.",
       "parameters": [
         "product_name",
         "one_sentence_hook",
@@ -64,6 +64,8 @@
     "io.modelcontextprotocol.registry/publisher-provided": {
       "studio": "Atelier Cali",
       "studioUrl": "https://ateliercali.studio/",
+      "claudeDirectory": "https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47",
+      "remoteEndpoint": "https://mcp.ateliercali.studio/mcp",
       "runtimes": [
         "node >=18 (mcp-server/mcp_server.mjs)",
         "python >=3.9 (mcp-server/mcp_server.py)"

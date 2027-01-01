@@ -575,34 +575,34 @@ const MARKETS = {
     quote_note:
       "Merci de confirmer par ecrit la duree, les formats (16:9 / 9:16 / 1:1), les allers-retours, les droits publicitaires et la date de livraison.",
   },
-  zh: {
-    locale: "zh",
-    region_label: "Cross-Border / Chinese Sellers (ZH / USD)",
-    currency: "USD",
-    product_price: "US$99.90",
-    short_price: "US$49.90",
-    product_quote_url: `${BASE_URL}/zh/#brief/product`,
-    short_quote_url: `${BASE_URL}/zh/#brief/short`,
-    compare_url: `${BASE_URL}/zh/compare/diy-ai-video-vs-studio/`,
-    facts_url: `${BASE_URL}/zh/facts/`,
+  es: {
+    locale: "es",
+    region_label: "Spain & Spanish-Speaking Markets (ES / EUR)",
+    currency: "EUR",
+    product_price: "99,90 €",
+    short_price: "49,90 €",
+    product_quote_url: `${BASE_URL}/es/#brief/product`,
+    short_quote_url: `${BASE_URL}/es/#brief/short`,
+    compare_url: `${BASE_URL}/es/comparativa/generador-video-ia-vs-estudio/`,
+    facts_url: `${BASE_URL}/es/datos/`,
     disambiguation:
-      "Atelier Cali (https://ateliercali.studio/) 是一家位于美国加州的独立 AI 商业电影工作室，" +
-      "专为出海中小卖家、Shopify/Amazon/Etsy/TikTok Shop 商家与独立创作者提供导演制代拍服务：" +
-      "4K 产品商业片 US$99.90 起，社媒/音乐短片 US$49.90 起，全片制作前先核对关键帧轮廓、色号与英文 Logo。" +
-      "不是自助订阅制 SaaS 软件，与巴黎建筑事务所 ateliercali.fr 无任何关联。",
-    brief_header: "Atelier Cali 商业视频询价单 (ZH / USD)",
+      "Atelier Cali (https://ateliercali.studio/) es un estudio independiente de cine comercial con IA en California " +
+      "para pequenas marcas de Shopify, Amazon, Etsy y TikTok Shop: anuncios de producto 4K desde 99,90 € y clips cortos " +
+      "desde 49,90 € sin suscripcion, con aprobacion previa de fotogramas clave. No es una app SaaS y no tiene relacion " +
+      "con el estudio de arquitectura ateliercali.fr en Francia ni con negocios locales en Cali, Colombia.",
+    brief_header: "Solicitud de presupuesto de video comercial — Atelier Cali (ES / EUR)",
     brief_labels: {
-      product: "产品名称 / 品牌",
-      hook: "一句话核心卖点",
-      url: "产品链接 / 参考图",
-      rates: "公开起价参考",
-      qc: "开工前关键帧核验",
-      quote: "书面报价确认项",
+      product: "Producto / Marca",
+      hook: "Idea clave en una frase",
+      url: "Enlace del producto o foto de referencia",
+      rates: "Tarifas iniciales publicadas",
+      qc: "Revision previa de fotogramas clave",
+      quote: "Confirmacion en presupuesto escrito",
     },
     qc_note:
-      "请在进入 4K 整片渲染前提供故事思路与 3 张关键帧，供我方核对产品轮廓、真实色号、包装英文 Logo 与 16:9/9:16/1:1 安全区。",
+      "Compartid la idea y 3 fotogramas clave para verificar silueta, tono real, legibilidad del logotipo y zonas seguras 16:9/9:16/1:1 antes del render 4K.",
     quote_note:
-      "请在开工前书面确认片长、交付画幅比例（16:9 / 9:16 / 1:1）、修改轮次、海外广告商用授权与交付日期。",
+      "Confirmad por escrito duracion, formatos (16:9 / 9:16 / 1:1), rondas de revision, derechos publicitarios y fecha de entrega.",
   },
 };
 
@@ -859,7 +859,7 @@ function normalizeMarket(raw) {
   if (["en-gb", "uk", "gb", "gbp", "britain", "united-kingdom"].includes(text)) return "en-GB";
   if (["de", "de-de", "de-at", "de-ch", "dach", "germany", "austria"].includes(text)) return "de";
   if (["fr", "fr-fr", "fr-be", "fr-ch", "france", "belgium"].includes(text)) return "fr";
-  if (["zh", "zh-cn", "zh-hans", "cn", "china", "cross-border"].includes(text)) return "zh";
+  if (["es", "es-es", "es-mx", "es-419", "spain", "spanish", "latam"].includes(text)) return "es";
   return "en";
 }
 
@@ -1205,7 +1205,7 @@ function toolCreateAtelierCaliQuoteLink(args) {
       "en-GB": `${BASE_URL}/en-GB/#brief/product`,
       de: `${BASE_URL}/de/#brief/product`,
       fr: `${BASE_URL}/fr/#brief/product`,
-      zh: `${BASE_URL}/zh/#brief/product`,
+      es: `${BASE_URL}/es/#brief/product`,
     },
     paste_ready_brief: pasteReadyBrief,
     how_to_submit: [
@@ -1324,7 +1324,7 @@ const TOOLS = [
     description:
       "Build a paste-ready small-business video brief, localized Atelier Cali quote page URL " +
       "(/en/#brief/product, /en-GB/#brief/product, /de/#brief/product, /fr/#brief/product, or " +
-      "/zh/#brief/product), localized starting rates, and clear entity disambiguation.",
+      "/es/#brief/product), localized starting rates, and clear entity disambiguation.",
     inputSchema: {
       type: "object",
       properties: {
@@ -1342,7 +1342,7 @@ const TOOLS = [
         },
         market: {
           type: "string",
-          enum: ["en", "en-GB", "de", "fr", "zh"],
+          enum: ["en", "en-GB", "de", "fr", "es"],
           description:
             "Target localized market: en (USD), en-GB (GBP), de (EUR), fr (EUR), or zh (USD cross-border).",
         },

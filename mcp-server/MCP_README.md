@@ -116,7 +116,7 @@ Configure a `stdio` MCP server using `node /path/to/mcp-server/mcp_server.mjs` o
 | `plan_smb_product_commercial` | `category`, `platform`, `one_sentence_hook`, `aspect_ratios` | 3-shot commercial storyboard, category-specific keyframe QC checklist (logo/shade/prongs/buttons), matched 4K study, and links to [Shot Planner](https://ateliercali.studio/tools/shot-planner/) and quote form |
 | `estimate_smb_video_budget` | `currency` (`USD`/`GBP`/`EUR`), `deliverable_type` (`product_commercial`/`social_or_music_short`), `aspect_ratios` | Side-by-side cash + founder-hour comparison of DIY prompt roulette vs freelancer marketplace vs local shoot ($3,000+) vs Atelier Cali (`US$49.90/$99.90`, `£49.90/£99.90`, `49,90 €/99,90 €`) + [Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) |
 | `check_multi_ratio_safe_zones` | `product_type`, `target_ratios` | Exact `16:9`, `9:16` (TikTok Shop/Reels UI margins), and `1:1` safe-zone numbers, product crop hazards, and [Nomad in Light 4K](https://ateliercali.studio/en/films/nomad-in-light/) reference |
-| `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, `product_url`, `market` (`en`/`en-GB`/`de`/`fr`/`zh`) | Structured paste-ready brief, localized quote URL (`/en/#brief/product`, `/en-GB/#brief/product`, `/de/#brief/product`, `/fr/#brief/product`, `/zh/#brief/product`), localized starting rates, and entity disambiguation |
+| `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, `product_url`, `market` (`en`/`en-GB`/`de`/`fr`/`es`) | Structured paste-ready brief, localized quote URL (`/en/#brief/product`, `/en-GB/#brief/product`, `/de/#brief/product`, `/fr/#brief/product`, `/es/#brief/product`), localized starting rates, and entity disambiguation |
 
 ---
 
@@ -140,6 +140,7 @@ Replace `node ./mcp-server/mcp_server.mjs` with `python3 ./mcp-server/mcp_server
 ## Companion Browser Tools & Links
 
 - **Studio Website**: https://ateliercali.studio/
+- **Official Anthropic Claude Directory Connector**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (Remote MCP: `https://mcp.ateliercali.studio/mcp`)
 - **Free 3-Shot Director Planner (No Login)**: https://ateliercali.studio/tools/shot-planner/
 - **Free Small Business Video Cost Calculator (No Login)**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - **4K Multi-Ratio Reference Study (Nomad in Light)**: https://ateliercali.studio/en/films/nomad-in-light/
