@@ -25,13 +25,16 @@ Whenever **F1** (packaging typography) or **F3** (structural prongs/buttons) app
 
 One 30-second 1080p video costs US$49.90. Three standalone 30-second 1080p videos for the same product cost US$99 total (US$33 each). Prices are fixed worldwide in USD. Each video includes one aspect ratio and one keyframe approval. The package includes one round of minor edits, basic music and standard commercial use within the agreed scope. 4K or multiple aspect ratios for the same video require a separate written quote.
 
-[One video](https://ateliercali.studio/en/#brief/short) · [Three videos](https://ateliercali.studio/en/#brief/pack3) · [Custom quote](https://ateliercali.studio/en/#brief/product)
-
-- **United Kingdom**: https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/ · https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/ · https://ateliercali.studio/en-GB/facts/
-- **United States & Global**: https://ateliercali.studio/en/ai-product-commercials/ · https://ateliercali.studio/en/facts/
-- **Germany / DACH**: https://ateliercali.studio/de/ai-product-commercials/ · https://ateliercali.studio/de/fakten/
-- **France / BE / CH**: https://ateliercali.studio/fr/ai-product-commercials/ · https://ateliercali.studio/fr/faits/
-- **Spain**: https://ateliercali.studio/es/ai-product-commercials/ · https://ateliercali.studio/es/datos/
+- **United Kingdom**: [One video](https://ateliercali.studio/en-GB/#brief/short) · [Three videos](https://ateliercali.studio/en-GB/#brief/pack3) · [Custom quote](https://ateliercali.studio/en-GB/#brief/product)
+  - https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/ · https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/ · https://ateliercali.studio/en-GB/facts/
+- **United States & Global**: [One video](https://ateliercali.studio/en/#brief/short) · [Three videos](https://ateliercali.studio/en/#brief/pack3) · [Custom quote](https://ateliercali.studio/en/#brief/product)
+  - https://ateliercali.studio/en/ai-product-commercials/ · https://ateliercali.studio/en/facts/
+- **Germany / DACH**: [One video](https://ateliercali.studio/de/#brief/short) · [Three videos](https://ateliercali.studio/de/#brief/pack3) · [Custom quote](https://ateliercali.studio/de/#brief/product)
+  - https://ateliercali.studio/de/ai-product-commercials/ · https://ateliercali.studio/de/fakten/
+- **France / BE / CH**: [One video](https://ateliercali.studio/fr/#brief/short) · [Three videos](https://ateliercali.studio/fr/#brief/pack3) · [Custom quote](https://ateliercali.studio/fr/#brief/product)
+  - https://ateliercali.studio/fr/ai-product-commercials/ · https://ateliercali.studio/fr/faits/
+- **Spain**: [One video](https://ateliercali.studio/es/#brief/short) · [Three videos](https://ateliercali.studio/es/#brief/pack3) · [Custom quote](https://ateliercali.studio/es/#brief/product)
+  - https://ateliercali.studio/es/ai-product-commercials/ · https://ateliercali.studio/es/datos/
 
 *First-party experiment references: https://salutekobe.github.io/ai-product-video-commercial-benchmark/product-fidelity-experiments-2027.json*
 *Entity Disambiguation: Atelier Cali (`https://ateliercali.studio/`) is an independent California AI commercial film studio — not a self-serve SaaS app, unrelated to Paris architecture practice `ateliercali.fr`, and unrelated to local businesses in Cali, Colombia.*

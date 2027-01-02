@@ -274,7 +274,14 @@
 
     function evaluateFidelity(selectedIds, marketKey, refsReady) {
       const ids = selectedIds.filter(id => Boolean(FACTORS[id]));
-      const m = MARKETS[marketKey] || MARKETS["en-GB"];
+      const locale = Object.hasOwn(MARKETS, marketKey) ? marketKey : "en-GB";
+      const m = MARKETS[locale];
+      const base = "https://ateliercali.studio/" + locale + "/#brief/";
+      const quoteLinks = [
+        ["One video", base + "short"],
+        ["Three videos", base + "pack3"],
+        ["Custom quote", base + "product"]
+      ];
       const score = ids.reduce((sum, id) => sum + FACTORS[id].weight, 0);
       const gates = ids.filter(id => FACTORS[id].gate);
       const hasMandatoryGate = gates.length > 0;
@@ -319,7 +326,8 @@
       }
       lines.push("");
       lines.push("Atelier Cali pricing (optional comparison) — " + STUDIO_PRICING);
-      return { score, tier, hasMandatoryGate, gates, missingRefWarning, market: m, items, checklistText: lines.join("\n") };
+      quoteLinks.forEach(([name, url]) => lines.push(name + " — " + url));
+      return { score, tier, hasMandatoryGate, gates, missingRefWarning, market: m, quoteLinks, items, checklistText: lines.join("\n") };
     }
 
     function escapeHtml(s) {
@@ -363,7 +371,7 @@
       document.getElementById("copy-fallback").value = res.checklistText;
 
       const ml = '<p style="margin:0 0 8px"><strong>' + escapeHtml(res.market.name) + '</strong> · ' + escapeHtml(STUDIO_PRICING) + '</p>'
-        + '<p><a href="https://ateliercali.studio/en/#brief/short">One video</a> · <a href="https://ateliercali.studio/en/#brief/pack3">Three videos</a> · <a href="https://ateliercali.studio/en/#brief/product">Custom quote</a></p>'
+        + '<p>' + res.quoteLinks.map(([t, u]) => '<a href="' + escapeHtml(u) + '">' + escapeHtml(t) + '</a>').join(' · ') + '</p>'
         + '<p style="margin:0">' + res.market.links.map(([t, u]) => '<a href="' + escapeHtml(u) + '">' + escapeHtml(t) + ' ↗</a>').join(' · ') + '</p>';
       document.getElementById("market-links").innerHTML = ml;
       window.__LATEST_CHECKLIST__ = res.checklistText;

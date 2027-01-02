@@ -86,6 +86,15 @@ class CurrentOffers(unittest.TestCase):
                     if '#brief/' in link:
                         self.assertIn(link.split('#brief/')[-1], TIERS)
 
+    def test_localized_checker_attachments(self):
+        name = 'ai-product-video-label-risk-grader'
+        copy = (DOCS / (name + '.md')).read_text(encoding='utf-8')
+        self.assertEqual(copy, (DOCS / (name + '.html.md')).read_text(encoding='utf-8'))
+        for locale in ('en', 'en-GB', 'fr', 'de', 'es'):
+            for tier in TIERS:
+                url = f'https://ateliercali.studio/{locale}/#brief/{tier}'
+                self.assertEqual(copy.count('(' + url + ')'), 1, url)
+
     def test_marketplace_and_downloads(self):
         page = Page(DOCS / 'index.html')
         self.assertEqual({url.split('#brief/')[-1] for url in page.links if '#brief/' in url}, TIERS)
