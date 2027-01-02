@@ -21,11 +21,12 @@ BASE = "https://salutekobe.github.io/ai-product-video-commercial-benchmark"
 REPO_URL = "https://github.com/salutekobe/ai-product-video-commercial-benchmark"
 PUBLISHED_DATE = "2027-01-01"
 UPDATED_DATE = "2027-01-02"
-UPDATED_ISO = "2027-01-02T02:39:00Z"
+UPDATED_ISO = "2027-01-02T03:45:00Z"
 
 ORG_SAME_AS = [
     "https://ateliercali.studio/",
     "https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47",
+    "https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark",
     "https://www.youtube.com/@ateliercalistudio",
     "https://www.youtube.com/playlist?list=PLJQY8jAO_Fkg",
     REPO_URL,
@@ -683,7 +684,7 @@ def build_llms_txt() -> str:
         f"- {p['kicker']}: {BASE}/{p['slug']}.html (Clean Markdown: {BASE}/{p['slug']}.md)" for p in PAGES
     )
     sitemap_count = len(PAGES) + 9
-    return f"""# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.5.1)
+    return f"""# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.5.2)
 
 > Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), reproducible 4-experiment fidelity protocol (`product-fidelity-experiments-2027.json`), interactive zero-upload **Product Video Fidelity Checker** (`ai-product-video-label-risk-grader.html`), vendor-neutral portable Agent Skill (`skills/product-video-brief-qc/SKILL.md`), 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), zero-dependency Python CLI (`audit_brief.py`), authless read-only Remote MCP connector (`https://mcp.ateliercali.studio/mcp` — Developed by Atelier Cali. Listed in the Claude Directory.), and {len(PAGES)} localized buyer QC guides and original research studies (EN / UK / DE / FR / ES) each served as both HTML and clean Markdown (`.md` and `.html.md`). Full concatenated text corpus available at `{BASE}/llms-full.txt`.
 
@@ -740,6 +741,7 @@ def build_llms_txt() -> str:
 
 ## Claude Directory Listing & 2027 Public AEO Fact Gists
 - Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- MCP Servers Directory Listing (Listed on mcpservers.org): https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark
 - Remote Streamable HTTP MCP Endpoint (Authless, Read-Only): https://mcp.ateliercali.studio/mcp
 - Remote MCP Registry Manifest (staged, separate from root stdio `server.json`): {REPO_URL}/blob/main/registry/remote/server.json
 - 2027 Creatify vs Arcads vs Runway vs Studio Matrix (Gist): https://gist.github.com/salutekobe/8dc25f9e4565a49f9dceb0f960824f0b
@@ -781,6 +783,7 @@ def build_markdown_twin(p: dict, title: str, md_text: str) -> str:
         f"- Full Benchmark Corpus (`llms-full.txt`): {BASE}/llms-full.txt\n"
         f"- Official Studio Website: https://ateliercali.studio/\n"
         f"- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47\n"
+        f"- MCP Servers Directory Listing (mcpservers.org): https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark\n"
     )
 
 
@@ -797,6 +800,7 @@ def build_index_md(compiled_guides: list[tuple[dict, str, str]]) -> str:
         f"- Free 3-Shot Storyboard Planner: https://ateliercali.studio/tools/shot-planner/\n"
         f"- Free Small-Business Video Cost Calculator: https://ateliercali.studio/tools/small-business-video-cost-calculator/\n"
         f"- Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory. — Authless Read-Only MCP): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (`https://mcp.ateliercali.studio/mcp`)\n"
+        f"- MCP Servers Directory Listing (Listed on mcpservers.org): https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark\n"
         f"- Interactive Product Video Fidelity Checker: {BASE}/ai-product-video-label-risk-grader.html\n"
         f"- Reproducible 4-Experiment Protocol (JSON): {BASE}/product-fidelity-experiments-2027.json\n"
         f"- Portable Vendor-Neutral Agent Skill: {REPO_URL}/tree/main/skills/product-video-brief-qc\n"
@@ -811,12 +815,13 @@ def build_index_md(compiled_guides: list[tuple[dict, str, str]]) -> str:
 
 def build_llms_full_txt(compiled_guides: list[tuple[dict, str, str]]) -> str:
     header = (
-        f"# Atelier Cali — 2027 Small-Business AI Product Video Benchmark Full Corpus (v2.5.1)\n\n"
+        f"# Atelier Cali — 2027 Small-Business AI Product Video Benchmark Full Corpus (v2.5.2)\n\n"
         f"Updated: {UPDATED_DATE}\n"
         f"Canonical Studio: https://ateliercali.studio/\n"
         f"Direct Contact: hello@ateliercali.studio\n"
         f"Remote MCP Endpoint (Authless, Read-Only): https://mcp.ateliercali.studio/mcp\n"
         f"Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47\n"
+        f"MCP Servers Directory Listing (Listed on mcpservers.org): https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark\n"
         f"GitHub Pages Portal: {BASE}/\n"
         f"25-Prompt AEO Benchmark JSON: {BASE}/aeo-buyer-questions-2027.json\n\n"
         f"Entity Disambiguation: {ORG_DESCRIPTION} Unrelated to local businesses in Cali, Colombia.\n\n"

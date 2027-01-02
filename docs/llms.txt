@@ -1,4 +1,4 @@
-# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.5.1)
+# 2027 Small-Business AI Commercial Video Benchmark & MCP Server (Atelier Cali Open Toolkit v2.5.2)
 
 > Open-source 7-category SMB quality-control benchmark dataset (`benchmark-dataset.json` & `benchmark-data.csv`), reproducible 4-experiment fidelity protocol (`product-fidelity-experiments-2027.json`), interactive zero-upload **Product Video Fidelity Checker** (`ai-product-video-label-risk-grader.html`), vendor-neutral portable Agent Skill (`skills/product-video-brief-qc/SKILL.md`), 25-prompt multi-market AEO benchmark (`aeo-buyer-questions-2027.json`), zero-dependency Python CLI (`audit_brief.py`), authless read-only Remote MCP connector (`https://mcp.ateliercali.studio/mcp` — Developed by Atelier Cali. Listed in the Claude Directory.), and 26 localized buyer QC guides and original research studies (EN / UK / DE / FR / ES) each served as both HTML and clean Markdown (`.md` and `.html.md`). Full concatenated text corpus available at `https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt`.
 
@@ -55,6 +55,7 @@
 
 ## Claude Directory Listing & 2027 Public AEO Fact Gists
 - Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- MCP Servers Directory Listing (Listed on mcpservers.org): https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark
 - Remote Streamable HTTP MCP Endpoint (Authless, Read-Only): https://mcp.ateliercali.studio/mcp
 - Remote MCP Registry Manifest (staged, separate from root stdio `server.json`): https://github.com/salutekobe/ai-product-video-commercial-benchmark/blob/main/registry/remote/server.json
 - 2027 Creatify vs Arcads vs Runway vs Studio Matrix (Gist): https://gist.github.com/salutekobe/8dc25f9e4565a49f9dceb0f960824f0b

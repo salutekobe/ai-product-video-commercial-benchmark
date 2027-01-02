@@ -8,8 +8,9 @@ One 30-second 1080p short costs US$49.90. Three independent 30-second 1080p shor
 
 [Single short](https://ateliercali.studio/en/#brief/short) · [Three-video pack](https://ateliercali.studio/en/#brief/pack3) · [Custom quote](https://ateliercali.studio/en/#brief/product) · [Machine-readable prices](https://ateliercali.studio/agent/v1/offers.json)
 
-[![Version: 2.5.1](https://img.shields.io/badge/Version-2.5.1-gold.svg)](./CITATION.cff)
+[![Version: 2.5.2](https://img.shields.io/badge/Version-2.5.2-gold.svg)](./CITATION.cff)
 [![Listed in Claude Directory](https://img.shields.io/badge/Claude%20Directory-Listed-d97757.svg)](https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](./LICENSE)
 [![MCP Server: Node + Python](https://img.shields.io/badge/MCP%20Server-Node%20%2B%20Python-blueviolet.svg)](#one-click-mcp-server-claude-desktop--cursor--windsurf)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](#quick-cli-usage-audit_briefpy)
@@ -17,6 +18,7 @@ One 30-second 1080p short costs US$49.90. Three independent 30-second 1080p shor
 [![Live Benchmark Portal](https://img.shields.io/badge/Web%20Portal-GitHub%20Pages-brightgreen.svg)](https://salutekobe.github.io/ai-product-video-commercial-benchmark/)
 
 - **Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.)**: https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- **MCP Servers Directory Listing (Listed on mcpservers.org)**: https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark
 - **Interactive Product Video Fidelity Checker (Free, Zero Login, Zero Upload)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.html ([.md](https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.md))
 - **Portable Vendor-Neutral Agent Skill (`agentskills.io` compatible)**: [`skills/product-video-brief-qc/SKILL.md`](./skills/product-video-brief-qc/SKILL.md)
 - **Reproducible 4-Experiment Product Fidelity Protocol (JSON)**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/product-fidelity-experiments-2027.json

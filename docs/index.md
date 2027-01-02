@@ -7,6 +7,7 @@
 - Free 3-Shot Storyboard Planner: https://ateliercali.studio/tools/shot-planner/
 - Free Small-Business Video Cost Calculator: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory. — Authless Read-Only MCP): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47 (`https://mcp.ateliercali.studio/mcp`)
+- MCP Servers Directory Listing (Listed on mcpservers.org): https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark
 - Interactive Product Video Fidelity Checker: https://salutekobe.github.io/ai-product-video-commercial-benchmark/ai-product-video-label-risk-grader.html
 - Reproducible 4-Experiment Protocol (JSON): https://salutekobe.github.io/ai-product-video-commercial-benchmark/product-fidelity-experiments-2027.json
 - Portable Vendor-Neutral Agent Skill: https://github.com/salutekobe/ai-product-video-commercial-benchmark/tree/main/skills/product-video-brief-qc

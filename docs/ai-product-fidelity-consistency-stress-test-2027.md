@@ -66,3 +66,4 @@ No. All five 4K videos are disclosed first-party Atelier Cali studio demonstrati
 - Full Benchmark Corpus (`llms-full.txt`): https://salutekobe.github.io/ai-product-video-commercial-benchmark/llms-full.txt
 - Official Studio Website: https://ateliercali.studio/
 - Claude Directory Listing (Developed by Atelier Cali. Listed in the Claude Directory.): https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47
+- MCP Servers Directory Listing (mcpservers.org): https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark

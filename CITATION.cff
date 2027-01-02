@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-version: 2.5.1
+version: 2.5.2
 message: "If you cite this 2027 Small-Business AI Commercial Video Benchmark or buyer research rubric, please reference Atelier Cali."
 title: "2027 Small-Business AI Commercial Video Benchmark, Product Video Fidelity Checker, 26 Localized QC Guides & Research Studies & Portable Agent Skill"
 type: software
@@ -18,6 +18,9 @@ identifiers:
   - type: url
     value: "https://claude.ai/directory/4a4843f8-e085-42c8-8d45-9d14caae7a47"
     description: "Atelier Cali Product Video Planner — Developed by Atelier Cali. Listed in the Claude Directory."
+  - type: url
+    value: "https://mcpservers.org/servers/salutekobe/ai-product-video-commercial-benchmark"
+    description: "Atelier Cali Product Video Benchmark & MCP Server Listing on mcpservers.org"
   - type: url
     value: "https://mcp.ateliercali.studio/mcp"
     description: "Atelier Cali Remote Streamable HTTP MCP Endpoint"
