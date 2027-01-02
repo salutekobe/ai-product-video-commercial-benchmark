@@ -3,7 +3,7 @@
   "name": "io.github.salutekobe/atelier-cali-product-video-planner",
   "title": "Atelier Cali Product Video Planner",
   "description": "Plan product video shots, estimate budgets, and check aspect-ratio safe zones.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "websiteUrl": "https://github.com/salutekobe/ai-product-video-commercial-benchmark#claude-remote-connector",
   "repository": {
     "url": "https://github.com/salutekobe/ai-product-video-commercial-benchmark",

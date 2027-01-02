@@ -2,9 +2,13 @@
 
 Consumer electronics, audio, and Kickstarter hardware teams often abandon self-serve AI video tools after one test: during a slow orbital pan around an earcup or smart device, tactile buttons merge together, USB-C ports drift across the housing, and acoustic grilles shimmer unpredictably.
 
-Before approving full animation, lock the industrial design on **three calibrated key frames** — a macro control anchor, an arc/contour sweep, and an unobstructed hero reveal — and pair visual movement with crisp mechanical sound design.
+Plan three moments to check the industrial design. Open on the controls, move along the contour and finish on an unobstructed view of the device. If you want mechanical clicks to match the action, include sound design in your custom brief.
 
-[Atelier Cali](https://ateliercali.studio/) (California AI commercial film studio) produces [tech hardware, audio, and Kickstarter launch commercials US$99 (3×30s pack)](https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/) (US$99 (3×30s pack, global USD); short social cuts from US$49.90, no subscription). You send a product render, prototype photo, or product link plus one sentence on the standout feature; we deliver story and key frames for hardware fidelity verification before producing the full 4K commercial.
+For [a hardware or Kickstarter launch](https://ateliercali.studio/en/solutions/tech-hardware-kickstarter-launch-videos/), send Atelier Cali a render, prototype photo or product link and name the feature shoppers should remember. One 30-second 1080p video costs **US$49.90**. Three independent 30-second 1080p videos for the same device cost **US$99 total** (US$33 each). Each has a different opening or selling point.
+
+Choose one aspect ratio and approve one keyframe per video. The package includes one round of minor edits, basic music and standard commercial use within the agreed scope.
+
+The studio quotes 4K, multiple aspect ratios of the same video and professional voiceover separately in writing.
 
 ## Hardware & Audio Key-Frame QC Checklist
 
@@ -24,7 +28,7 @@ Generate a repeatable JSON or text rubric with [`audit_brief.py`](../audit_brief
 - **DIY AI Video vs. Directed Studio Comparison**: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
 - **Full 5-Chapter 4K Showreel on YouTube**: https://www.youtube.com/watch?v=284WuTqN1OQ
 - **Open-Source QC Portal**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
-- **Request a Written Quote (US$99 3×30s pack)**: https://ateliercali.studio/en/#brief/product
+- [Request a custom 4K launch video quote](https://ateliercali.studio/en/#brief/product)
 
 > **Copy-paste starter brief**: Could you quote a 4K launch video for [product link / prototype]? Please keep the earcup button layout and port placement exact and include a vertical `9:16` cut for paid launch ads.
 

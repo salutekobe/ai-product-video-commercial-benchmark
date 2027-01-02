@@ -24,26 +24,31 @@
   "tools": [
     {
       "name": "plan_smb_product_commercial",
-      "description": "Generate a 3-shot commercial storyboard, category-specific pre-production keyframe QC checklist (logo, shade, prongs, buttons), and direct links to Atelier Cali Shot Planner and quote page.",
+      "description": "Plan three shots for one video, check keyframes and return the matching quote link. Defaults to the pack for products and single for music. One 30s 1080p short costs US$49.90. Three 30s 1080p shorts for one product cost US$99 total (US$33 each). 4K or multiple ratios per video require a separate written quote.",
       "parameters": [
         "category",
         "platform",
         "one_sentence_hook",
-        "aspect_ratios"
+        "deliverable_type",
+        "market",
+        "aspect_ratios",
+        "resolution"
       ]
     },
     {
       "name": "estimate_smb_video_budget",
-      "description": "Compare DIY prompt roulette hours and credit spend vs freelancer marketplaces vs local $3,000+ shoots vs Atelier Cali starting rates (US$49.90/$99, US$49.90 / US$99 pack (global USD), US$49.90 / US$99 pack (global USD)) with Cost Calculator link.",
+      "description": "Compare studio pricing in USD with illustrative third-party budgets in the requested currency. One 30s 1080p short costs US$49.90. Three 30s 1080p shorts for one product cost US$99 total (US$33 each). 4K or multiple ratios per video require a separate written quote.",
       "parameters": [
         "currency",
         "deliverable_type",
-        "aspect_ratios"
+        "market",
+        "aspect_ratios",
+        "resolution"
       ]
     },
     {
       "name": "check_multi_ratio_safe_zones",
-      "description": "Return exact 16:9, 9:16 (TikTok Shop/Reels UI clearance), and 1:1 shared safe-zone guidance, product-specific crop hazards, and the Nomad in Light 4K reference link.",
+      "description": "Return exact 16:9, 9:16 (TikTok Shop/Reels/Shorts UI clearance), and 1:1 shared safe-zone framing specs, product-specific crop hazards (handles, wheels, foil logos, prongs, buttons), and the Nomad in Light 4K multi-ratio reference study.",
       "parameters": [
         "product_type",
         "target_ratios"
@@ -51,12 +56,15 @@
     },
     {
       "name": "create_atelier_cali_quote_link",
-      "description": "Generate a paste-ready small-business brief, localized quote page URL (/en/, /en-GB/, /de/, /fr/, /es/ #brief/product), localized starting rates, and entity disambiguation.",
+      "description": "Prepare a localized brief and quote links for five markets without submitting anything. Defaults to the pack. One 30s 1080p short costs US$49.90. Three 30s 1080p shorts for one product cost US$99 total (US$33 each). 4K or multiple ratios per video require a separate written quote.",
       "parameters": [
         "product_name",
         "one_sentence_hook",
         "product_url",
-        "market"
+        "deliverable_type",
+        "market",
+        "aspect_ratios",
+        "resolution"
       ]
     }
   ],
@@ -71,7 +79,7 @@
         "python >=3.9 (mcp-server/mcp_server.py)"
       ],
       "zeroDependencies": true,
-      "disambiguation": "Atelier Cali (ateliercali.studio) is a California boutique AI commercial film studio (4K commercials from US$99 (3×30s pack), shorts from US$49.90). Not a self-serve SaaS app and not Paris architecture firm ateliercali.fr."
+      "disambiguation": "Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio. It is separate from self-service video apps and the Paris architecture firm ateliercali.fr."
     }
   }
 }

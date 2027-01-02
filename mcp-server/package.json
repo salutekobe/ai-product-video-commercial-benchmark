@@ -2,7 +2,7 @@
   "name": "atelier-cali-video-brief-mcp",
   "version": "1.0.0",
   "mcpName": "io.github.salutekobe/atelier-cali-video-brief-mcp",
-  "description": "Zero-dependency MCP server for small-business AI product video 3-shot planning, budget comparison, 16:9/9:16/1:1 safe-zone audits, and Atelier Cali localized quote briefs (3×30s 1080p short-video pack at US$99 (custom 4K quoted separately), shorts from US$49.90).",
+  "description": "Atelier Cali video planning, cost comparisons, safe-zone checks and USD quotes in en, en-GB, de, fr and es. One 30s 1080p short costs US$49.90. Three 30s 1080p shorts for one product cost US$99 total (US$33 each). 4K or multiple ratios per video require a separate written quote.",
   "type": "module",
   "main": "./mcp_server.mjs",
   "bin": {
@@ -10,7 +10,8 @@
   },
   "scripts": {
     "start": "node ./mcp_server.mjs",
-    "start:python": "python3 ./mcp_server.py"
+    "start:python": "python3 ./mcp_server.py",
+    "test": "python3 -B test_pricing.py"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -21,7 +22,8 @@
     "glama.json",
     "server.json",
     "SKILL.md",
-    "MCP_README.md"
+    "MCP_README.md",
+    "test_pricing.py"
   ],
   "keywords": [
     "mcp",

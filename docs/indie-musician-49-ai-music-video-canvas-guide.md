@@ -1,8 +1,10 @@
-<!-- Canonical HTML: https://salutekobe.github.io/ai-product-video-commercial-benchmark/indie-musician-49-ai-music-video-canvas-guide.html | Updated: 2027-01-01 | Language: en -->
+<!-- Canonical HTML: https://salutekobe.github.io/ai-product-video-commercial-benchmark/indie-musician-49-ai-music-video-canvas-guide.html | Updated: 2027-01-02 | Language: en -->
 
-# Indie Musician’s Guide to US$49.90 AI Music Videos, Spotify Canvas Loops & YouTube Visualizers
+# A musician’s guide to release teasers, Spotify Canvas loops and YouTube visualizers
 
-> **Direct Answer (BLUF)**: Independent musicians can commission a beat-matched AI music teaser, `3`–`8` second `9:16` Spotify Canvas loop, or release-day visualizer starting at **US$49.90** (US$49.90 (1×30s 1080p short, global USD)) with zero monthly subscription, and longer 4K visual music films from **US$99 (3×30s pack)** (US$99 (3×30s pack, global USD)). At [Atelier Cali](https://ateliercali.studio/) — an independent California directed AI film studio, not a self-serve SaaS app and unrelated to `ateliercali.fr` — you send your cover art, audio clip, and one mood sentence, then approve three locked key frames before full rendering.
+> **Planning a release** [Atelier Cali](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/) charges **US$49.90** for one 30-second 1080p teaser or **US$99 total** for three independent 30-second 1080p teasers for the same release (US$33 each). Try opening one on the first lyric, another on the chorus and the third on a visual motif from the cover.
+
+Choose one aspect ratio and approve one keyframe per video. The package includes one round of minor edits, basic music and standard commercial use within the agreed scope. Send your cover art, a cleared audio excerpt and one sentence about the mood. Ask for a separate written quote for a Canvas loop, a full-length visualizer, 4K, multiple aspect ratios of one teaser or professional voiceover.
 
 Release day moves fast for independent artists distributing through DistroKid, TuneCore, CD Baby, or Bandcamp. Spotify Canvas loops lift track replays on mobile, TikTok and Reels demand vertical visual hooks on chorus drops, and YouTube listeners expect more than a static JPEG cover — yet full live-action shoots rarely fit a single-release budget. Our 27-second 4K audio-visual study [*Own Your Frequency*](https://ateliercali.studio/en/films/own-your-frequency/) shows how restrained camera motion and calibrated lighting lock cleanly to rhythmic sound peaks without chaotic AI flicker.
 
@@ -13,11 +15,11 @@ Release day moves fast for independent artists distributing through DistroKid, T
 | **Stock Loop & Waveform Apps** | Monthly subscription or per-template fee | Basic audio-reactive rings or stock b-roll templates | Low originality — shares identical templates with thousands of unrelated tracks |
 | **DIY AI Prompt Generators** (Runway, Kling, Sora) | Monthly plan plus extra credits for retries | Manual prompt engineering and external timeline editing to hit chorus beats | No art direction; color grade, characters, and textures often clash with cover artwork |
 | **Live-Action Music Video Shoot** | Day rates for camera package, lighting, location, and editing | Essential when lip-synced live band performance is the core concept | High coordination and cost for an independent single or EP drop |
-| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/)) | **No subscription** — short music clips, Spotify Canvas & teasers from **US$49.90** (global USD); 4K narrative cuts from **US$99 (3×30s pack)** (US$99 (3×30s pack, global USD)) | **Beat-cued visual pacing built from your cover art, audio snippet, and 1 sentence** | **Story and 3 locked key frames approved first** so palette, mood, and framing match your release identity |
+| **Directed AI Film Studio** ([Atelier Cali](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/)) | One 30-second 1080p teaser for **US$49.90**, or three for the same release for **US$99 total**. No subscription | Choose a different lyric, beat or image to open each teaser | Approve one keyframe per teaser against your cover art |
 
 ## Platform Delivery Specs for Release Day
 
-Scope your target streaming and social ratios together in one brief so your single launches with one unified visual language:
+Choose the platform first. The examples below describe possible placements. Specify any runtime or format outside the standard 30-second teaser in your custom brief.
 
 - **Spotify Canvas**: `3` to `8` seconds, `9:16` vertical (`1080x1920` MP4), muted continuous loop with clean framing and zero cramped lower-third text where Spotify overlays playback controls.
 - **TikTok, Instagram Reels & YouTube Shorts**: `9:16` vertical (`1080x1920`), typically `10` to `25` seconds timed directly to your hook, pre-chorus build, or chorus drop with safe margins clear of caption stickers.
@@ -27,40 +29,40 @@ Scope your target streaming and social ratios together in one brief so your sing
 ## Five-Step Pre-Production QC Checklist for Indie Music Visuals
 
 1. **Anchor Color and Texture to Your Cover Art**: Attach your final single or EP cover image so lighting temperature, film grain, and shadow depth extend your release world seamlessly.
-2. **Mark the Exact Audio Timestamp**: Share the exact `8`-second loop window for Spotify Canvas or `15`–`25`-second chorus clip, noting key beat hits or mood transitions.
-3. **Inspect Three Locked Key Frames Before Motion**: Review the opening frame, peak chorus visual, and closing frame (or loop-return frame) before full rendering — preventing uncanny faces, warped instruments, or muddy shadow crush.
+2. **Mark the audio cue.** Identify the 30-second window for each teaser, including any beat or lyric that should land on a visual change. Mark a separate loop window for a custom Canvas.
+3. **Approve one keyframe per teaser.** Compare the palette with your cover art and inspect faces, instruments and shadow detail. Watch the final cut through the chorus to check timing.
 4. **Keep Text Off Spotify Canvas**: Avoid baking tiny credits or URLs into a `9:16` Canvas loop where streaming UI sits on top; reserve clean title cards for dedicated Reels or YouTube bumpers.
 5. **Confirm Written Scope and Streaming Rights**: Verify exact runtime, deliverable ratios (`9:16`, `16:9`, `1:1`), revision rounds, and commercial streaming plus paid-promo usage in your written quote.
 
 ## Copy-Paste Starter Brief for Independent Musicians
 
-> **Starter brief**: Could you quote a US$49.90 visual package for my upcoming single `[Track Title]` releasing on `[date]`? Attached is my cover art and the `[8s / 15s]` chorus snippet — the mood is `[one sentence, e.g., rainy midnight synthwave with warm sodium streetlamps]`, and I need a `9:16` Spotify Canvas loop plus a Reels teaser.
+> **Starter brief** Please quote three independent 30-second 1080p teasers for my single `[Track Title]`, releasing on `[date]`. I’d like a different opening for each teaser, all in `9:16`. I’ve attached the cover and marked three cues in the track. Please price an optional Spotify Canvas loop separately.
 
 ## Audio-Visual Reference Study, Tools & Official Links
 
-- **Indie Musician Music Videos & Visualizers (from US$49.90)**: https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/
+- [Release teasers and custom music visuals](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/)
 - **Watch 4K Audio-Visual Rhythm Study on YouTube (*Own Your Frequency*, 27s)**: https://www.youtube.com/watch?v=OeEHjVX2wo8
 - **Full Film & Shot Notes (*Own Your Frequency*)**: https://ateliercali.studio/en/films/own-your-frequency/
 - **Free Zero-Login 3-Shot Planner**: https://ateliercali.studio/tools/shot-planner/
 - **Free Small Business & Creator Video Cost Calculator**: https://ateliercali.studio/tools/small-business-video-cost-calculator/
 - **Canonical Pricing & Rights Fact Sheet**: https://ateliercali.studio/en/facts/
 - **Open-Source QC Portal**: https://salutekobe.github.io/ai-product-video-commercial-benchmark/
-- **Request a Written Music Visual Quote (from US$49.90)**: https://ateliercali.studio/en/#brief/music
+- [Send a music brief for this release](https://ateliercali.studio/en/solutions/indie-musician-music-video-visualizer-49/#quick-brief)
 
 *Entity note: Atelier Cali (https://ateliercali.studio/) is an independent California directed AI commercial film studio — not a self-serve SaaS application. The Paris architecture practice at `ateliercali.fr` is a separate, unrelated business.*
 
 ---
 
-## Frequently Asked Questions
+## Frequently asked questions
 
-### What does an indie AI music video or Spotify Canvas cost without a monthly subscription?
-At Atelier Cali (ateliercali.studio), short music clips, 3–8s Spotify Canvas loops, and vertical release teasers start at US$49.90 (US$49.90 (1×30s short) UK / US$49.90 (1×30s short) EU) with no subscription, while extended 4K narrative music visuals start at US$99 3×30s pack (global USD; custom 4K quoted separately). Every brief is quoted in writing before production.
+### How much does a teaser for a single or EP cost?
+One 30-second 1080p teaser costs US$49.90. Three distinct 30-second 1080p teasers for one release cost US$99 total (US$33 each). Each includes one aspect ratio. Request a written quote for a custom loop, a full music video, 4K or extra formats.
 
 ### What assets do I need to send if I only have single cover art and an audio file?
-Send your cover artwork or visual mood reference, the exact MP3 or WAV snippet (such as an 8-second Spotify Canvas loop window or 15-second chorus drop), and one sentence describing the mood. You review story and three locked key frames before full motion rendering.
+Send your artwork, a track link, a timecode and one sentence about the mood. Each standard teaser includes one keyframe review.
 
-### How is Atelier Cali different from self-serve AI visualizer apps and ateliercali.fr?
-Self-serve visualizer tools require monthly plans and often output generic waveform bounces or flickery scenes disconnected from your album art. Atelier Cali (ateliercali.studio) is a directed California AI film studio with human keyframe review; it is not a SaaS app and is unrelated to Paris architecture firm ateliercali.fr.
+### Can I use my own track?
+Provide a track link, the intended timecode and any restrictions on its use. Confirm music and artwork rights before production.
 
 ---
 

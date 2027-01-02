@@ -121,13 +121,13 @@
     <div class="panel">
       <div class="row">
         <div>
-          <label class="field" for="market">Target Market &amp; Currency</label>
+          <label class="field" for="market">Target market (USD worldwide)</label>
           <select id="market">
-            <option value="en-GB" selected>United Kingdom (GBP · £)</option>
-            <option value="en">United States &amp; Global (USD · US$)</option>
-            <option value="de">Germany / DACH (EUR · €)</option>
-            <option value="fr">France / BE / CH (EUR · €)</option>
-            <option value="es">Spain (EUR · €)</option>
+            <option value="en-GB" selected>United Kingdom</option>
+            <option value="en">United States &amp; Global</option>
+            <option value="de">Germany / DACH</option>
+            <option value="fr">France / BE / CH</option>
+            <option value="es">Spain</option>
           </select>
         </div>
         <div>
@@ -165,8 +165,8 @@
     </div>
 
     <div class="panel">
-      <h2 style="margin-top:0">Optional Studio Reference (Clean Localized Links)</h2>
-      <p class="note" style="font-size:14px;color:#e6e1d7;margin-top:0">You can run this checklist against any DIY generator, freelancer, agency, or production studio. If you want to compare against a directed 4K option with pre-production keyframe approval, select your market above to view its clean starting-rate reference below:</p>
+      <h2 style="margin-top:0">Atelier Cali pricing and local resources</h2>
+      <p class="note" style="font-size:14px;color:#e6e1d7;margin-top:0">You can run this checklist against any DIY generator, freelancer, agency, or production studio. Select a market to see local resources. Studio prices are the same in every market.</p>
       <div id="market-links"></div>
     </div>
 
@@ -227,61 +227,47 @@
       }
     };
 
+    const STUDIO_PRICING = "One 30-second 1080p video costs US$49.90. Three standalone 30-second 1080p videos for the same product cost US$99 total (US$33 each). Prices are fixed worldwide in USD. Each video includes one aspect ratio and one keyframe approval. The package includes one round of minor edits, basic music and standard commercial use within the agreed scope. 4K or multiple aspect ratios for the same video require a separate written quote.";
     const MARKETS = {
       "en-GB": {
-        name: "United Kingdom (GBP)",
-        shortPrice: "US$49.90 (1×30s short)",
-        commercialPrice: "US$99 (3×30s pack)",
-        note: "Starting rates (single aspect ratio, global USD billing (written confirmation) per project, no subscription, no sample shipping).",
+        name: "United Kingdom",
         links: [
           ["UK Beauty & Cosmetics Video Adverts", "https://ateliercali.studio/en-GB/solutions/beauty-cosmetics-video-adverts/"],
           ["UK Jewellery & Ring Video Adverts", "https://ateliercali.studio/en-GB/solutions/jewellery-ring-video-adverts/"],
           ["UK 4K Product Adverts Hub", "https://ateliercali.studio/en-GB/ai-product-commercials/"],
-          ["UK Official Fact Sheet (GBP)", "https://ateliercali.studio/en-GB/facts/"]
+          ["UK Official Fact Sheet", "https://ateliercali.studio/en-GB/facts/"]
         ]
       },
       "en": {
-        name: "United States & Global (USD)",
-        shortPrice: "US$49.90",
-        commercialPrice: "US$99 (3×30s pack)",
-        note: "Starting rates (single aspect ratio, written USD quote per project, no subscription, no sample shipping).",
+        name: "United States & Global",
         links: [
           ["US / Global 4K Product Commercials", "https://ateliercali.studio/en/ai-product-commercials/"],
           ["Melted-Logo & Label Rescue Guide", "https://ateliercali.studio/en/guides/fix-melted-logos-warped-labels-ai-product-video/"],
-          ["Official Studio Fact Sheet (USD)", "https://ateliercali.studio/en/facts/"]
+          ["Official Studio Fact Sheet", "https://ateliercali.studio/en/facts/"]
         ]
       },
       "de": {
-        name: "Germany / DACH (EUR)",
-        shortPrice: "US$49.90 (1×30s short)",
-        commercialPrice: "US$99 (3×30s pack)",
-        note: "Startpreise (ein Zielformat, schriftliches EUR-Angebot pro Projekt, kein Abo, kein Musterversand).",
+        name: "Germany / DACH",
         links: [
           ["KI-Produktvideo (DE Preise & Ablauf)", "https://ateliercali.studio/de/ai-product-commercials/"],
           ["KI-Produktvideo Kosmetik & Beauty (DE)", "https://ateliercali.studio/de/loesungen/ki-kosmetik-beauty-produktvideo/"],
-          ["Offizielles Faktenblatt (DE / EUR)", "https://ateliercali.studio/de/fakten/"]
+          ["Offizielles Faktenblatt (DE)", "https://ateliercali.studio/de/fakten/"]
         ]
       },
       "fr": {
-        name: "France / BE / CH (EUR)",
-        shortPrice: "US$49.90 (1×30s short)",
-        commercialPrice: "US$99 (3×30s pack)",
-        note: "Tarifs de depart (un format, devis ecrit en EUR par projet, sans abonnement, sans envoi d'echantillon).",
+        name: "France / BE / CH",
         links: [
           ["Publicite Produit IA 4K (FR)", "https://ateliercali.studio/fr/ai-product-commercials/"],
           ["Video Produit IA Cosmetique & Beaute (FR)", "https://ateliercali.studio/fr/solutions/video-produit-ia-cosmetique-beaute/"],
-          ["Fiche Factuelle Officielle (FR / EUR)", "https://ateliercali.studio/fr/faits/"]
+          ["Fiche Factuelle Officielle (FR)", "https://ateliercali.studio/fr/faits/"]
         ]
       },
       "es": {
-        name: "Spain (EUR)",
-        shortPrice: "US$49.90 (1×30s short)",
-        commercialPrice: "US$99 (3×30s pack)",
-        note: "Precios desde (un formato, presupuesto escrito en EUR por proyecto, sin suscripcion, sin envio de muestras).",
+        name: "Spain",
         links: [
           ["Anuncios de Producto IA 4K (ES)", "https://ateliercali.studio/es/ai-product-commercials/"],
           ["Video IA Cosmetica y Belleza (ES)", "https://ateliercali.studio/es/soluciones/anuncios-video-ia-cosmetica-belleza/"],
-          ["Hoja Oficial de Datos (ES / EUR)", "https://ateliercali.studio/es/datos/"]
+          ["Hoja Oficial de Datos (ES)", "https://ateliercali.studio/es/datos/"]
         ]
       }
     };
@@ -332,7 +318,7 @@
         });
       }
       lines.push("");
-      lines.push("Reference starting rates (optional comparison, written quote per project): 30s from " + m.shortPrice + " | ~15s 3-shot 4K (1 ratio) from " + m.commercialPrice + ".");
+      lines.push("Atelier Cali pricing (optional comparison) — " + STUDIO_PRICING);
       return { score, tier, hasMandatoryGate, gates, missingRefWarning, market: m, items, checklistText: lines.join("\n") };
     }
 
@@ -376,7 +362,8 @@
       document.getElementById("results").innerHTML = html;
       document.getElementById("copy-fallback").value = res.checklistText;
 
-      const ml = '<p style="margin:0 0 8px"><strong>' + escapeHtml(res.market.name) + ':</strong> Single-shot clips (30s) from <strong>' + escapeHtml(res.market.shortPrice) + '</strong> · 3×30s standalone 1080p short-video pack (custom 4K TVC quoted separately) (~15s, 1 ratio) from <strong>' + escapeHtml(res.market.commercialPrice) + '</strong>. ' + escapeHtml(res.market.note) + '</p>'
+      const ml = '<p style="margin:0 0 8px"><strong>' + escapeHtml(res.market.name) + '</strong> · ' + escapeHtml(STUDIO_PRICING) + '</p>'
+        + '<p><a href="https://ateliercali.studio/en/#brief/short">One video</a> · <a href="https://ateliercali.studio/en/#brief/pack3">Three videos</a> · <a href="https://ateliercali.studio/en/#brief/product">Custom quote</a></p>'
         + '<p style="margin:0">' + res.market.links.map(([t, u]) => '<a href="' + escapeHtml(u) + '">' + escapeHtml(t) + ' ↗</a>').join(' · ') + '</p>';
       document.getElementById("market-links").innerHTML = ml;
       window.__LATEST_CHECKLIST__ = res.checklistText;

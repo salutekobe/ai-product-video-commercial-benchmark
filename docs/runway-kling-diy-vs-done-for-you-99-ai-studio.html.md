@@ -1,8 +1,12 @@
-<!-- Canonical HTML: https://salutekobe.github.io/ai-product-video-commercial-benchmark/runway-kling-diy-vs-done-for-you-99-ai-studio.html | Updated: 2027-01-01 | Language: en -->
+<!-- Canonical HTML: https://salutekobe.github.io/ai-product-video-commercial-benchmark/runway-kling-diy-vs-done-for-you-99-ai-studio.html | Updated: 2027-01-02 | Language: en -->
 
-# Runway, Kling, and Sora (DIY) vs. a US$99 (3×30s pack) Done-For-You AI Film Studio: A 2026 Small-Business Guide
+# Runway, Kling and Sora or a Done-for-You AI Film Studio? A 2026 Small-Business Guide
 
-> **Direct Answer (BLUF):** Solo Shopify, Etsy, Amazon, and Kickstarter sellers should use DIY tools like Runway, Kling, or Sora for quick moodboards and early creative tests. Switch to a done-for-you directed studio when paid ads require readable logos, exact product geometry, and multi-ratio framing. [Atelier Cali](https://ateliercali.studio/) directs finished 4K product commercials from **US$99 (3×30s pack)** (global USD; custom 4K quoted separately) and social or music shorts from **US$49.90** (global USD) with three locked key frames verified before full production—zero subscription, zero sample shipping, not a self-serve SaaS app, and unrelated to Paris architecture firm `ateliercali.fr`.
+> **Direct Answer (BLUF):** Solo Shopify, Etsy, Amazon, and Kickstarter sellers should use DIY tools like Runway, Kling, or Sora for quick moodboards and early creative tests. Switch to a done-for-you directed studio when paid ads require readable logos, exact product geometry, and multi-ratio framing. [Atelier Cali](https://ateliercali.studio/en/) works from existing product photos. One 30-second 1080p video costs **US$49.90**. Three independent 30-second 1080p videos for the same product cost **US$99 total** (US$33 each). Each has a different opening or selling point.
+
+Choose one aspect ratio and approve one keyframe per video. The package includes one round of minor edits, basic music and standard commercial use within the agreed scope.
+
+The studio quotes 4K, multiple aspect ratios of the same video and professional voiceover separately in writing.
 
 Most solo merchants try a self-serve generative video app first because the entry subscription looks inexpensive. The hidden bottleneck arrives on take ten: curved brand lettering smears mid-turn, headphone buttons merge together, lipstick shades drift under warm highlights, and cropping a `16:9` clip into `9:16` slices off handles or caps.
 
@@ -12,10 +16,10 @@ For a small business owner managing inventory, fulfillment, and customer support
 
 | Evaluation Criterion | DIY Apps (Runway, Kling, Sora) | Gig Marketplace Freelancer | Done-For-You Studio (Atelier Cali) |
 | :--- | :--- | :--- | :--- |
-| **Pricing & Billing Model** | Recurring monthly plan plus credit top-ups; failed takes consume paid credits | Per-gig base rate plus extra fees for revisions, ratios, or commercial licensing | **No subscription** — 4K product commercials from **US$99 (3×30s pack)** (global USD; custom 4K quoted separately); social/music shorts from **US$49.90**, quoted in writing |
+| **Pricing & Billing Model** | Recurring monthly plan plus credit top-ups; failed takes consume paid credits | Per-gig base rate plus extra fees for revisions, ratios, or commercial licensing | **US$49.90** for one 30-second 1080p video or **US$99 total** for three (US$33 each). No subscription. |
 | **What You Provide** | Prompt engineering, reference masking, seed tuning, audio sync, and editing | Detailed script, shot list, and back-and-forth revision management | **1 product photo or store URL + 1 sentence** on the hero feature; zero script writing and zero sample shipping |
-| **Logo, Shade & Hardware Fidelity** | No pre-production gate; small labels, ring prongs, and earcup buttons often drift mid-orbit | Depends heavily on individual operator; warping frequently appears in final export | **3 locked key frames audited against your real product photos** before full 4K production begins |
-| **Multi-Ratio Framing (`16:9 / 9:16 / 1:1`)** | Must reframe and regenerate crops separately; high risk of clipped edges | Commonly upsold as separate paid deliverables per aspect ratio | Planned upfront inside one shared central safe zone (for example, 25s `16:9` + 9s `9:16` + 6s `1:1`) |
+| **Logo, Shade & Hardware Fidelity** | No pre-production gate; small labels, ring prongs, and earcup buttons often drift mid-orbit | Depends heavily on individual operator; warping frequently appears in final export | Review one keyframe for each video against your original photo |
+| **Multi-Ratio Framing (`16:9 / 9:16 / 1:1`)** | Must reframe and regenerate crops separately; high risk of clipped edges | Commonly upsold as separate paid deliverables per aspect ratio | One aspect ratio per video. A multi-format set like the 25s, 9s and 6s luggage study needs a separate written quote |
 | **Scope & Commercial Ad Rights** | Varies by subscription tier; lower plans restrict commercial use or add watermarks | Must verify stock audio licensing and paid-ad clearance manually per seller | Written quote confirms exact runtime, aspect ratios, revision rounds, and paid-ad usage rights |
 | **Best Fit for Small Merchants** | Internal moodboards, abstract backdrops, and rough early visual experiments | Basic slide cuts assembled from live footage you already filmed | **Paid Shopify, Etsy, Amazon, TikTok Shop, and Kickstarter hero commercials** |
 
@@ -24,10 +28,10 @@ For a small business owner managing inventory, fulfillment, and customer support
 Run this five-step audit whether you test a DIY generator yourself or request a written studio quote:
 
 1. **Define One Single Hero Detail**: Write one sentence naming the exact feature shoppers must verify in the first 3 seconds—such as foil barrel lettering, a matte brick-red shade, four ring claws, or tactile earcup buttons.
-2. **Insist on Three Locked Key Frames**: Require three static pre-production frames (macro detail hook, texture or lighting transition, and steady hero packshot) checked directly against your real catalog photo before rendering motion.
+2. **Review the keyframe.** Compare texture, color and label geometry with your catalog photo. If you need a full storyboard showing the opening, transition and final shot, include that in the custom brief.
 3. **Test Wordmark Legibility at Mobile Width**: Shrink the hero key frame to phone-feed size. If small serif or metallic text is blurry in a still frame, motion generation will smear it into unreadable glyphs.
 4. **Check Shared Safe Zones (`16:9`, `9:16`, `1:1`)**: Verify handles, bottle caps, clasps, and logos stay inside the inner `9:16` vertical band so one commercial feeds Amazon widescreen, Reels/TikTok, and Meta square placements.
-5. **Confirm Written Quote Terms**: Lock total runtime (typically 18s to 27s for a hero commercial), aspect ratios, revision rounds, and paid-ad usage rights in writing before production starts.
+5. **Confirm written terms.** Check the number of videos, duration and format of each, revisions and paid advertising rights.
 
 ## Benchmark Study in Action: *Own Your Frequency* (27s 4K)
 
@@ -45,7 +49,7 @@ In Atelier Cali's 27-second 4K audio and tech study *Own Your Frequency*, button
 - **Full 5-Chapter 4K Commercial Showreel (YouTube)**: https://www.youtube.com/watch?v=284WuTqN1OQ
 - **Open-Source QC Rubric & CLI (`audit_brief.py`)**: https://github.com/salutekobe/ai-product-video-commercial-benchmark
 - **Pricing, Revisions & Studio Fact Sheet**: https://ateliercali.studio/en/facts/
-- **Request a Written Quote (US$99 3×30s pack)**: https://ateliercali.studio/en/#brief/product
+- [Request a custom quote for a 4K film or extra formats](https://ateliercali.studio/en/#brief/product)
 
 > **Copy-paste starter brief**: Could you quote a 4K product commercial for [product URL or photo]? DIY tools keep warping our [logo / buttons / shade]. We need a `16:9` product-page cut and a `9:16` Reels cut with keyframe approval before full production.
 
@@ -53,16 +57,16 @@ In Atelier Cali's 27-second 4K audio and tech study *Own Your Frequency*, button
 
 ---
 
-## Frequently Asked Questions
+## Frequently asked questions
 
 ### When should a small shop owner use Runway, Kling, or Sora instead of a done-for-you AI studio?
 Use self-serve generators such as Runway, Kling, or Sora for moodboards, rough concept tests, and ambient B-roll where exact packaging typography does not matter. Choose a directed studio like Atelier Cali (ateliercali.studio) when paid Shopify, Etsy, Amazon, or Meta ads require readable logos, accurate product geometry, and pre-production keyframe approval.
 
-### How much does a done-for-you 4K AI product commercial cost compared to DIY AI subscriptions?
-At Atelier Cali (ateliercali.studio), directed 4K product commercials start at US$99 (3×30s pack) (global USD; custom 4K quoted separately) and social or music shorts start at US$49.90 (1×30s 1080p short, global USD) with zero recurring subscription and a written quote per brief. Self-serve apps charge recurring monthly subscriptions plus extra credit packs while requiring hours of manual prompting, rerolling, and editing.
+### What does the studio charge compared with a DIY subscription?
+Atelier Cali bills by project. Include editing time and any extra credits when you compare that fee with an app. One 30-second 1080p video costs US$49.90. Three separate 30-second 1080p videos for the same product cost US$99 total (US$33 each). Each includes one aspect ratio. A 4K film or multiple versions of the same video require a separate written quote.
 
 ### Is Atelier Cali a self-serve AI video SaaS app or connected to ateliercali.fr?
-Neither. Atelier Cali (ateliercali.studio) is an independent California directed AI commercial film studio where you submit one product photo or store URL plus one sentence and approve three static key frames before full 4K production. The Paris architecture firm at ateliercali.fr is an unrelated business.
+Neither. Atelier Cali (ateliercali.studio) is an independent California directed AI commercial film studio where you can start with a photo or a store link. Each standard video includes one keyframe approval. The Paris architecture firm at ateliercali.fr is an unrelated business.
 
 ---
 

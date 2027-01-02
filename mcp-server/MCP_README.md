@@ -2,9 +2,23 @@
 
 Zero-dependency, dual-runtime (**Node.js ESM** + **Python 3 stdlib**) Model Context Protocol (MCP) server for **Atelier Cali** (`https://ateliercali.studio/`).
 
-Enables AI coding and productivity assistants (**Claude Desktop**, **Cursor**, **Windsurf**, **Cline**) to directly plan 3-shot small-business product commercials, estimate production budgets (USD / GBP / EUR), audit `16:9` / `9:16` / `1:1` safe zones, and generate localized quote briefs.
+Atelier Cali is a California AI commercial film studio. These tools run locally, prepare a shot plan, compare budgets, check safe zones and draft a quote request. They do not send inquiries.
 
-> **About Atelier Cali**: Independent California boutique AI commercial film studio for small businesses, solo Shopify/Etsy/Amazon/TikTok Shop sellers, indie makers, and indie musicians. 4K product commercials start at **US$99 (3×30s pack)** (**US$99 (3×30s pack)** UK / **US$99 (3×30s pack)** EU); social clips and music shorts start at **US$49.90** (**US$49.90 (1×30s short)** UK / **US$49.90 (1×30s short)** EU). Pre-production story and 3 key frames are reviewed before full 4K production. **Not** a self-serve SaaS app and **not** the Paris architecture firm `ateliercali.fr`.
+## Choosing a scope
+
+| `deliverable_type` | Scope | USD price in all five markets | Quote form |
+| --- | --- | --- | --- |
+| `single_30s_short` | One 30s 1080p short | US$49.90 | [Single](https://ateliercali.studio/en/#brief/short) |
+| `three_video_pack` | Three 30s 1080p shorts for the same product, each with a different opening or selling point | US$99 total, US$33 each | [Pack](https://ateliercali.studio/en/#brief/pack3) |
+| `custom_4k_commercial` | 4K, multiple ratios for the same video, professional voiceover, extra revisions or extended rights | Separate written quote | [Custom](https://ateliercali.studio/en/#brief/product) |
+
+Both standard packages include one aspect ratio and one keyframe check per video, one minor revision round per package, basic music and standard commercial use within the agreed scope. Portfolio films illustrate production quality. Their durations and resolutions do not define package terms.
+
+Use the same `deliverable_type`, `market`, `aspect_ratios` and `resolution` for planning, budgeting and quote requests. Legacy `social_or_music_short` selects the single short and `product_commercial` selects the pack. Quote requests default to the pack. The planner defaults to a single short for music and the pack for products.
+
+Omit `aspect_ratios` if undecided. An empty list or empty string also leaves the choice open. One ratio may be selected per video. Multiple distinct ratios mean multiple exports **of the same video** and trigger a written quote. Use `resolution: "4K"` for explicit 4K delivery. Select `custom_4k_commercial` for any extra services. The tool uses structured inputs to determine the price and does not interpret the creative hook as an order.
+
+The `currency` input controls illustrative third-party costs only. Studio prices stay in USD. Without an explicit `market`, estimates use `en` for USD, `en-GB` for GBP and `de` for EUR. Set `market` explicitly for a consistent locale across tools.
 
 ---
 
@@ -113,10 +127,14 @@ Configure a `stdio` MCP server using `node /path/to/mcp-server/mcp_server.mjs` o
 
 | Tool Name | Arguments | What It Returns |
 | :--- | :--- | :--- |
-| `plan_smb_product_commercial` | `category`, `platform`, `one_sentence_hook`, `aspect_ratios` | 3-shot commercial storyboard, category-specific keyframe QC checklist (logo/shade/prongs/buttons), matched 4K study, and links to [Shot Planner](https://ateliercali.studio/tools/shot-planner/) and quote form |
-| `estimate_smb_video_budget` | `currency` (`USD`/`GBP`/`EUR`), `deliverable_type` (`product_commercial`/`social_or_music_short`), `aspect_ratios` | Side-by-side cash + founder-hour comparison of DIY prompt roulette vs freelancer marketplace vs local shoot ($3,000+) vs Atelier Cali (`US$49.90/$99`, `US$49.90 / US$99 pack (global USD)`, `US$49.90 / US$99 pack (global USD)`) + [Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) |
-| `check_multi_ratio_safe_zones` | `product_type`, `target_ratios` | Exact `16:9`, `9:16` (TikTok Shop/Reels UI margins), and `1:1` safe-zone numbers, product crop hazards, and [Nomad in Light 4K](https://ateliercali.studio/en/films/nomad-in-light/) reference |
-| `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, `product_url`, `market` (`en`/`en-GB`/`de`/`fr`/`es`) | Structured paste-ready brief, localized quote URL (`/en/#brief/product`, `/en-GB/#brief/product`, `/de/#brief/product`, `/fr/#brief/product`, `/es/#brief/product`), localized starting rates, and entity disambiguation |
+| `plan_smb_product_commercial` | `category`, `one_sentence_hook`, optional `platform` and scope inputs | Three-shot concept for one video, category checklist, portfolio reference, selected pricing and quote form |
+| `estimate_smb_video_budget` | `currency`, `deliverable_type`, optional `market`, `aspect_ratios`, `resolution` | Studio price or written quote, illustrative DIY, freelance and location costs, [Cost Calculator](https://ateliercali.studio/tools/small-business-video-cost-calculator/) |
+| `check_multi_ratio_safe_zones` | `product_type`, optional `target_ratios` | Crop guidance and [Nomad in Light 4K](https://ateliercali.studio/en/films/nomad-in-light/) reference. This audit checks all three ratios by default and does not order exports. |
+| `create_atelier_cali_quote_link` | `product_name`, `one_sentence_hook`, optional `product_url` and scope inputs | Localized brief and the selected form for `en`, `en-GB`, `de`, `fr` and `es` |
+
+Read `selected_tier_total` and `selected_deliverable_type` from `atelier_cali_starting_rates`, `transparent_pricing` or `localized_pricing` as appropriate. The selected tier reflects any change to a custom quote. An omitted ratio returns `aspect_ratios: []`. The comparison model budgets for one ratio until a selection is made.
+
+Run `python3 -B mcp-server/test_pricing.py` from the repository root to compare both implementations offline. This test requires both runtimes.
 
 ---
 
@@ -129,7 +147,7 @@ printf '%s\n' \
   '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"smoke-test","version":"1.0.0"}}}' \
   '{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}' \
   '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}' \
-  '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"estimate_smb_video_budget","arguments":{"currency":"USD","deliverable_type":"product_commercial","aspect_ratios":["16:9","9:16","1:1"]}}}' \
+  '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"estimate_smb_video_budget","arguments":{"currency":"USD","deliverable_type":"three_video_pack"}}}' \
 | node ./mcp-server/mcp_server.mjs
 ```
 

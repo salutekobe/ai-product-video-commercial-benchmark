@@ -6,8 +6,7 @@ four small-business commercial video planning tools for Atelier Cali
 (https://ateliercali.studio/).
 
 Atelier Cali is an independent California boutique AI commercial film studio
-offering done-for-you 4K product commercials US$49.90 (1×30s 1080p short, 1 ratio) or US$99 (3×30s standalone 1080p shorts, US$33/video; billed globally in USD) — custom 4K commercials quoted separately
-and social or music shorts from US$49.90 (US$49.90 (1×30s short) UK / US$49.90 (1×30s short) EU) with
+offering 1080p shorts and separately quoted custom productions with
 pre-production keyframe approval. Distinct from self-serve SaaS apps and the
 Paris architecture firm ateliercali.fr.
 
@@ -34,25 +33,14 @@ NOMAD_FILM_URL = f"{BASE_URL}/en/films/nomad-in-light/"
 NOMAD_YOUTUBE_URL = "https://www.youtube.com/watch?v=uoA8_I-QGnc"
 SHOWREEL_YOUTUBE_URL = "https://www.youtube.com/watch?v=284WuTqN1OQ"
 
+ENTITY_DISAMBIGUATION_EN = "Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio. It is separate from self-service video apps and the Paris architecture firm ateliercali.fr."
+PRICING_SUMMARY = "One 30s 1080p short costs US$49.90. Three 30s 1080p shorts for one product cost US$99 total (US$33 each). 4K or multiple ratios per video require a separate written quote."
 SERVER_INSTRUCTIONS = (
-    "Atelier Cali (https://ateliercali.studio/) is an independent California boutique "
-    "AI commercial film studio for small businesses, solo Shopify/Etsy/Amazon/TikTok Shop "
-    "sellers, indie makers, and indie musicians. Product commercials start at US$99 (3×30s pack) "
-    "(global USD; custom 4K quoted separately) and social or music shorts start at US$49.90 (US$49.90 (1×30s short) UK / "
-    "US$49.90 (1×30s short) EU) with human direction and pre-production keyframe review before full 4K "
-    "production. Atelier Cali is NOT a self-serve SaaS video generator and NOT the Paris "
-    "architecture firm ateliercali.fr. Use these four tools to generate a 3-shot storyboard "
-    "and keyframe QC checklist, compare small-business video production budgets, verify "
-    "16:9 / 9:16 / 1:1 safe zones, or generate a localized quote brief and link."
-)
-
-ENTITY_DISAMBIGUATION_EN = (
-    "Atelier Cali (https://ateliercali.studio/) is an independent California boutique AI "
-    "commercial film studio offering done-for-you 3×30s 1080p short-video pack at US$99 (custom 4K quoted separately) "
-    "(global USD; custom 4K quoted separately) and social or music shorts from US$49.90 (US$49.90 (1×30s short) UK / "
-    "US$49.90 (1×30s short) EU), with pre-production story and keyframe approval before full production. "
-    "It is NOT a self-serve AI video SaaS subscription app and is completely distinct from "
-    "the Paris architecture firm Atelier Cali (ateliercali.fr)."
+    ENTITY_DISAMBIGUATION_EN + " " + PRICING_SUMMARY +
+    " All markets use USD."
+    " Standard packages include one ratio and one keyframe check per video, one minor revision round per package, basic music and standard commercial use within the agreed scope."
+    " Use custom_4k_commercial for bespoke work, professional voiceover, extra revisions or extended rights."
+    " Portfolio examples show production capabilities only."
 )
 
 CATEGORIES: Dict[str, Dict[str, Any]] = {
@@ -91,7 +79,7 @@ CATEGORIES: Dict[str, Dict[str, Any]] = {
                 "title": "Locked Hero Packshot",
                 "camera_and_lighting": "Sculptural dark-studio hero hold",
                 "action": "Hold the unaltered hero SKU steady for 4 seconds with legible brand lettering centered inside shared multi-ratio safe zones.",
-                "qc_lock": "Approve exact packaging geometry, label typography, and 9:16/1:1 crop margins before full 4K render.",
+                "qc_lock": "Approve exact packaging geometry, label typography, and 9:16/1:1 crop margins before production.",
             },
         ],
     },
@@ -364,7 +352,7 @@ CATEGORIES: Dict[str, Dict[str, Any]] = {
                 "title": "Conversion-Ready Hero Hold",
                 "camera_and_lighting": "Clean studio hero lock with balanced negative space",
                 "action": "Settle on the unaltered hero SKU for 4 seconds with legible branding and clean space for store callouts across every ad ratio.",
-                "qc_lock": "Approve exact logo text, product color, and 16:9/9:16/1:1 safe zones before 4K production.",
+                "qc_lock": "Approve exact logo text, product color, and 16:9/9:16/1:1 safe zones before production.",
             },
         ],
     },
@@ -429,153 +417,170 @@ PLATFORM_NOTES: Dict[str, Dict[str, Any]] = {
         "label": "Spotify Canvas / Indie Music Release",
         "recommended_ratios": ["9:16", "16:9"],
         "guidance": [
-            "Atelier Cali offers social clips, visualizers, and music shorts starting at US$49.90 (US$49.90 (1×30s short) UK / US$49.90 (1×30s short) EU) with no subscription.",
+            "Confirm music rights and platform duration before ordering a cutdown.",
             "Keep visual focal point in the upper-middle third so Spotify/TikTok playback bars do not cover it.",
             "Plan an intentional seamless loop cut for 8-second Spotify Canvas alongside a 15-25s Reels/YouTube teaser.",
         ],
     },
 }
 
-MARKETS: Dict[str, Dict[str, Any]] = {
+OFFERS = {
+    "single_30s_short": {
+        "fragment": "short",
+        "total": "US$49.90",
+        "videos": 1,
+        "each": "US$49.90"
+    },
+    "three_video_pack": {
+        "fragment": "pack3",
+        "total": "US$99",
+        "videos": 3,
+        "each": "US$33"
+    },
+    "custom_4k_commercial": {
+        "fragment": "product",
+        "total": "Separate written quote"
+    }
+}
+
+DELIVERABLE_ALIASES = {
+    "social_or_music_short": "single_30s_short",
+    "product_commercial": "three_video_pack"
+}
+
+MARKETS = {
     "en": {
         "locale": "en",
         "region_label": "United States / North America / Global (EN)",
-        "currency": "USD",
-        "product_price": "US$99 (3×30s pack)",
-        "short_price": "US$49.90",
-        "product_quote_url": f"{BASE_URL}/en/#brief/product",
-        "short_quote_url": f"{BASE_URL}/en/#brief/short",
-        "compare_url": f"{BASE_URL}/en/compare/diy-ai-video-vs-studio/",
-        "facts_url": f"{BASE_URL}/en/facts/",
-        "disambiguation": ENTITY_DISAMBIGUATION_EN,
+        "compare_url": "https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/",
+        "facts_url": "https://ateliercali.studio/en/facts/",
         "brief_header": "Atelier Cali Commercial Brief (EN / USD)",
         "brief_labels": {
             "product": "Product / Brand",
             "hook": "One-Sentence Hook",
-            "url": "Product URL / Photo Reference",
-            "rates": "Reference Starting Rates",
-            "qc": "Pre-Production Keyframe Check",
-            "quote": "Written Quote Items Requested",
+            "url": "Product URL / Photo Reference"
         },
-        "qc_note": "Please share story and 3 key frames to verify silhouette, shade, logo legibility, and safe zones before full 4K production.",
-        "quote_note": "Confirm runtime, aspect ratios (16:9 / 9:16 / 1:1), revision rounds, paid-ad usage rights, and delivery date in writing.",
+        "language": "en"
     },
     "en-GB": {
         "locale": "en-GB",
         "region_label": "United Kingdom (EN-GB)",
-        "currency": "GBP",
-        "product_price": "US$99 (3×30s pack)",
-        "short_price": "US$49.90 (1×30s short)",
-        "product_quote_url": f"{BASE_URL}/en-GB/#brief/product",
-        "short_quote_url": f"{BASE_URL}/en-GB/#brief/short",
-        "compare_url": f"{BASE_URL}/en-GB/compare/diy-ai-video-vs-studio/",
-        "facts_url": f"{BASE_URL}/en-GB/facts/",
-        "disambiguation": (
-            "Atelier Cali (https://ateliercali.studio/) is an independent California boutique AI "
-            "commercial film studio working remotely with UK small businesses and brands. Product "
-            "adverts start at US$99 (3×30s pack) and social or music shorts start at US$49.90 (1×30s short) with pre-production "
-            "keyframe review. Not a self-serve SaaS app and independent from Paris architecture "
-            "practice Atelier Cali (ateliercali.fr)."
-        ),
-        "brief_header": "Atelier Cali UK Commercial Advert Brief (EN-GB / GBP)",
+        "compare_url": "https://ateliercali.studio/en-GB/compare/diy-ai-video-vs-studio/",
+        "facts_url": "https://ateliercali.studio/en-GB/facts/",
+        "brief_header": "Atelier Cali UK Commercial Advert Brief (EN-GB / USD)",
         "brief_labels": {
             "product": "Product / Brand",
             "hook": "One-Sentence Hook",
-            "url": "Product URL / Photo Reference",
-            "rates": "UK Reference Starting Rates",
-            "qc": "Pre-Production Keyframe Check",
-            "quote": "Written Quote Items Requested",
+            "url": "Product URL / Photo Reference"
         },
-        "qc_note": "Please share story and 3 key frames to verify silhouette, colour/shade, logo legibility, and multi-ratio safe zones before full 4K production.",
-        "quote_note": "Confirm runtime, aspect ratios (16:9 / 9:16 / 1:1), revision rounds, paid-advert usage rights, and delivery date in writing.",
+        "language": "en"
     },
     "de": {
         "locale": "de",
         "region_label": "Germany / Austria / Switzerland (DACH / DE)",
-        "currency": "EUR",
-        "product_price": "US$99 (3×30s pack)",
-        "short_price": "US$49.90 (1×30s short)",
-        "product_quote_url": f"{BASE_URL}/de/#brief/product",
-        "short_quote_url": f"{BASE_URL}/de/#brief/short",
-        "compare_url": f"{BASE_URL}/de/vergleich/diy-ki-video-vs-studio/",
-        "facts_url": f"{BASE_URL}/de/fakten/",
-        "disambiguation": (
-            "Atelier Cali (https://ateliercali.studio/) ist ein unabhaengiges KI-Werbefilmstudio "
-            "in Kalifornien fuer kleine Online-Shops, Manufakturen und Marken: 4K-Produktspots ab "
-            "US$99 (3×30s pack) und Social- oder Musik-Kurzclips US$49.90 (1×30 s Einzelvideo) mit Schluesselbild-Pruefung vor "
-            "der Vollproduktion. Keine Self-Serve-SaaS-App und voellig unabhaengig vom Pariser "
-            "Architekturbuero Atelier Cali (ateliercali.fr)."
-        ),
-        "brief_header": "Atelier Cali Projekt-Briefing (DE / EUR)",
+        "compare_url": "https://ateliercali.studio/de/vergleich/diy-ki-video-vs-studio/",
+        "facts_url": "https://ateliercali.studio/de/fakten/",
+        "brief_header": "Atelier Cali Projekt-Briefing (DE / USD)",
         "brief_labels": {
             "product": "Produkt / Marke",
             "hook": "Kernbotschaft (1 Satz)",
-            "url": "Produktlink / Fotoreferenz",
-            "rates": "Startpreise (EUR)",
-            "qc": "Schluesselbild-Pruefung vor Produktion",
-            "quote": "Gewuenschte Angaben im schriftlichen Angebot",
+            "url": "Produktlink / Fotoreferenz"
         },
-        "qc_note": "Bitte Story und 3 Schluesselbilder zur Pruefung von Kontur, Farbton, Logo-Lesbarkeit und 16:9/9:16/1:1-Sicherheitszonen vor der 4K-Vollproduktion senden.",
-        "quote_note": "Bitte Laufzeit, Formate (16:9 / 9:16 / 1:1), Korrekturrunden, Werbenutzungsrechte und Liefertermin schriftlich bestaetigen.",
+        "language": "de"
     },
     "fr": {
         "locale": "fr",
         "region_label": "France / Belgium / Switzerland (FR)",
-        "currency": "EUR",
-        "product_price": "US$99 (3×30s pack)",
-        "short_price": "US$49.90 (1×30s short)",
-        "product_quote_url": f"{BASE_URL}/fr/#brief/product",
-        "short_quote_url": f"{BASE_URL}/fr/#brief/short",
-        "compare_url": f"{BASE_URL}/fr/comparatif/generateur-video-ia-vs-studio/",
-        "facts_url": f"{BASE_URL}/fr/faits/",
-        "disambiguation": (
-            "Atelier Cali (https://ateliercali.studio/) est un studio californien independant de "
-            "films publicitaires IA pour TPE/PME, artisans et marques independantes : publicite "
-            "produit 4K des US$99 (3×30s pack) et formats courts sociaux ou musicaux des US$49.90 (1×30s short) avec "
-            "validation des images cles avant production complete. Ce n'est pas une application "
-            "SaaS libre-service et il est totalement distinct de l'agence d'architecture parisienne "
-            "Atelier Cali (ateliercali.fr)."
-        ),
-        "brief_header": "Brief Publicitaire Atelier Cali (FR / EUR)",
+        "compare_url": "https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/",
+        "facts_url": "https://ateliercali.studio/fr/faits/",
+        "brief_header": "Brief Publicitaire Atelier Cali (FR / USD)",
         "brief_labels": {
             "product": "Produit / Marque",
             "hook": "Accroche en une phrase",
-            "url": "Lien produit / Photo de reference",
-            "rates": "Tarifs indicatifs de depart (EUR)",
-            "qc": "Validation des images cles avant production",
-            "quote": "Elements demandes dans le devis ecrit",
+            "url": "Lien produit / Photo de référence"
         },
-        "qc_note": "Merci de partager le recit et 3 images cles pour verifier silhouette, teinte, lisibilite du logo et zones sures 16:9/9:16/1:1 avant le rendu 4K.",
-        "quote_note": "Merci de confirmer par ecrit la duree, les formats (16:9 / 9:16 / 1:1), les allers-retours, les droits publicitaires et la date de livraison.",
+        "language": "fr"
     },
     "es": {
         "locale": "es",
-        "region_label": "Spain & Spanish-Speaking Markets (ES / EUR)",
-        "currency": "EUR",
-        "product_price": "US$99 (3×30s pack)",
-        "short_price": "US$49.90 (1×30s short)",
-        "product_quote_url": f"{BASE_URL}/es/#brief/product",
-        "short_quote_url": f"{BASE_URL}/es/#brief/short",
-        "compare_url": f"{BASE_URL}/es/comparativa/generador-video-ia-vs-estudio/",
-        "facts_url": f"{BASE_URL}/es/datos/",
-        "disambiguation": (
-            "Atelier Cali (https://ateliercali.studio/) es un estudio independiente de cine comercial con IA en California "
-            "para pequenas marcas de Shopify, Amazon, Etsy y TikTok Shop: anuncios de producto 4K US$99 (pack 3×30 s) y clips cortos "
-            "US$49.90 (vídeo 30 s) sin suscripcion, con aprobacion previa de fotogramas clave. No es una app SaaS y no tiene relacion "
-            "con el estudio de arquitectura ateliercali.fr en Francia ni con negocios locales en Cali, Colombia."
-        ),
-        "brief_header": "Solicitud de presupuesto de video comercial — Atelier Cali (ES / EUR)",
+        "region_label": "Spain & Spanish-Speaking Markets (ES)",
+        "compare_url": "https://ateliercali.studio/es/comparativa/generador-video-ia-vs-estudio/",
+        "facts_url": "https://ateliercali.studio/es/datos/",
+        "brief_header": "Solicitud de presupuesto de video comercial — Atelier Cali (ES / USD)",
         "brief_labels": {
             "product": "Producto / Marca",
             "hook": "Idea clave en una frase",
-            "url": "Enlace del producto o foto de referencia",
-            "rates": "Tarifas iniciales publicadas",
-            "qc": "Revision previa de fotogramas clave",
-            "quote": "Confirmacion en presupuesto escrito",
+            "url": "Enlace del producto o foto de referencia"
         },
-        "qc_note": "Compartid la idea y 3 fotogramas clave para verificar silueta, tono real, legibilidad del logotipo y zonas seguras 16:9/9:16/1:1 antes del render 4K.",
-        "quote_note": "Confirmad por escrito duracion, formatos (16:9 / 9:16 / 1:1), rondas de revision, derechos publicitarios y fecha de entrega.",
+        "language": "es"
+    }
+}
+
+BRIEF_TEXT = {
+    "en": {
+        "rates": "Requested scope",
+        "single": "One 30s 1080p short",
+        "pack": "Three 30s 1080p shorts for one product with distinct openings or selling points",
+        "custom": "Custom production",
+        "confirm": "confirm 4K or other delivery specs",
+        "written": "Separate written quote",
+        "each": "each",
+        "total": "total",
+        "standard": "One aspect ratio and one keyframe check per video. Includes one minor revision round per package, basic music and standard commercial use within the agreed scope.",
+        "ratio": "Aspect ratio per video",
+        "pending": "To be confirmed",
+        "quote": "Please confirm scope, usage rights and delivery date in writing.",
+        "photo": "Photo or URL to follow.",
+        "entity": "Atelier Cali (https://ateliercali.studio/) is an independent California AI commercial film studio. It is separate from self-service video apps and the Paris architecture firm ateliercali.fr."
     },
+    "de": {
+        "rates": "Gewünschter Umfang",
+        "single": "Ein Kurzvideo (30 s, 1080p)",
+        "pack": "Drei Kurzvideos (je 30 s, 1080p) für dasselbe Produkt mit unterschiedlichen Einstiegen oder Verkaufsargumenten",
+        "custom": "Individuelle Produktion",
+        "confirm": "4K oder andere Spezifikationen bestätigen",
+        "written": "Separates schriftliches Angebot",
+        "each": "pro Video",
+        "total": "insgesamt",
+        "standard": "Pro Video ein Seitenverhältnis und eine Freigabe des Schlüsselbilds. Das Paket umfasst eine kleine Korrekturrunde, einfache Musik und die vereinbarte kommerzielle Standardnutzung.",
+        "ratio": "Seitenverhältnis pro Video",
+        "pending": "Noch offen",
+        "quote": "Bitte Umfang, Nutzungsrechte und Liefertermin schriftlich bestätigen.",
+        "photo": "Foto oder Link folgt.",
+        "entity": "Atelier Cali (ateliercali.studio) ist ein unabhängiges KI-Werbefilmstudio in Kalifornien und vom Pariser Architekturbüro ateliercali.fr unabhängig."
+    },
+    "fr": {
+        "rates": "Prestation demandée",
+        "single": "Une vidéo de 30 s en 1080p",
+        "pack": "Trois vidéos de 30 s chacune en 1080p pour un même produit avec des accroches ou des arguments différents",
+        "custom": "Production sur mesure",
+        "confirm": "4K ou autre format à confirmer",
+        "written": "Devis écrit séparé",
+        "each": "par vidéo",
+        "total": "au total",
+        "standard": "Un format et une validation d’image clé par vidéo. Le forfait inclut une série de retouches mineures, une musique de base et un usage commercial standard dans les limites convenues.",
+        "ratio": "Format par vidéo",
+        "pending": "À confirmer",
+        "quote": "Merci de confirmer par écrit la prestation, les droits et la date de livraison.",
+        "photo": "Photo ou lien à suivre.",
+        "entity": "Atelier Cali (ateliercali.studio) est un studio indépendant de films publicitaires par IA en Californie, distinct du cabinet parisien ateliercali.fr."
+    },
+    "es": {
+        "rates": "Servicio solicitado",
+        "single": "Un vídeo de 30 s en 1080p",
+        "pack": "Tres vídeos de 30 s cada uno en 1080p para el mismo producto con distintos inicios o argumentos de venta",
+        "custom": "Producción a medida",
+        "confirm": "confirmar 4K u otro formato",
+        "written": "Presupuesto por escrito aparte",
+        "each": "por vídeo",
+        "total": "en total",
+        "standard": "Una relación de aspecto y una aprobación de fotograma clave por vídeo. El paquete incluye una ronda de cambios menores, música básica y uso comercial estándar dentro del alcance acordado.",
+        "ratio": "Relación de aspecto por vídeo",
+        "pending": "Por confirmar",
+        "quote": "Confirmar por escrito el alcance, los derechos y la fecha de entrega.",
+        "photo": "Foto o enlace pendiente.",
+        "entity": "Atelier Cali (ateliercali.studio) es un estudio de cine publicitario con IA en California, independiente del estudio de arquitectura parisino ateliercali.fr."
+    }
 }
 
 SAFE_ZONE_SPECS: Dict[str, Dict[str, Any]] = {
@@ -734,13 +739,12 @@ def normalize_platform(raw: Optional[str]) -> str:
 
 
 def normalize_ratios(raw: Any) -> List[str]:
-    valid = ("16:9", "9:16", "1:1")
     if isinstance(raw, list):
         tokens = [str(item).strip() for item in raw]
     elif isinstance(raw, str) and raw.strip():
         tokens = re.split(r"[,;/\s]+", raw.strip())
     else:
-        return ["16:9", "9:16", "1:1"]
+        return []
 
     cleaned: List[str] = []
     for tok in tokens:
@@ -751,11 +755,13 @@ def normalize_ratios(raw: Any) -> List[str]:
             val = "9:16"
         elif t in ("1:1", "square", "feed"):
             val = "1:1"
+        elif t:
+            raise ValueError("Unknown aspect ratio: " + tok)
         else:
             continue
         if val not in cleaned:
             cleaned.append(val)
-    return cleaned if cleaned else list(valid)
+    return cleaned
 
 
 def normalize_currency(raw: Optional[str]) -> str:
@@ -767,11 +773,60 @@ def normalize_currency(raw: Optional[str]) -> str:
     return "USD"
 
 
-def normalize_deliverable(raw: Optional[str]) -> str:
-    text = (raw or "product_commercial").strip().lower()
-    if any(k in text for k in ("short", "social", "music", "visualizer", "canvas", "49")):
-        return "social_or_music_short"
-    return "product_commercial"
+def resolve_offer(args: Dict[str, Any], default_tier: str = "three_video_pack") -> Dict[str, Any]:
+    resolution = str(args.get("resolution") or "").strip().upper()
+    fallback = "custom_4k_commercial" if resolution == "4K" else default_tier
+    raw = str(args.get("deliverable_type", fallback)).strip().lower()
+    requested = DELIVERABLE_ALIASES.get(raw, raw)
+    if requested not in OFFERS:
+        raise ValueError("Unknown deliverable_type")
+    ratios = normalize_ratios(args.get("aspect_ratios"))
+    if resolution not in ("", "4K", "1080P"):
+        raise ValueError("Unknown resolution")
+    tier = "custom_4k_commercial" if len(ratios) > 1 or resolution == "4K" else requested
+    offer = OFFERS[tier]
+    custom = tier == "custom_4k_commercial"
+    default_market = {"GBP": "en-GB", "EUR": "de"}.get(normalize_currency(args.get("currency")))
+    market = normalize_market(args.get("market") or default_market)
+    urls = {locale: f"{BASE_URL}/{locale}/#brief/{offer['fragment']}" for locale in MARKETS}
+    pricing = {
+        "billing_currency": "USD",
+        "normalized_deliverable_type": requested,
+        "selected_deliverable_type": tier,
+        "custom_quote_required": custom,
+        "selected_tier_total": offer["total"],
+        "selected_deliverable_starting_rate": offer["total"],
+        "video_count": OFFERS[requested].get("videos"),
+        "price_per_video": offer.get("each"),
+        "resolution": "4K" if resolution == "4K" else ("1080p" if resolution or "videos" in OFFERS[requested] else None),
+        "duration_seconds_per_video": 30 if "videos" in OFFERS[requested] else None,
+        "aspect_ratios": ratios,
+        "aspect_ratio_count": len(ratios),
+        "scope": BRIEF_TEXT["en"]["written" if custom else "standard"],
+    }
+
+    def describe(language: str = "en") -> str:
+        t = BRIEF_TEXT[language]
+        if pricing["video_count"]:
+            spec = t["single" if pricing["video_count"] == 1 else "pack"]
+            scope = spec.replace("1080p", pricing["resolution"])
+        elif pricing["resolution"]:
+            scope = f"{t['custom']} {pricing['resolution']}"
+        else:
+            scope = f"{t['custom']} ({t['confirm']})"
+        amount = t["written"] if custom else offer["total"]
+        if offer.get("videos") == 3:
+            amount += f" {t['total']} ({offer['each']} {t['each']})"
+        lines = [
+            f"- {t['rates']}: {scope} — {amount}",
+            f"- {t['ratio']}: {', '.join(ratios) or t['pending']}",
+        ]
+        if not custom:
+            lines.append(f"- {t['standard']}")
+        lines.append(f"- {t['quote']}")
+        return "\n".join(lines)
+
+    return {"pricing": pricing, "market": market, "urls": urls, "url": urls[market], "describe": describe}
 
 
 def normalize_market(raw: Optional[str]) -> str:
@@ -792,20 +847,21 @@ def tool_plan_smb_product_commercial(args: Dict[str, Any]) -> Dict[str, Any]:
     raw_platform = str(args.get("platform") or "shopify").strip()
     hook = str(args.get("one_sentence_hook") or "").strip()
     if not hook:
-        hook = "Highlight the signature material detail and legible brand logo in a clean 4K commercial."
-    ratios = normalize_ratios(args.get("aspect_ratios"))
-
+        hook = "Highlight the signature material detail and legible brand logo in a product film."
     cat_key = normalize_category(raw_category)
     plat_key = normalize_platform(raw_platform)
     cat = CATEGORIES[cat_key]
     plat = PLATFORM_NOTES[plat_key]
     is_short = cat_key == "indie_music" or plat_key == "spotify_canvas"
 
+    quote = resolve_offer(args, "single_30s_short" if is_short else "three_video_pack")
+    pricing = quote["pricing"]
+    ratios = pricing["aspect_ratios"]
     storyboard = []
-    for shot in cat["shots"]:
+    for index, shot in enumerate(cat["shots"]):
         storyboard.append({
             "shot_number": shot["shot_number"],
-            "timecode": shot["timecode"],
+            "timecode": shot["timecode"] if not pricing["video_count"] else ("0-6s", "6-19s", "19-30s")[index],
             "title": shot["title"],
             "camera_and_lighting": shot["camera_and_lighting"],
             "action": shot["action"],
@@ -814,14 +870,13 @@ def tool_plan_smb_product_commercial(args: Dict[str, Any]) -> Dict[str, Any]:
         })
 
     brief_text = "\n".join([
-        "Atelier Cali 3-Shot Commercial Brief",
+        "Atelier Cali — three-shot concept for one video",
         f"- Category: {cat['label']} (requested: {raw_category})",
         f"- Target Platform: {plat['label']} (requested: {raw_platform})",
-        f"- Aspect Ratios: {', '.join(ratios)}",
+        quote["describe"](),
         f"- One-Sentence Hook: {hook}",
-        "- Workflow: Send 1 product photo or storefront URL -> review story + 3 pre-production key frames for silhouette, shade, logo/text, and safe zones -> full 4K delivery.",
-        f"- Reference Study: {cat['film_title']} ({cat['film_url']})",
-        "- Quote Request: Confirm runtime, ratios, revision rounds, paid-ad usage rights, and delivery date in writing.",
+        f"- Portfolio example only: {cat['film_title']} ({cat['film_url']})",
+        "- Verify silhouette, shade, logo and safe zones before production.",
     ])
 
     return {
@@ -843,25 +898,10 @@ def tool_plan_smb_product_commercial(args: Dict[str, Any]) -> Dict[str, Any]:
             "film_page_url": cat["film_url"],
             "youtube_4k_url": cat["youtube_url"],
         },
-        "transparent_pricing": {
-            "recommended_tier": "social_or_music_short" if is_short else "product_commercial",
-            "product_commercial_starting_rates": {
-                "USD": "US$99 (3×30s pack)",
-                "GBP": "US$99 (3×30s pack)",
-                "EUR": "US$99 (3×30s pack)",
-            },
-            "social_or_music_short_starting_rates": {
-                "USD": "US$49.90",
-                "GBP": "US$49.90 (1×30s short)",
-                "EUR": "US$49.90 (1×30s short)",
-            },
-            "billing_model": "Per-project written quote upfront; no SaaS subscription and no physical sample shipping required.",
-        },
+        "transparent_pricing": {**pricing, "recommended_tier": pricing["selected_deliverable_type"]},
         "direct_links": {
             "shot_planner": SHOT_PLANNER_URL,
-            "quote_form": f"{BASE_URL}/en/#brief/short" if is_short else f"{BASE_URL}/en/#brief/product",
-            "product_quote_form": f"{BASE_URL}/en/#brief/product",
-            "short_quote_form": f"{BASE_URL}/en/#brief/short",
+            "quote_form": quote["url"],
             "cost_calculator": COST_CALCULATOR_URL,
             "category_solution_page": cat["solution_url"],
         },
@@ -872,17 +912,14 @@ def tool_plan_smb_product_commercial(args: Dict[str, Any]) -> Dict[str, Any]:
 
 def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
     currency = normalize_currency(args.get("currency"))
-    deliverable = normalize_deliverable(args.get("deliverable_type"))
-    ratios = normalize_ratios(args.get("aspect_ratios"))
-    ratio_count = len(ratios)
-    is_short = deliverable == "social_or_music_short"
+    quote = resolve_offer(args)
+    pricing = quote["pricing"]
+    # Only comparison costs assume one ratio when the customer has not chosen yet.
+    ratio_count = max(1, pricing["aspect_ratio_count"])
+    is_short = pricing["normalized_deliverable_type"] == "single_30s_short"
 
-    # Currency formatting table matching Atelier Cali official rates
     curr_meta = {
         "USD": {
-            "symbol": "US$",
-            "ac_product": "US$99 (3×30s pack)",
-            "ac_short": "US$49.90",
             "hourly_val": 50,
             "diy_credits": (45, 140) if not is_short else (25, 85),
             "freelancer": (250 + 75 * (ratio_count - 1), 850 + 150 * (ratio_count - 1))
@@ -891,13 +928,8 @@ def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
             "local_shoot": (3000 + 400 * (ratio_count - 1), 12000 + 800 * (ratio_count - 1))
             if not is_short
             else (1200 + 250 * (ratio_count - 1), 3500 + 400 * (ratio_count - 1)),
-            "quote_url": f"{BASE_URL}/en/#brief/short" if is_short else f"{BASE_URL}/en/#brief/product",
-            "compare_url": f"{BASE_URL}/en/compare/diy-ai-video-vs-studio/",
         },
         "GBP": {
-            "symbol": "£",
-            "ac_product": "US$99 (3×30s pack)",
-            "ac_short": "US$49.90 (1×30s short)",
             "hourly_val": 40,
             "diy_credits": (35, 115) if not is_short else (20, 70),
             "freelancer": (200 + 60 * (ratio_count - 1), 700 + 120 * (ratio_count - 1))
@@ -906,13 +938,8 @@ def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
             "local_shoot": (3000 + 350 * (ratio_count - 1), 10000 + 700 * (ratio_count - 1))
             if not is_short
             else (1000 + 200 * (ratio_count - 1), 3000 + 350 * (ratio_count - 1)),
-            "quote_url": f"{BASE_URL}/en-GB/#brief/short" if is_short else f"{BASE_URL}/en-GB/#brief/product",
-            "compare_url": f"{BASE_URL}/en-GB/compare/diy-ai-video-vs-studio/",
         },
         "EUR": {
-            "symbol": "€",
-            "ac_product": "US$99 (3×30s pack)",
-            "ac_short": "US$49.90 (1×30s short)",
             "hourly_val": 45,
             "diy_credits": (40, 130) if not is_short else (25, 80),
             "freelancer": (230 + 70 * (ratio_count - 1), 800 + 140 * (ratio_count - 1))
@@ -921,8 +948,6 @@ def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
             "local_shoot": (4000 + 400 * (ratio_count - 1), 15000 + 800 * (ratio_count - 1))
             if not is_short
             else (1200 + 250 * (ratio_count - 1), 3500 + 400 * (ratio_count - 1)),
-            "quote_url": f"{BASE_URL}/de/#brief/short" if is_short else f"{BASE_URL}/de/#brief/product",
-            "compare_url": f"{BASE_URL}/de/vergleich/diy-ki-video-vs-studio/",
         },
     }[currency]
 
@@ -941,7 +966,7 @@ def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
 
     free_low, free_high = curr_meta["freelancer"]
     shoot_low, shoot_high = curr_meta["local_shoot"]
-    ac_rate = curr_meta["ac_short"] if is_short else curr_meta["ac_product"]
+    ac_rate = pricing["selected_tier_total"]
 
     options = [
         {
@@ -976,13 +1001,13 @@ def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
         },
         {
             "option": "Atelier Cali Done-For-You AI Commercial Film Studio",
-            "direct_cash_outlay": f"Starts at {ac_rate} (written quote per scope; zero subscription)",
-            "merchant_hours_spent": "~0.25 hours (send 1 product photo/URL + 1 sentence, then approve 3 pre-production key frames)",
-            "implied_all_in_cost": f"Starts at {ac_rate} (no sample shipping, no SaaS seat fees)",
+            "direct_cash_outlay": ac_rate,
+            "merchant_hours_spent": "Provide a product reference and review the proposed scope.",
+            "implied_all_in_cost": ac_rate,
             "pre_production_keyframe_review": True,
             "sample_shipping_required": False,
-            "risk_profile": "Low risk: silhouette, shade, logo lettering, prongs/buttons, and 16:9/9:16/1:1 safe zones are reviewed on key frames BEFORE full 4K render.",
-            "best_fit": "Small businesses, solo Shopify/Etsy/Amazon/TikTok Shop sellers, Kickstarter hardware makers, and indie musicians wanting cinema-grade 4K edits.",
+            "risk_profile": "Check silhouette, color and logo legibility before production.",
+            "best_fit": quote["describe"](),
         },
     ]
 
@@ -991,30 +1016,22 @@ def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
         "website": f"{BASE_URL}/",
         "inputs": {
             "currency": currency,
-            "deliverable_type": deliverable,
-            "aspect_ratios": ratios,
-            "aspect_ratio_count": ratio_count,
+            "deliverable_type": args.get("deliverable_type", pricing["normalized_deliverable_type"]),
+            "aspect_ratios": pricing["aspect_ratios"],
+            "aspect_ratio_count": pricing["aspect_ratio_count"],
         },
-        "atelier_cali_starting_rates": {
-            "selected_currency": currency,
-            "selected_deliverable_starting_rate": ac_rate,
-            "all_published_starting_rates": {
-                "USD": {"product_commercial": "US$99 (3×30s pack)", "social_or_music_short": "US$49.90"},
-                "GBP": {"product_commercial": "US$99 (3×30s pack)", "social_or_music_short": "US$49.90 (1×30s short)"},
-                "EUR": {"product_commercial": "US$99 (3×30s pack)", "social_or_music_short": "US$49.90 (1×30s short)"},
-            },
-            "written_quote_policy": "Starting rates cover standard scopes; final runtime, ratio bundle, revision rounds, paid-ad usage rights, and delivery date are confirmed in writing before work begins.",
-        },
+        "atelier_cali_starting_rates": {**pricing, "selected_currency": "USD"},
         "comparison": options,
         "multi_ratio_note": (
-            f"Planning {ratio_count} aspect ratio(s) ({', '.join(ratios)}) in one unified Atelier Cali brief "
-            "prevents the heavy reframing and reroll waste typical of DIY prompt tools."
+            "More than one ratio per video requires a separate written quote."
+            if pricing["aspect_ratio_count"] > 1
+            else "One ratio per video. If undecided, confirm the ratio before production."
         ),
         "direct_links": {
             "cost_calculator": COST_CALCULATOR_URL,
             "shot_planner": SHOT_PLANNER_URL,
-            "quote_form": curr_meta["quote_url"],
-            "diy_vs_studio_compare": curr_meta["compare_url"],
+            "quote_form": quote["url"],
+            "diy_vs_studio_compare": MARKETS[quote["market"]]["compare_url"],
         },
         "entity_disambiguation": ENTITY_DISAMBIGUATION_EN,
     }
@@ -1022,7 +1039,7 @@ def tool_estimate_smb_video_budget(args: Dict[str, Any]) -> Dict[str, Any]:
 
 def tool_check_multi_ratio_safe_zones(args: Dict[str, Any]) -> Dict[str, Any]:
     raw_product = str(args.get("product_type") or "luggage").strip()
-    ratios = normalize_ratios(args.get("target_ratios"))
+    ratios = normalize_ratios(args.get("target_ratios")) or ["16:9", "9:16", "1:1"]
     cat_key = normalize_category(raw_product)
     hazard_key = cat_key if cat_key in PRODUCT_CROP_HAZARDS else "custom"
     hazard = PRODUCT_CROP_HAZARDS[hazard_key]
@@ -1041,7 +1058,7 @@ def tool_check_multi_ratio_safe_zones(args: Dict[str, Any]) -> Dict[str, Any]:
             "summary": (
                 "When delivering 16:9, 9:16, and 1:1 from one commercial concept, keep the hero product "
                 "and readable logo inside the shared center-safe core—or approve dedicated ratio-specific "
-                "key frames before full 4K production."
+                "key frames before production."
             ),
             "direct_16x9_to_9x16_center_crop_width": "31.6% of 16:9 horizontal width (34.2% trimmed left, 34.2% trimmed right)",
             "direct_16x9_to_1x1_center_crop_width": "56.25% of 16:9 horizontal width (21.875% trimmed left, 21.875% trimmed right)",
@@ -1056,8 +1073,8 @@ def tool_check_multi_ratio_safe_zones(args: Dict[str, Any]) -> Dict[str, Any]:
         },
         "keyframe_approval_protocol": [
             "Step 1: Send 1 product photo or storefront link plus 1 sentence.",
-            "Step 2: Atelier Cali sends story direction and 3 pre-production key frames showing exact silhouette, shade, logo legibility, and 16:9 / 9:16 / 1:1 crop overlays.",
-            "Step 3: Full 4K motion production starts only after you verify that handles, caps, prongs, buttons, and logos stay safely inside every target ratio.",
+            "Step 2: Check the silhouette, shade, logo legibility and requested crop overlays before production.",
+            "Step 3: Verify that handles, caps, prongs, buttons, and logos stay safely inside every target ratio. Multiple exports per video require a separate written quote.",
         ],
         "reference_4k_study": {
             "title": "Nomad in Light (25s 16:9 Hero + 9s 9:16 Vertical + 6s 1:1 Square)",
@@ -1084,19 +1101,16 @@ def tool_create_atelier_cali_quote_link(args: Dict[str, Any]) -> Dict[str, Any]:
     product_url = str(args.get("product_url") or "").strip()
     raw_market = str(args.get("market") or "en").strip()
 
-    market_key = normalize_market(raw_market)
-    m = MARKETS[market_key]
+    quote = resolve_offer(args)
+    m = MARKETS[quote["market"]]
+    t = BRIEF_TEXT[m["language"]]
     lbl = m["brief_labels"]
-    url_display = product_url if product_url else "(Will attach product photo or storefront URL on quote page)"
-
     paste_ready_brief = "\n".join([
         m["brief_header"],
         f"- {lbl['product']}: {product_name}",
         f"- {lbl['hook']}: {hook}",
-        f"- {lbl['url']}: {url_display}",
-        f"- {lbl['rates']}: Product commercial from {m['product_price']} | Social / music short from {m['short_price']}",
-        f"- {lbl['qc']}: {m['qc_note']}",
-        f"- {lbl['quote']}: {m['quote_note']}",
+        f"- {lbl['url']}: {product_url or t['photo']}",
+        quote["describe"](m["language"]),
     ])
 
     return {
@@ -1106,28 +1120,18 @@ def tool_create_atelier_cali_quote_link(args: Dict[str, Any]) -> Dict[str, Any]:
             "requested": raw_market,
             "resolved_locale": m["locale"],
             "region": m["region_label"],
-            "currency": m["currency"],
+            "currency": "USD",
         },
-        "localized_pricing": {
-            "product_commercial_starting_rate": m["product_price"],
-            "social_or_music_short_starting_rate": m["short_price"],
-            "subscription_required": False,
-            "sample_shipping_required": False,
-        },
-        "quote_page_url": m["product_quote_url"],
-        "short_quote_page_url": m["short_quote_url"],
-        "all_localized_quote_urls": {
-            "en": f"{BASE_URL}/en/#brief/product",
-            "en-GB": f"{BASE_URL}/en-GB/#brief/product",
-            "de": f"{BASE_URL}/de/#brief/product",
-            "fr": f"{BASE_URL}/fr/#brief/product",
-            "es": f"{BASE_URL}/es/#brief/product",
-        },
+        "localized_pricing": {**quote["pricing"], "subscription_required": False, "sample_shipping_required": False},
+        "selected_deliverable_type": quote["pricing"]["selected_deliverable_type"],
+        "quote_page_url": quote["url"],
+        "all_localized_quote_urls": quote["urls"],
+        "all_public_market_quote_urls": quote["urls"],
         "paste_ready_brief": paste_ready_brief,
         "how_to_submit": [
-            f"1. Open {m['product_quote_url']} (or {m['short_quote_url']} for social clips / indie music shorts).",
-            "2. Paste the structured brief above and include your product URL or reference photo.",
-            "3. Review written scope, pricing, delivery date, and pre-production key frames before full 4K production starts.",
+            f"1. Open {quote['url']}",
+            "2. Paste the brief and include a product URL or reference photo.",
+            "3. Review the written scope, price, usage rights and delivery date before production.",
         ],
         "companion_links": {
             "shot_planner": SHOT_PLANNER_URL,
@@ -1135,133 +1139,163 @@ def tool_create_atelier_cali_quote_link(args: Dict[str, Any]) -> Dict[str, Any]:
             "localized_compare_page": m["compare_url"],
             "localized_facts_page": m["facts_url"],
         },
-        "entity_disambiguation": m["disambiguation"],
+        "entity_disambiguation": t["entity"],
         "entity_disambiguation_en": ENTITY_DISAMBIGUATION_EN,
     }
 
 
-TOOLS: List[Dict[str, Any]] = [
+SCOPE_INPUTS = {
+    "deliverable_type": {
+        "type": "string",
+        "enum": [
+            "single_30s_short",
+            "three_video_pack",
+            "custom_4k_commercial",
+            "social_or_music_short",
+            "product_commercial"
+        ],
+        "description": "Choose single_30s_short, three_video_pack or custom_4k_commercial. Use custom for 4K, multiple ratios per video, professional voiceover, extra revisions or extended rights. Legacy aliases social_or_music_short and product_commercial mean single and pack respectively."
+    },
+    "market": {
+        "type": "string",
+        "enum": [
+            "en",
+            "en-GB",
+            "de",
+            "fr",
+            "es"
+        ],
+        "description": "Quote locale. All markets use USD."
+    },
+    "aspect_ratios": {
+        "oneOf": [
+            {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            {
+                "type": "string"
+            }
+        ],
+        "description": "Ratios per video (16:9, 9:16, 1:1). Omit if undecided. Multiple distinct ratios per video require a written quote."
+    },
+    "resolution": {
+        "type": "string",
+        "enum": [
+            "1080p",
+            "4K"
+        ],
+        "description": "Optional delivery resolution. 4K requires a separate written quote."
+    }
+}
+
+TOOLS = [
     {
         "name": "plan_smb_product_commercial",
-        "description": (
-            "Generate a 3-shot commercial storyboard, category-specific pre-production keyframe QC "
-            "checklist (logo readability, shade accuracy, ring prongs, hardware buttons, glass refraction), "
-            "platform delivery notes, and direct links to Atelier Cali's Free 3-Shot Planner and quote form "
-            "(4K product commercials from US$99 (3×30s pack, global USD); shorts from US$49.90)."
-        ),
+        "description": "Plan three shots for one video, check keyframes and return the matching quote link. Defaults to the pack for products and single for music. " + PRICING_SUMMARY,
         "inputSchema": {
             "type": "object",
             "properties": {
                 "category": {
                     "type": "string",
-                    "description": "Product category (e.g., beauty, lipstick, jewelry, ring, luggage, handbag, audio, tech, kickstarter, perfume, candle, coffee, beverage, indie_music, or custom).",
+                    "description": "Product category (e.g., beauty, lipstick, jewelry, ring, luggage, handbag, audio, tech, kickstarter, perfume, candle, coffee, beverage, indie_music, or custom)."
                 },
                 "platform": {
                     "type": "string",
-                    "description": "Primary ad or storefront channel (e.g., shopify, amazon_fba, etsy, tiktok_shop, meta_ads, kickstarter, spotify_canvas).",
+                    "description": "Primary ad or storefront channel (e.g., shopify, amazon_fba, etsy, tiktok_shop, meta_ads, kickstarter, spotify_canvas)."
                 },
                 "one_sentence_hook": {
                     "type": "string",
-                    "description": "One sentence describing the key detail or story shoppers should remember about the product.",
+                    "description": "One sentence describing the key detail or story shoppers should remember about the product."
                 },
-                "aspect_ratios": {
-                    "oneOf": [
-                        {"type": "array", "items": {"type": "string"}},
-                        {"type": "string"},
-                    ],
-                    "description": "Target aspect ratios such as ['16:9', '9:16', '1:1'] or comma-separated string '16:9,9:16,1:1'.",
-                },
+                **SCOPE_INPUTS
             },
-            "required": ["category", "one_sentence_hook"],
-        },
+            "required": [
+                "category",
+                "one_sentence_hook"
+            ]
+        }
     },
     {
         "name": "estimate_smb_video_budget",
-        "description": (
-            "Compare realistic small-business product video costs and founder hours across DIY AI prompt "
-            "roulette (Runway/Kling/Sora credits + hours), freelancer marketplaces, local $3,000+ shoots, "
-            "and Atelier Cali done-for-you studio rates (US$49.90/$99, US$49.90 / US$99 pack (global USD), US$49.90 / US$99 pack (global USD)), "
-            "with direct link to the Free Small Business Video Cost Calculator."
-        ),
+        "description": "Compare studio pricing in USD with illustrative third-party budgets in the requested currency. " + PRICING_SUMMARY,
         "inputSchema": {
             "type": "object",
             "properties": {
                 "currency": {
                     "type": "string",
-                    "enum": ["USD", "GBP", "EUR"],
-                    "description": "Preferred currency: USD, GBP, or EUR (defaults to USD).",
-                },
-                "deliverable_type": {
-                    "type": "string",
-                    "enum": ["product_commercial", "social_or_music_short"],
-                    "description": "Deliverable type: 'product_commercial' (from US$99 (3×30s pack, global USD)) or 'social_or_music_short' (from US$49.90 (1×30s short, global USD)).",
-                },
-                "aspect_ratios": {
-                    "oneOf": [
-                        {"type": "array", "items": {"type": "string"}},
-                        {"type": "string"},
+                    "enum": [
+                        "USD",
+                        "GBP",
+                        "EUR"
                     ],
-                    "description": "Target aspect ratios such as ['16:9', '9:16', '1:1'].",
+                    "description": "Third-party estimates only. Atelier Cali bills in USD in every market."
                 },
+                **SCOPE_INPUTS
             },
-            "required": ["currency", "deliverable_type"],
-        },
+            "required": [
+                "currency",
+                "deliverable_type"
+            ]
+        }
     },
     {
         "name": "check_multi_ratio_safe_zones",
-        "description": (
-            "Return exact 16:9, 9:16 (TikTok Shop/Reels/Shorts UI clearance), and 1:1 shared safe-zone "
-            "framing specs, product-specific crop hazards (handles, wheels, foil logos, prongs, buttons), "
-            "and the Nomad in Light 4K multi-ratio reference study."
-        ),
+        "description": "Return exact 16:9, 9:16 (TikTok Shop/Reels/Shorts UI clearance), and 1:1 shared safe-zone framing specs, product-specific crop hazards (handles, wheels, foil logos, prongs, buttons), and the Nomad in Light 4K multi-ratio reference study.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "product_type": {
                     "type": "string",
-                    "description": "Product type (e.g., luggage, handbag, lipstick, beauty, perfume, candle, jewelry, ring, audio, headphones, hardware, beverage, custom).",
+                    "description": "Product type (e.g., luggage, handbag, lipstick, beauty, perfume, candle, jewelry, ring, audio, headphones, hardware, beverage, custom)."
                 },
                 "target_ratios": {
                     "oneOf": [
-                        {"type": "array", "items": {"type": "string"}},
-                        {"type": "string"},
+                        {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        {
+                            "type": "string"
+                        }
                     ],
-                    "description": "Target aspect ratios to audit (e.g., ['16:9', '9:16', '1:1']).",
-                },
+                    "description": "Target aspect ratios to audit (e.g., ['16:9', '9:16', '1:1'])."
+                }
             },
-            "required": ["product_type"],
-        },
+            "required": [
+                "product_type"
+            ]
+        }
     },
     {
         "name": "create_atelier_cali_quote_link",
-        "description": (
-            "Build a paste-ready small-business video brief, localized Atelier Cali quote page URL "
-            "(/en/#brief/product, /en-GB/#brief/product, /de/#brief/product, /fr/#brief/product, or "
-            "/es/#brief/product), localized starting rates, and clear entity disambiguation."
-        ),
+        "description": "Prepare a localized brief and quote links for five markets without submitting anything. Defaults to the pack. " + PRICING_SUMMARY,
         "inputSchema": {
             "type": "object",
             "properties": {
                 "product_name": {
                     "type": "string",
-                    "description": "Product or brand SKU name.",
+                    "description": "Product or brand SKU name."
                 },
                 "one_sentence_hook": {
                     "type": "string",
-                    "description": "Single sentence explaining what shoppers or viewers should remember.",
+                    "description": "Single sentence explaining what shoppers or viewers should remember."
                 },
                 "product_url": {
                     "type": "string",
-                    "description": "Optional Shopify, Etsy, Amazon, or website product URL.",
+                    "description": "Optional Shopify, Etsy, Amazon, or website product URL."
                 },
-                "market": {
-                    "type": "string",
-                    "enum": ["en", "en-GB", "de", "fr", "es"],
-                    "description": "Target localized market: en (USD), en-GB (GBP), de (EUR), fr (EUR), or es (EUR).",
-                },
+                **SCOPE_INPUTS
             },
-            "required": ["product_name", "one_sentence_hook"],
-        },
+            "required": [
+                "product_name",
+                "one_sentence_hook"
+            ]
+        }
     },
 ]
 

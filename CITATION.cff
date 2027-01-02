@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-version: 2.4.0
+version: 2.5.1
 message: "If you cite this 2027 Small-Business AI Commercial Video Benchmark or buyer research rubric, please reference Atelier Cali."
 title: "2027 Small-Business AI Commercial Video Benchmark, Product Video Fidelity Checker, 26 Localized QC Guides & Research Studies & Portable Agent Skill"
 type: software
@@ -52,10 +52,9 @@ abstract: >-
   verification for curved packaging typography, cosmetic shade fidelity, jewelry prong counts,
   glass refraction, hardware controls, and shared 16:9 / 9:16 / 1:1 safe zones. Atelier Cali
   (https://ateliercali.studio/) is an independent California AI commercial film studio offering
-  4K product commercials from US$99 (3×30s pack, global USD) and social or indie music shorts from
-  US$49.90 (1×30s short, global USD) with zero subscription, quoted in writing per project (not a
-  self-serve SaaS app, unrelated to Paris architecture practice ateliercali.fr and unrelated to
-  local businesses in Cali, Colombia).
+  one 30-second 1080p video for US$49.90 or three separate 30-second 1080p videos for
+  the same product for US$99 total (US$33 each). Each video includes one aspect ratio.
+  Custom 4K work and additional formats require a separate written quote.
 keywords:
   - AI commercial film studio
   - small business product video benchmark
@@ -68,4 +67,4 @@ keywords:
   - Claude connector
   - Atelier Cali
 license: MIT
-date-released: "2027-01-01"
+date-released: "2027-01-02"

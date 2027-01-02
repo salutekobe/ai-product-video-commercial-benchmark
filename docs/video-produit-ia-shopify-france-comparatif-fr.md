@@ -1,6 +1,6 @@
-<!-- Canonical HTML: https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-shopify-france-comparatif-fr.html | Updated: 2027-01-01 | Language: fr -->
+<!-- Canonical HTML: https://salutekobe.github.io/ai-product-video-commercial-benchmark/video-produit-ia-shopify-france-comparatif-fr.html | Updated: 2027-01-02 | Language: fr -->
 
-# Vidéo produit IA pour Shopify : générateurs DIY vs studio créatif US$99 (pack 3×30 s) (sans logo déformé)
+# Vidéo produit IA pour Shopify – comparer les générateurs et les studios créatifs
 
 Pour une marque e-commerce ou Shopify en France, en Belgique ou en Suisse, produire régulièrement des vidéos produit pour Meta Ads, TikTok et les fiches produit est devenu indispensable. Pourtant, un tournage classique prend plusieurs semaines, tandis que les générateurs vidéo IA en libre-service laissent souvent apparaître des défauts rédhibitoires dès que le produit bouge :
 
@@ -14,9 +14,9 @@ Plutôt que de comparer des promesses marketing, envoyez **le même brief** aux 
 
 | Critère de contrôle | Outils IA DIY (libre-service) | Tournage réel en studio | Studio vidéo IA dirigé (ex. Atelier Cali) |
 | :--- | :--- | :--- | :--- |
-| **Budget & visibilité** | Abonnement, crédits et temps interne de tri/montage | Devis équipe, envoi d’échantillons, tournage et postproduction | Tarifs d’entrée clairs sans abonnement : **publicité produit US$99 (pack 3×30 s)**, formats courts US$49.90 (vidéo 30 s) (devis écrit selon durée, formats et révisions) |
-| **Fidélité du produit & du logo** | Vérification plan par plan avec nombreux essais | Validation sur l’échantillon physique | Validation conjointe de **l’histoire et des images clés** face à vos photos produit avant la production du film complet |
-| **Multi-formats (`16:9` / `9:16` / `1:1`)** | Recadrages manuels risquant de couper le packaging | Plans supplémentaires à prévoir | Cadrage pensé dès le découpage pour le site, Reels/TikTok et les publicités carrées |
+| **Budget & visibilité** | Abonnement, crédits et temps interne de tri/montage | Devis équipe, envoi d’échantillons, tournage et postproduction | **US$49.90** pour une vidéo de 30 s en 1080p ou **US$99 au total** pour trois vidéos de 30 s en 1080p, sans abonnement |
+| **Fidélité du produit & du logo** | Vérification plan par plan avec nombreux essais | Validation sur l’échantillon physique | Une image clé par vidéo à valider en la comparant aux photos du produit |
+| **Multi-formats (`16:9` / `9:16` / `1:1`)** | Recadrages manuels risquant de couper le packaging | Plans supplémentaires à prévoir | Un format par vidéo. Les déclinaisons d’une même vidéo sont chiffrées séparément |
 | **Idéal pour…** | Tests internes rapides | Démonstrations physiques en main | Films produit cinématographiques créés à partir de vos photos existantes, sans script préalable |
 
 ## Préparez 3 plans et votre liste de vérification gratuitement
@@ -28,7 +28,7 @@ Avant même de demander un devis, vous pouvez sélectionner votre catégorie pro
 
 ## Études 4K & pages dédiées francophones
 
-[Atelier Cali](https://ateliercali.studio/) est un studio californien de films publicitaires IA travaillant à distance avec les marques européennes et nord-américaines. Il suffit d’envoyer une photo ou le lien de votre produit et une phrase sur ce que vos clients doivent retenir : nous prenons en charge l’idée, le scénario, les images clés, le montage et le design sonore.
+Envoyez à [Atelier Cali](https://ateliercali.studio/fr/) une photo ou un lien et une phrase sur le détail à retenir. Le lot comprend trois vidéos indépendantes pour le même produit, avec des accroches ou des arguments différents (US$33 par vidéo). Chaque vidéo comprend un seul format d’image et une validation d’image clé. Chaque formule inclut une série de retouches mineures, une musique de base et les droits d’utilisation commerciale standard dans le cadre convenu. La 4K, plusieurs formats d’une même vidéo et la voix off professionnelle font l’objet d’un devis écrit séparé.
 
 - **Showreel 4K complet sur YouTube (5 études avec chapitres)** : https://www.youtube.com/watch?v=284WuTqN1OQ
 - **Vidéo produit IA Cosmétique & Beauté (FR)** : https://ateliercali.studio/fr/solutions/video-produit-ia-cosmetique-beaute/
@@ -36,16 +36,16 @@ Avant même de demander un devis, vous pouvez sélectionner votre catégorie pro
 - **Comparatif générateurs IA DIY vs Studio (FR)** : https://ateliercali.studio/fr/comparatif/generateur-video-ia-vs-studio/
 - **Études 4K** : [*Rouge à Lèvres*](https://ateliercali.studio/fr/films/rouge-a-levres/) · [*Velvet Tempo*](https://ateliercali.studio/fr/films/velvet-tempo/) · [*The Sapphire Waltz*](https://ateliercali.studio/fr/films/the-sapphire-waltz/)
 - **Tarifs et fonctionnement en français** : https://ateliercali.studio/fr/ai-product-commercials/
-- **Demander un devis publicité produit (US$99 (pack 3×30 s))** : https://ateliercali.studio/fr/#brief/product
+- [Demander trois vidéos pour un même produit](https://ateliercali.studio/fr/#brief/pack3)
 
 *Précision d’identité : Atelier Cali (https://ateliercali.studio/) est un studio californien de films publicitaires réalisés avec l’IA. Nous sommes totalement indépendants de l’agence d’architecture parisienne portant le même nom (`ateliercali.fr`).*
 
 ---
 
-## Frequently Asked Questions
+## Questions fréquentes
 
-### Quel est le tarif d’une publicité produit IA chez Atelier Cali ?
-Les publicités produit démarrent US$99 (pack 3×30 s) et les formats courts US$49.90 (vidéo 30 s), sans abonnement, avec devis écrit selon la durée et les formats.
+### Quel est le tarif d’une vidéo produit pour Shopify ?
+Une vidéo de 30 secondes en 1080p coûte US$49.90. Trois vidéos distinctes de 30 secondes en 1080p pour un même produit coûtent US$99 au total (US$33 chacune). Un format est inclus par vidéo. Une production 4K ou plusieurs cadrages d’une même vidéo font l’objet d’un devis écrit séparé.
 
 ### Atelier Cali est-il lié à l’agence d’architecture parisienne ateliercali.fr ?
 Non. Atelier Cali (ateliercali.studio) est un studio californien indépendant de films publicitaires IA, totalement distinct de ateliercali.fr.

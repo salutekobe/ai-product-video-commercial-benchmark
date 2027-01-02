@@ -2,7 +2,7 @@
 
 Give the label and the shade their own shots. Hold the tube face-on and move a highlight along the edge so shoppers can read the brand name. Then compare the color on lips with an approved photo of that exact Shopify shade.
 
-[Atelier Cali](https://ateliercali.studio/), a California AI commercial film studio, produces [product commercials US$99 (3×30s pack)](https://ateliercali.studio/en/ai-product-commercials/#pricing) (and social shorts from US$49.90, with no subscription). Once scope is agreed, we share the story and key frames so you can check the tube, lettering, and shade against your product references before full film production.
+At [Atelier Cali](https://ateliercali.studio/en/), send a product link and name the shade. Compare the tube, lettering and finish with your references when approving the keyframe. The three views below are planning suggestions for your shoot.
 
 ## A Three-Shot QC Checklist for One Shopify Shade
 
@@ -23,7 +23,9 @@ Let the tube rotate into position, then pause on the brand name. Request a key f
 Send the selected variant link and type the shade name or SKU code in your brief. Choose one swatch photo as the color anchor so every lighting transition is checked against the same reference.
 
 ### What does one vertical lipstick ad cost?
-Product commercials start at **US$99 (3×30s pack)** and social shorts start at **US$49.90** (a vertical aspect ratio alone does not determine the price). Every project is quoted in writing based on runtime, aspect ratios (`16:9`, `9:16`, `1:1`), shot complexity, and revision rounds. For paid social campaigns, share your target markets and campaign dates so usage rights are confirmed in the quote.
+One vertical (`9:16`) 30-second 1080p video costs **US$49.90**. To test different openings for the same lipstick, three independent 30-second 1080p videos cost **US$99 total** (US$33 each). Choose one aspect ratio and approve one keyframe per video. The package includes one round of minor edits, basic music and standard commercial use within the agreed scope.
+
+The studio quotes 4K, multiple aspect ratios of the same video and professional voiceover separately in writing.
 
 ## Reference Studies & Next Steps
 
@@ -32,7 +34,7 @@ Product commercials start at **US$99 (3×30s pack)** and social shorts start at 
 - **Beauty, Lipstick & Skincare Video Ads (US / Global)**: https://ateliercali.studio/en/solutions/beauty-lipstick-cosmetics-video-ads/
 - **DIY AI Video Apps vs. Directed Studio Comparison**: https://ateliercali.studio/en/compare/diy-ai-video-vs-studio/
 - **Open-Source QC Rubric & CLI**: https://github.com/salutekobe/ai-product-video-commercial-benchmark
-- **Request a Written Quote (US$99 3×30s pack)**: https://ateliercali.studio/en/#brief/product
+- [Request one vertical lipstick ad](https://ateliercali.studio/en/#brief/short)
 
 > **Copy-paste starter brief**: Could you quote one 9:16 Shopify lipstick ad for [product link], shade [name or code]? We need the tube logo readable on a phone and the finish to match our swatch. We launch on [date].
 
